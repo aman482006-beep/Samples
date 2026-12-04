@@ -1,22 +1,22 @@
 # The Website Collection
 
-A collection of seven standalone, interactive sample website themes.
+Seven editable standalone website themes. Open `index.html` for the live preview gallery.
 
-## Preview the collection
+## New enhancements in all seven themes
+- Theme-matched profile identity and four social tiles.
+- Browser-native share action and downloadable vCard contact card.
+- Scroll-driven sticky experience / creative-process timeline with a travelling progress dot.
+- A “Why bring me onto your team?” section (Studio Pop uses “Why collaborate with us?”).
+- Original theme styles, project galleries, resume/print controls, contact tools and interactions are preserved.
 
-Open the site homepage at `index.html`. Each theme has its own HTML file and can be shared directly:
+## Shared enhancement assets
+- `sitefx.css` contains the shared component styling.
+- `sitefx.js` contains the timeline, sharing, contact-card and print integrations.
 
-- [The Playful Orange](./theme-01-orange.html)
-- [The Light Editorial](./theme-02-light.html)
-- [The Natural Portfolio](./theme-03-natural.html)
-- [The Personal Favourite](./theme-04-personal.html)
-- [The Modern Minimalist](./theme-05-minimal.html)
-- [Studio Pop](./theme-06-studio-pop.html)
-- [The Editorial Professional](./theme-07-professional.html)
+## Before client handover
+1. Update each page's `data-sitefx-name` and the profile/social tile destinations.
+2. Replace the four timeline entries with verified education, experience, projects and milestones.
+3. Personalise the “Why” section with truthful examples.
+4. Add the student's real contact information and resume.
 
-## Files
-
-- `index.html` — responsive collection page with live embedded previews, category filters, and per-theme share links.
-- `theme-01-orange.html` through `theme-07-professional.html` — the seven original sample sites, preserved as standalone pages.
-
-No build step or framework is required. This repository is static HTML and can be deployed directly with GitHub Pages or Cloudflare Pages (output directory: repository root).
+The share and vCard tools run client-side. Data-storing forms, logins and private dashboards require a backend or external service.
