@@ -12,7 +12,7 @@
    const work=document.querySelector('#work,#projects,#portfolio,#journal');
    href=work?'#'+work.id:null;
   }else if(network==='email'){
-   const mail=links.find(a=>(a.getAttribute('href')||'').toLowerCase().startsWith('mailto:'));
+   const mail=links.find(a=>{const href=(a.getAttribute('href')||'').toLowerCase();return href.startsWith('mailto:')&&!href.includes('example.com');});
    href=mail?.getAttribute('href')||'#contact';
   }else{
    const match=findProfile(network);
@@ -50,7 +50,7 @@
    const rect=story.getBoundingClientRect(),top=parseFloat(getComputedStyle(sticky).top)||0;
    const travel=Math.max(1,story.offsetHeight-sticky.offsetHeight);
    const progress=Math.max(0,Math.min(1,(top-rect.top)/travel));
-   const active=Math.min(steps.length-1,Math.floor(Math.min(.999999,progress)*steps.length));
+   const active=Math.min(steps.length-1,Math.round(progress*(steps.length-1)));
    sticky.style.setProperty('--sitefx-progress',String(progress));
    steps.forEach((step,index)=>{
     const selected=index===active;step.classList.toggle('is-active',selected);
@@ -77,7 +77,7 @@
   catch(error){window.prompt('Copy this portfolio link:',url);}
  });
  document.querySelector('[data-sitefx-vcard]')?.addEventListener('click',()=>{
-  const mail=links.find(a=>(a.getAttribute('href')||'').toLowerCase().startsWith('mailto:'));
+  const mail=links.find(a=>{const href=(a.getAttribute('href')||'').toLowerCase();return href.startsWith('mailto:')&&!href.includes('example.com');});
   const email=mail?(mail.getAttribute('href').slice(7).split('?')[0]):'';
   const escapeValue=value=>String(value).replace(/[\\,;]/g,'\\$&').replace(/\r?\n/g,'\\n');
   const parts=name.trim().split(/\s+/);
