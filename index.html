@@ -1,1 +1,107 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=gallery.html"><title>The Website Collection</title></head><body><a href="gallery.html">Open the Website Collection</a></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f1e8">
+<meta name="description" content="Explore seven live website sample themes. Preview each design, open the full site, and share an individual theme.">
+<meta property="og:title" content="The Website Collection — Seven Website Themes">
+<meta property="og:description" content="Seven directions for your next website. Explore live, interactive sample websites.">
+<title>The Website Collection — Seven Website Themes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4f1e8;--paper2:#fbf9f3;--ink:#1d211c;--muted:#70756b;--line:#d9d8ce;--accent:#b84a2c;--green:#193629;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--mono:'DM Mono',monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.shell{width:min(1360px,calc(100% - 64px));margin:auto}
+.header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:20px}.brand{font-size:13px;font-weight:800;letter-spacing:.035em}.brand span{color:var(--accent)}.header-note{font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.hero{padding:clamp(60px,8vw,112px) 0 54px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:36px;align-items:end}.eyebrow{margin:0 0 18px;color:var(--accent);font:10px var(--mono);letter-spacing:.16em;text-transform:uppercase}.hero h1{max-width:900px;margin:0;font:500 clamp(52px,8vw,108px)/.96 var(--serif);letter-spacing:-.065em}.hero h1 em{color:var(--accent);font-weight:500}.intro{max-width:600px;margin:22px 0 0;color:var(--muted);font-size:14px;line-height:1.85}.hero-count{text-align:right;padding-bottom:5px;color:var(--muted);font:10px/1.8 var(--mono);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}.hero-count strong{display:block;color:var(--ink);font:500 46px/1 var(--serif);letter-spacing:-.05em}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:17px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}.toolbar-label{font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.filters{display:flex;align-items:center;justify-content:flex-end;gap:7px;flex-wrap:wrap}.filter{padding:8px 13px;border:1px solid var(--line);border-radius:99px;background:transparent;color:var(--muted);font-size:11px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}.filter:hover,.filter.active{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 25px;padding:30px 0 92px}.card{min-width:0}.preview{display:block;position:relative;overflow:hidden;aspect-ratio:1.48/1;border:1px solid #d2d0c7;background:#e4e2da}.browser{position:absolute;z-index:4;left:0;right:0;top:0;height:28px;display:flex;align-items:center;gap:5px;padding:0 10px;background:#fbfaf6;border-bottom:1px solid #d5d3cc}.browser i{width:6px;height:6px;border-radius:50%;background:#c8c6bd}.browser small{margin-left:auto;color:#77796f;font:8px var(--mono);letter-spacing:.12em}.preview iframe{position:absolute;top:28px;left:0;width:170%;height:170%;border:0;transform:scale(.588235);transform-origin:top left;background:white;pointer-events:none}.preview-shade{position:absolute;z-index:3;inset:28px 0 0;display:flex;align-items:center;justify-content:center;background:rgba(15,25,18,0);opacity:0;transition:opacity .2s,background .2s}.preview-shade span{padding:12px 16px;background:var(--paper2);font:10px var(--mono);letter-spacing:.1em}.preview:hover .preview-shade,.preview:focus-visible .preview-shade{opacity:1;background:rgba(15,25,18,.28)}
+.info{display:flex;justify-content:space-between;align-items:flex-end;gap:17px;padding:17px 1px 0}.theme-no{margin:0 0 7px;color:var(--accent);font:9px var(--mono);letter-spacing:.13em;text-transform:uppercase}.info h2{margin:0;font:500 clamp(23px,2.6vw,32px)/1.08 var(--serif);letter-spacing:-.035em}.description{max-width:470px;margin:8px 0 0;color:var(--muted);font-size:11px;line-height:1.7}.actions{display:flex;align-items:center;gap:12px;flex:0 0 auto}.open-link{padding-bottom:4px;border-bottom:1px solid var(--ink);font-size:10px;font-weight:700;white-space:nowrap}.share{padding:9px 12px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:10px;font-weight:700;white-space:nowrap;cursor:pointer;transition:background .2s,color .2s}.share:hover{background:var(--ink);color:var(--paper)}
+.card[hidden]{display:none}.no-results{display:none;grid-column:1/-1;padding:40px 0;text-align:center;color:var(--muted)}.footer{padding:32px 0;background:var(--green);color:var(--paper)}.footer-row{display:flex;justify-content:space-between;gap:18px;align-items:center}.footer strong{font:500 24px var(--serif)}.footer span{font-size:11px;color:#c8d0c6}.toast{position:fixed;z-index:10;left:50%;bottom:24px;transform:translate(-50%,18px);padding:12px 17px;background:var(--ink);color:white;font-size:11px;opacity:0;pointer-events:none;transition:.2s}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:850px){.shell{width:min(calc(100% - 42px),700px)}.hero{grid-template-columns:1fr;padding-top:63px}.hero-count{text-align:left}.hero-count strong{display:inline-block;margin-right:9px;vertical-align:middle;font-size:28px}.toolbar{align-items:flex-start;flex-direction:column}.filters{justify-content:flex-start}.grid{gap:34px 17px}.info{display:block}.actions{margin-top:14px}}
+@media(max-width:560px){.shell{width:calc(100% - 32px)}.header{height:65px}.header-note{font-size:8px}.hero{padding:50px 0 38px}.hero h1{font-size:clamp(47px,14.5vw,76px)}.grid{grid-template-columns:1fr;gap:34px;padding:23px 0 64px}.preview{aspect-ratio:1.30/1}.preview iframe{width:185%;height:185%;transform:scale(.54054)}.info h2{font-size:28px}.actions{gap:15px}.footer-row{align-items:flex-start;flex-direction:column}.toolbar-label{font-size:9px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="header"><a class="brand" href="index.html">THE <span>WEBSITE</span> COLLECTION</a><span class="header-note">Seven sample designs · Live previews</span></header>
+<main>
+<section class="hero"><div><p class="eyebrow">A starting point for your next website</p><h1>Seven ways to make<br>a <em>first impression.</em></h1><p class="intro">Explore seven different website directions. Every preview below loads the actual sample website, not a screenshot. Open a theme to experience it in full, or share its individual link with someone who might like it.</p></div><div class="hero-count"><strong>07</strong>distinct design directions</div></section>
+<div class="toolbar"><span class="toolbar-label">Browse the collection</span><div class="filters" role="group" aria-label="Filter website themes"><button class="filter active" data-filter="all" aria-pressed="true">All seven</button><button class="filter" data-filter="editorial" aria-pressed="false">Editorial</button><button class="filter" data-filter="creative" aria-pressed="false">Creative</button><button class="filter" data-filter="minimal" aria-pressed="false">Minimal</button><button class="filter" data-filter="warm" aria-pressed="false">Warm</button><button class="filter" data-filter="personal" aria-pressed="false">Personal</button></div></div>
+<section class="grid" aria-label="Seven website theme previews">
+<article class="card" data-tags="creative warm">
+<a class="preview" href="theme-01-orange.html" target="_blank" rel="noopener" aria-label="Open The Playful Orange full website in a new tab">
+<div class="browser" aria-hidden="true"><i></i><i></i><i></i><small>LIVE PREVIEW</small></div>
+<iframe src="theme-01-orange.html" title="Live preview: The Playful Orange" loading="lazy" tabindex="-1"></iframe>
+<div class="preview-shade" aria-hidden="true"><span>OPEN FULL WEBSITE ↗</span></div></a>
+<div class="info"><div><p class="theme-no">THEME 01 · 01 / Orange & Peach</p><h2>The Playful Orange</h2><p class="description">A lively orange-and-peach portfolio with friendly details and confident outlines.</p></div><div class="actions"><a class="open-link" href="theme-01-orange.html" target="_blank" rel="noopener">View full site ↗</a><button class="share" data-path="theme-01-orange.html" data-title="The Playful Orange">Share ↗</button></div></div></article>
+<article class="card" data-tags="editorial minimal">
+<a class="preview" href="theme-02-light.html" target="_blank" rel="noopener" aria-label="Open The Light Editorial full website in a new tab">
+<div class="browser" aria-hidden="true"><i></i><i></i><i></i><small>LIVE PREVIEW</small></div>
+<iframe src="theme-02-light.html" title="Live preview: The Light Editorial" loading="lazy" tabindex="-1"></iframe>
+<div class="preview-shade" aria-hidden="true"><span>OPEN FULL WEBSITE ↗</span></div></a>
+<div class="info"><div><p class="theme-no">THEME 02 · 02 / Light Editorial</p><h2>The Light Editorial</h2><p class="description">A restrained editorial layout with elegant typography and generous white space.</p></div><div class="actions"><a class="open-link" href="theme-02-light.html" target="_blank" rel="noopener">View full site ↗</a><button class="share" data-path="theme-02-light.html" data-title="The Light Editorial">Share ↗</button></div></div></article>
+<article class="card" data-tags="natural warm">
+<a class="preview" href="theme-03-natural.html" target="_blank" rel="noopener" aria-label="Open The Natural Portfolio full website in a new tab">
+<div class="browser" aria-hidden="true"><i></i><i></i><i></i><small>LIVE PREVIEW</small></div>
+<iframe src="theme-03-natural.html" title="Live preview: The Natural Portfolio" loading="lazy" tabindex="-1"></iframe>
+<div class="preview-shade" aria-hidden="true"><span>OPEN FULL WEBSITE ↗</span></div></a>
+<div class="info"><div><p class="theme-no">THEME 03 · 03 / Natural</p><h2>The Natural Portfolio</h2><p class="description">Earthy neutrals, warm textures and a calm, personal visual language.</p></div><div class="actions"><a class="open-link" href="theme-03-natural.html" target="_blank" rel="noopener">View full site ↗</a><button class="share" data-path="theme-03-natural.html" data-title="The Natural Portfolio">Share ↗</button></div></div></article>
+<article class="card" data-tags="personal warm">
+<a class="preview" href="theme-04-personal.html" target="_blank" rel="noopener" aria-label="Open The Personal Favourite full website in a new tab">
+<div class="browser" aria-hidden="true"><i></i><i></i><i></i><small>LIVE PREVIEW</small></div>
+<iframe src="theme-04-personal.html" title="Live preview: The Personal Favourite" loading="lazy" tabindex="-1"></iframe>
+<div class="preview-shade" aria-hidden="true"><span>OPEN FULL WEBSITE ↗</span></div></a>
+<div class="info"><div><p class="theme-no">THEME 04 · 04 / Personal</p><h2>The Personal Favourite</h2><p class="description">A personal student portfolio with soft colour, approachable type and a warm feel.</p></div><div class="actions"><a class="open-link" href="theme-04-personal.html" target="_blank" rel="noopener">View full site ↗</a><button class="share" data-path="theme-04-personal.html" data-title="The Personal Favourite">Share ↗</button></div></div></article>
+<article class="card" data-tags="minimal editorial">
+<a class="preview" href="theme-05-minimal.html" target="_blank" rel="noopener" aria-label="Open The Modern Minimalist full website in a new tab">
+<div class="browser" aria-hidden="true"><i></i><i></i><i></i><small>LIVE PREVIEW</small></div>
+<iframe src="theme-05-minimal.html" title="Live preview: The Modern Minimalist" loading="lazy" tabindex="-1"></iframe>
+<div class="preview-shade" aria-hidden="true"><span>OPEN FULL WEBSITE ↗</span></div></a>
+<div class="info"><div><p class="theme-no">THEME 05 · 05 / Modern Minimal</p><h2>The Modern Minimalist</h2><p class="description">A structured, contemporary portfolio with bold ink-blue typography and warm paper.</p></div><div class="actions"><a class="open-link" href="theme-05-minimal.html" target="_blank" rel="noopener">View full site ↗</a><button class="share" data-path="theme-05-minimal.html" data-title="The Modern Minimalist">Share ↗</button></div></div></article>
+<article class="card" data-tags="creative playful">
+<a class="preview" href="theme-06-studio-pop.html" target="_blank" rel="noopener" aria-label="Open Studio Pop full website in a new tab">
+<div class="browser" aria-hidden="true"><i></i><i></i><i></i><small>LIVE PREVIEW</small></div>
+<iframe src="theme-06-studio-pop.html" title="Live preview: Studio Pop" loading="lazy" tabindex="-1"></iframe>
+<div class="preview-shade" aria-hidden="true"><span>OPEN FULL WEBSITE ↗</span></div></a>
+<div class="info"><div><p class="theme-no">THEME 06 · 06 / Playful Studio</p><h2>Studio Pop</h2><p class="description">An expressive, colourful creative-studio direction with playful graphic elements.</p></div><div class="actions"><a class="open-link" href="theme-06-studio-pop.html" target="_blank" rel="noopener">View full site ↗</a><button class="share" data-path="theme-06-studio-pop.html" data-title="Studio Pop">Share ↗</button></div></div></article>
+<article class="card" data-tags="editorial professional">
+<a class="preview" href="theme-07-professional.html" target="_blank" rel="noopener" aria-label="Open The Editorial Professional full website in a new tab">
+<div class="browser" aria-hidden="true"><i></i><i></i><i></i><small>LIVE PREVIEW</small></div>
+<iframe src="theme-07-professional.html" title="Live preview: The Editorial Professional" loading="lazy" tabindex="-1"></iframe>
+<div class="preview-shade" aria-hidden="true"><span>OPEN FULL WEBSITE ↗</span></div></a>
+<div class="info"><div><p class="theme-no">THEME 07 · 07 / Professional</p><h2>The Editorial Professional</h2><p class="description">A confident forest-green and cream portfolio with classic serif typography.</p></div><div class="actions"><a class="open-link" href="theme-07-professional.html" target="_blank" rel="noopener">View full site ↗</a><button class="share" data-path="theme-07-professional.html" data-title="The Editorial Professional">Share ↗</button></div></div></article>
+<div class="no-results">No themes match this filter.</div>
+</section>
+</main>
+</div>
+<footer class="footer"><div class="shell footer-row"><strong>Find your kind of website.</strong><span>Choose a direction · Make it yours</span></div></footer>
+<div class="toast" role="status" aria-live="polite">Link copied</div>
+<script>
+(() => {
+ const filters=[...document.querySelectorAll(".filter")];
+ const cards=[...document.querySelectorAll(".card")];
+ const empty=document.querySelector(".no-results");
+ const toast=document.querySelector(".toast");
+ let toastTimer;
+ function notify(message){toast.textContent=message;toast.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove("show"),2100);}
+ filters.forEach(button=>button.addEventListener("click",()=>{
+   filters.forEach(item=>{const active=item===button;item.classList.toggle("active",active);item.setAttribute("aria-pressed",String(active));});
+   let visible=0;cards.forEach(card=>{const tags=card.dataset.tags.split(" ");const show=button.dataset.filter==="all"||tags.includes(button.dataset.filter);card.hidden=!show;if(show)visible++;});
+   empty.style.display=visible?"none":"block";
+ }));
+ document.querySelectorAll(".share").forEach(button=>button.addEventListener("click",async()=>{
+   const url=new URL(button.dataset.path,location.href).href;
+   try{
+     if(navigator.share){await navigator.share({title:button.dataset.title,text:"Take a look at this website theme:",url});}
+     else if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(url);notify("Theme link copied.");}
+     else{window.prompt("Copy this theme link:",url);}
+   }catch(error){if(error.name!=="AbortError")window.prompt("Copy this theme link:",url);}
+ }));
+})();
+</script>
+</body>
+</html>

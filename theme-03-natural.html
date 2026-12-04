@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1e9de">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="A warm, personal student portfolio — a place to share what you're learning, making and contributing.">
+  <meta property="og:title" content="Your Name — Student Portfolio">
+  <meta property="og:description" content="A little about me, selected work, my journey and ways to connect.">
+  <title>Your Name — Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f1e9de;
+      --paper-light: #faf6ef;
+      --paper-deep: #e5d8c7;
+      --ink: #3d3128;
+      --muted: #796b5d;
+      --accent: #8c4a2f;
+      --accent-soft: #cdb49c;
+      --line: #d9c9b4;
+      --serif: "Fraunces", Georgia, serif;
+      --sans: "Figtree", Arial, sans-serif;
+      --script: "Caveat", cursive;
+      --content: 1080px;
+      --shadow: 0 20px 60px rgba(70, 48, 31, .08);
+      --header-height: 76px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-height) + 18px); }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background-color: var(--paper);
+      background-image: repeating-linear-gradient(0deg, rgba(90,70,50,.025) 0 1px, transparent 1px 4px);
+      font: 400 16px/1.7 var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    body, button, a { -webkit-tap-highlight-color: transparent; }
+    button { font: inherit; }
+    a { color: inherit; text-underline-offset: 4px; }
+    a:hover { color: var(--accent); }
+    p { text-wrap: pretty; }
+    h1, h2, h3 { text-wrap: balance; }
+    :focus-visible { outline: 3px solid #a85f3d; outline-offset: 4px; border-radius: 3px; }
+    ::selection { color: #fffaf3; background: var(--accent); }
+    [hidden] { display: none !important; }
+
+    .skip-link {
+      position: fixed; z-index: 100; top: 10px; left: 10px;
+      padding: 10px 14px; color: white; background: var(--ink); border-radius: 4px;
+      transform: translateY(-160%); transition: transform .2s ease;
+    }
+    .skip-link:focus { transform: translateY(0); }
+    .shell { width: min(var(--content), calc(100% - 48px)); margin-inline: auto; }
+
+    /* Header and navigation */
+    .site-header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(241,233,222,.92);
+      border-bottom: 1px solid rgba(217,201,180,.65);
+      backdrop-filter: blur(14px);
+      transition: box-shadow .25s ease, background .25s ease;
+    }
+    .site-header.is-scrolled { background: rgba(241,233,222,.97); box-shadow: 0 8px 24px rgba(70,48,31,.07); }
+    .nav-wrap { position: relative; min-height: var(--header-height); display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font: 500 23px/1.1 var(--serif); letter-spacing: -.03em; text-decoration: none; white-space: nowrap; }
+    .brand::before { content: ""; width: 7px; height: 7px; flex: 0 0 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgba(140,74,47,.10); }
+    .nav-links { display: flex; align-items: center; gap: clamp(15px, 2.4vw, 31px); }
+    .nav-links a { position: relative; display: inline-flex; align-items: center; min-height: 46px; color: var(--ink); font-size: 14px; text-decoration: none; transition: color .2s ease; }
+    .nav-links a::after { content: ""; position: absolute; right: 0; bottom: 8px; left: 0; height: 1px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .2s ease; }
+    .nav-links a:hover, .nav-links a[aria-current="location"] { color: var(--accent); }
+    .nav-links a:hover::after, .nav-links a[aria-current="location"]::after { transform: scaleX(1); }
+    .menu-toggle {
+      display: none; width: 46px; height: 46px; align-items: center; justify-content: center;
+      border: 1px solid var(--line); border-radius: 50%; background: var(--paper-light); color: var(--ink); cursor: pointer;
+    }
+    .menu-toggle svg { width: 20px; height: 20px; }
+
+    /* Shared type and buttons */
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 700px; margin-bottom: 20px; font: 400 clamp(45px, 6.2vw, 76px)/1.07 var(--serif); letter-spacing: -.045em; }
+    h1 em { color: var(--accent); font-style: italic; }
+    h2 { margin: 0; font: 500 clamp(31px, 4vw, 42px)/1.18 var(--serif); letter-spacing: -.025em; }
+    h3 { font-family: var(--serif); }
+    .eyebrow, .section-kicker, .work-type, .contact-script { color: var(--accent); font-family: var(--script); font-weight: 500; }
+    .eyebrow { margin: 0 0 14px; font-size: 26px; line-height: 1.1; }
+    .section-kicker { margin: 0 0 4px; font-size: 22px; line-height: 1; }
+    .button {
+      display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 10px;
+      padding: 12px 20px; border: 1px solid var(--ink); border-radius: 5px;
+      background: var(--ink); color: #f7f1e8; text-decoration: none; font-size: 14px; font-weight: 700;
+      transition: transform .2s ease, background .2s ease, color .2s ease, border-color .2s ease;
+      cursor: pointer;
+    }
+    .button:hover { transform: translateY(-2px); border-color: var(--accent); background: var(--accent); color: #fff; }
+    .button-light { background: var(--paper-light); color: var(--ink); border-color: var(--line); }
+    .button-light:hover { background: var(--paper-deep); color: var(--ink); border-color: #c5a98d; }
+    .text-link { display: inline-flex; min-height: 44px; align-items: center; gap: 8px; padding: 9px 0; font-size: 14px; font-weight: 700; text-decoration: none; }
+    .text-link span { transition: transform .2s ease; }
+    .text-link:hover span { transform: translateX(4px); }
+
+    /* Hero */
+    .hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(260px, .75fr); align-items: center; gap: clamp(38px, 7vw, 96px); padding: clamp(55px, 8vw, 100px) 0 76px; }
+    .hero-copy { max-width: 570px; margin-bottom: 27px; color: #66584b; font-size: clamp(17px, 1.7vw, 19px); line-height: 1.75; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 25px; color: var(--muted); font-size: 13px; }
+    .hero-meta span { display: inline-flex; align-items: center; gap: 8px; }
+    .hero-meta span::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--accent-soft); }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+    .hero-note { margin: 21px 0 0; color: var(--muted); font-size: 12px; }
+    .portrait-wrap { position: relative; width: min(100%, 330px); justify-self: center; }
+    .portrait-frame {
+      position: relative; overflow: hidden; isolation: isolate; display: grid; aspect-ratio: 3 / 4; place-items: center;
+      border: 1px solid rgba(255,255,255,.35); border-radius: 180px 180px 8px 8px;
+      outline: 1px solid rgba(255,255,255,.35); outline-offset: -9px;
+      background: linear-gradient(145deg, #d7c0a7, #b18b6c 72%, #9c7157); box-shadow: var(--shadow);
+    }
+    .portrait-frame::before, .portrait-frame::after { position: absolute; z-index: -1; border-radius: 50%; content: ""; }
+    .portrait-frame::before { top: 14%; left: -20%; width: 240px; height: 240px; background: rgba(250,246,239,.22); }
+    .portrait-frame::after { right: -25%; bottom: -28%; width: 290px; height: 290px; background: rgba(85,54,35,.12); }
+    .portrait-initials { color: rgba(61,49,40,.84); font: 400 clamp(76px, 9vw, 108px)/1 var(--serif); letter-spacing: -.08em; }
+    .portrait-photo { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+    .portrait-caption { display: flex; justify-content: space-between; gap: 12px; padding: 12px 3px 0; color: var(--muted); font-size: 11px; letter-spacing: .045em; text-transform: uppercase; }
+    .portrait-note { position: absolute; right: -25px; bottom: 57px; display: grid; width: 104px; height: 104px; place-items: center; padding: 12px; border: 1px solid var(--line); border-radius: 50%; background: var(--paper-light); color: var(--accent); box-shadow: 0 8px 25px rgba(70,48,31,.08); font: 500 19px/1.05 var(--script); text-align: center; transform: rotate(9deg); }
+
+    /* Sections */
+    .section { padding: 70px 0; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--header-height) + 20px); }
+    .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 28px; }
+    .section-heading > p { max-width: 340px; margin: 0; color: var(--muted); font-size: 14px; }
+    .about-panel { position: relative; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(210px, .7fr); gap: clamp(26px, 5vw, 58px); overflow: hidden; padding: clamp(27px, 5vw, 53px); border: 1px solid rgba(217,201,180,.6); border-radius: 8px; background: var(--paper-deep); }
+    .about-panel::after { position: absolute; top: -34px; right: 22px; color: rgba(140,74,47,.08); content: "“"; pointer-events: none; font: 400 180px/.9 var(--serif); }
+    .about-main, .about-side { position: relative; z-index: 1; }
+    .about-panel h2 { margin-bottom: 16px; }
+    .about-copy { max-width: 680px; margin: 0; color: #57483b; font-size: 17px; }
+    .about-side { align-self: center; padding-left: clamp(0px, 3vw, 26px); border-left: 1px solid rgba(140,74,47,.22); }
+    .about-side h3 { margin: 0 0 11px; font-size: 21px; font-weight: 500; }
+    .about-side p { margin: 0; color: #68594b; font-size: 14px; }
+
+    /* Work and filters */
+    .work-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; }
+    .filter-button { min-height: 40px; padding: 8px 15px; border: 1px solid var(--line); border-radius: 30px; background: rgba(250,246,239,.62); color: #6f5d4b; font-size: 13px; font-weight: 600; cursor: pointer; transition: background .2s ease, color .2s ease, border-color .2s ease; }
+    .filter-button:hover { border-color: #c5a98d; color: var(--accent); }
+    .filter-button[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: #f7f1e8; }
+    .work-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .work-card { position: relative; display: flex; min-height: 292px; flex-direction: column; overflow: hidden; padding: 25px; border: 1px solid var(--line); border-radius: 7px; background: var(--paper-light); transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease; }
+    .work-card::before { position: absolute; top: 0; left: 0; width: 0; height: 2px; background: var(--accent); content: ""; transition: width .3s ease; }
+    .work-card:hover, .work-card:focus-within { transform: translateY(-4px); border-color: #c5a98d; box-shadow: var(--shadow); }
+    .work-card:hover::before, .work-card:focus-within::before { width: 100%; }
+    .work-type { margin: 0 0 10px; font-size: 21px; line-height: 1; }
+    .work-card h3 { margin: 0 0 9px; font-size: 24px; font-weight: 500; line-height: 1.2; }
+    .work-card > p { margin: 0 0 17px; color: #685a4c; font-size: 14px; }
+    .starter-label { display: inline-flex; align-self: flex-start; margin-top: auto; padding: 5px 9px; border: 1px solid rgba(217,201,180,.9); border-radius: 30px; color: var(--muted); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
+    .work-card details { margin-top: 14px; border-top: 1px solid var(--line); }
+    .work-card summary { display: flex; min-height: 44px; align-items: center; gap: 8px; padding-top: 10px; color: var(--accent); font-size: 13px; font-weight: 700; cursor: pointer; list-style: none; }
+    .work-card summary::-webkit-details-marker { display: none; }
+    .work-card summary::before { display: grid; width: 20px; height: 20px; flex: 0 0 20px; place-items: center; border: 1px solid var(--line); border-radius: 50%; content: "+"; font-size: 15px; font-weight: 400; transition: transform .2s ease; }
+    .work-card details[open] summary::before { transform: rotate(45deg); }
+    .work-card details p { margin: 0 0 13px; color: var(--muted); font-size: 13px; line-height: 1.65; }
+    .work-note { display: flex; gap: 12px; align-items: flex-start; margin: 19px 0 0; padding: 15px 17px; border-left: 2px solid var(--accent-soft); background: rgba(229,216,199,.38); color: #66584b; font-size: 13px; }
+    .work-note strong { color: var(--ink); }
+    .work-note span { color: var(--accent); font-size: 17px; line-height: 1.2; }
+    .filter-status { min-height: 20px; margin: 7px 0 0; color: var(--muted); font-size: 12px; }
+
+    /* Journey / timeline */
+    .journey-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(34px, 6vw, 76px); }
+    .journey-column > h3 { margin: 0 0 22px; font-size: 29px; font-weight: 500; }
+    .subsection { margin-top: 35px; }
+    .subsection:first-child { margin-top: 0; }
+    .subsection h4 { margin: 0 0 14px; font: 500 23px/1.2 var(--serif); }
+    .timeline-item { position: relative; padding: 0 0 22px 20px; border-left: 1px solid #c9b49d; }
+    .timeline-item:last-child { padding-bottom: 0; border-left-color: transparent; }
+    .timeline-item::before { position: absolute; top: 8px; left: -5px; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--paper); content: ""; }
+    .timeline-item h5 { margin: 0 0 4px; font: 600 15px/1.45 var(--sans); }
+    .timeline-item p { margin: 0; color: var(--muted); font-size: 13px; }
+    .timeline-item p + p { margin-top: 3px; }
+    .optional-note { margin: 13px 0 0; padding: 13px 15px; border: 1px dashed #cdbba5; border-radius: 5px; color: #6b5d50; font-size: 12px; }
+    .optional-note strong { color: var(--accent); }
+
+    /* Skills and learning */
+    .skills-panel { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(240px, .8fr); gap: clamp(25px, 5vw, 60px); padding: clamp(26px, 4vw, 40px); border: 1px solid var(--line); border-radius: 8px; background: rgba(250,246,239,.72); }
+    .skills-panel h3 { margin: 0 0 10px; font-size: 24px; font-weight: 500; }
+    .skills-panel p { margin: 0; color: #685a4c; font-size: 14px; }
+    .skill-group + .skill-group { margin-top: 22px; }
+    .skill-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px; }
+    .skill-list span { padding: 7px 11px; border: 1px solid var(--line); border-radius: 30px; background: rgba(241,233,222,.55); color: #6f5d4b; font-size: 12px; line-height: 1.4; }
+    .learning-card { padding-left: clamp(0px, 3vw, 28px); border-left: 1px solid var(--line); }
+    .learning-card .timeline-item { padding-bottom: 17px; }
+    .learning-card .timeline-item:last-child { padding-bottom: 0; }
+
+    /* Contact footer */
+    .contact { padding: 74px 24px 35px; background: var(--ink); color: #f7f1e8; text-align: center; }
+    .contact-script { margin: 0 0 5px; color: #e8bfa0; font-size: 27px; line-height: 1; }
+    .contact h2 { margin-bottom: 14px; font-size: clamp(38px, 5vw, 56px); }
+    .contact-copy { max-width: 500px; margin: 0 auto 20px; color: #d4c5b5; font-size: 15px; }
+    .contact-email { display: inline-block; max-width: 100%; color: #f7f1e8; font: 400 clamp(18px, 2.4vw, 23px)/1.4 var(--serif); overflow-wrap: anywhere; text-decoration-thickness: 1px; }
+    .contact-email:hover { color: #e8bfa0; }
+    .contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 9px; margin-top: 20px; }
+    .contact-actions button, .contact-actions a { display: inline-flex; min-height: 46px; align-items: center; justify-content: center; padding: 9px 16px; border: 1px solid rgba(247,241,232,.32); border-radius: 4px; background: transparent; color: #f7f1e8; font-size: 13px; text-decoration: none; cursor: pointer; transition: background .2s ease, border-color .2s ease, color .2s ease; }
+    .contact-actions button:hover, .contact-actions a:hover { border-color: #e8bfa0; background: rgba(247,241,232,.1); color: #fff; }
+    .copy-status { min-height: 22px; margin: 11px 0 0; color: #e8bfa0; font-size: 12px; }
+    .back-to-top { display: inline-flex; align-items: center; gap: 7px; margin-top: 19px; color: #e8bfa0; font-size: 13px; text-decoration: none; }
+    .back-to-top:hover { color: #fff; }
+    .back-to-top span { transition: transform .2s ease; }
+    .back-to-top:hover span { transform: translateY(-3px); }
+    .footer-bottom { margin-top: 40px; padding-top: 17px; border-top: 1px solid rgba(247,241,232,.16); color: #bcae9f; font-size: 12px; }
+
+    /* Motion is enabled only when JS and IntersectionObserver are available. */
+    .js-motion [data-reveal] { opacity: 0; transform: translateY(16px); transition: opacity .65s ease, transform .65s ease; }
+    .js-motion [data-reveal].is-visible { opacity: 1; transform: none; }
+    .js-ready .work-filters { visibility: visible; }
+
+    @media (max-width: 1100px) {
+      .portrait-note { right: 10px; }
+    }
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: minmax(0, 1.2fr) minmax(225px, .8fr); gap: 34px; }
+      .portrait-note { right: 10px; }
+      .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .work-card:last-child { grid-column: 1 / -1; min-height: 250px; }
+    }
+    @media (max-width: 680px) {
+      :root { --header-height: 68px; }
+      .shell { width: min(calc(100% - 36px), 520px); }
+      .nav-wrap { min-height: var(--header-height); }
+      .brand { font-size: 22px; }
+      .menu-toggle { display: inline-flex; }
+      .nav-links { display: none; position: absolute; top: calc(100% + 1px); left: -18px; right: -18px; z-index: 10; padding: 10px 18px 16px; border-bottom: 1px solid var(--line); background: rgba(241,233,222,.985); box-shadow: 0 14px 25px rgba(70,48,31,.08); flex-direction: column; align-items: stretch; gap: 0; }
+      .nav-links.is-open { display: flex; }
+      .nav-links a { min-height: 48px; padding: 11px 4px; border-bottom: 1px solid rgba(217,201,180,.55); }
+      .nav-links a::after { display: none; }
+      .nav-links a:last-child { border-bottom: 0; }
+      .hero { grid-template-columns: 1fr; gap: 35px; padding: 43px 0 57px; }
+      h1 { max-width: 13ch; font-size: clamp(43px, 11vw, 60px); }
+      .hero-copy { max-width: 500px; font-size: 16px; }
+      .hero-actions { align-items: stretch; gap: 9px 14px; }
+      .hero-actions .button { flex: 1 1 100%; }
+      .hero-actions .text-link { min-height: 46px; }
+      .portrait-wrap { width: min(66%, 255px); margin-top: 3px; }
+      .portrait-note { right: -19px; bottom: 44px; width: 88px; height: 88px; font-size: 17px; }
+      .section { padding: 54px 0; }
+      .section-heading { align-items: flex-start; flex-direction: column; gap: 8px; margin-bottom: 22px; }
+      .about-panel { grid-template-columns: 1fr; gap: 22px; padding: 27px 23px; }
+      .about-panel::after { top: -20px; right: 7px; font-size: 130px; }
+      .about-side { padding: 18px 0 0; border-top: 1px solid rgba(140,74,47,.22); border-left: 0; }
+      .work-grid { grid-template-columns: 1fr; gap: 13px; }
+      .work-card, .work-card:last-child { grid-column: auto; min-height: 0; padding: 22px; }
+      .work-note { align-items: flex-start; }
+      .journey-grid { grid-template-columns: 1fr; gap: 42px; }
+      .journey-column > h3 { margin-bottom: 18px; font-size: 27px; }
+      .skills-panel { grid-template-columns: 1fr; gap: 27px; padding: 25px 22px; }
+      .learning-card { padding: 22px 0 0; border-top: 1px solid var(--line); border-left: 0; }
+      .contact { padding: 58px 20px max(28px, env(safe-area-inset-bottom)); }
+      .footer-bottom { margin-top: 32px; }
+    }
+    @media (max-width: 380px) {
+      .shell { width: calc(100% - 30px); }
+      .brand { font-size: 20px; }
+      .portrait-wrap { width: min(72%, 235px); }
+      .hero-meta { gap: 7px 12px; }
+      .contact-actions { gap: 8px; }
+      .contact-actions button, .contact-actions a { flex: 1 1 calc(50% - 8px); }
+    }
+    @media (hover: none) {
+      .work-card:hover { transform: none; box-shadow: none; }
+      .button:hover { transform: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+    }
+
+
+    /* Compact tablet navigation: keep the header calm before links become cramped. */
+    @media (max-width: 760px) {
+      :root { --header-height: 68px; }
+      .nav-wrap { min-height: var(--header-height); }
+      .menu-toggle { display: inline-flex; flex: 0 0 46px; }
+      .nav-links {
+        display: none; position: absolute; top: calc(100% + 1px); left: 0; right: 0; z-index: 10;
+        padding: 10px 16px 16px; border: 1px solid rgba(217,201,180,.8); border-top: 0;
+        border-radius: 0 0 8px 8px; background: rgba(241,233,222,.985);
+        box-shadow: 0 14px 25px rgba(70,48,31,.08); flex-direction: column; align-items: stretch; gap: 0;
+      }
+      .nav-links.is-open { display: flex; }
+      .nav-links a { min-height: 48px; padding: 11px 4px; border-bottom: 1px solid rgba(217,201,180,.55); }
+      .nav-links a::after { display: none; }
+      .nav-links a:last-child { border-bottom: 0; }
+      .nav-links a[aria-current="location"] { color: var(--accent); font-weight: 700; }
+    }
+
+    /* Responsive refinements that retain the original warm editorial styling. */
+    .shell, .hero > *, .about-panel > *, .journey-grid > *, .skills-panel > *, .work-card { min-width: 0; }
+    .brand { max-width: calc(100% - 62px); overflow: hidden; text-overflow: ellipsis; }
+    .hero-copy, .about-copy, .section-heading > p, .work-card > p, .timeline-item p { overflow-wrap: anywhere; }
+    .button, .filter-button, .menu-toggle, .contact-actions a, .contact-actions button { touch-action: manipulation; }
+
+    @media (max-width: 680px) {
+      .hero-actions { gap: 8px 10px; }
+      .hero-actions > .button:first-child { flex: 1 1 100%; }
+      .hero-actions > .button-light { flex: 1 1 calc(55% - 10px); }
+      .hero-actions > .text-link { flex: 1 1 calc(45% - 10px); justify-content: center; }
+      .filter-button { min-height: 44px; padding-inline: 14px; }
+      .work-card summary { min-height: 48px; }
+      .contact-actions a, .contact-actions button { min-height: 48px; }
+      .section-heading > p { max-width: 42ch; }
+      .portrait-caption { flex-wrap: wrap; line-height: 1.5; }
+    }
+
+    @media (max-width: 380px) {
+      .brand { font-size: 19px; }
+      h1 { font-size: clamp(40px, 11vw, 48px); }
+      .hero-actions > .button-light { flex-basis: 100%; }
+      .hero-actions > .text-link { flex-basis: 100%; justify-content: flex-start; }
+      .filter-button { padding-inline: 12px; font-size: 12px; }
+      .work-card, .work-card:last-child { padding: 19px; }
+      .portrait-note { right: -12px; }
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .filter-button:hover { transform: translateY(-1px); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .js-motion [data-reveal] { opacity: 1; transform: none; }
+    }
+
+    /* The résumé view is assembled from the visible page content before printing. */
+    #print-resume { display: none; }
+    @media print {
+      @page { size: A4; margin: 16mm; }
+      html, body { width: 100%; min-width: 0; background: #fff !important; color: #29231e !important; }
+      body * { visibility: hidden !important; }
+      #print-resume, #print-resume * { visibility: visible !important; }
+      #print-resume { position: absolute; inset: 0 auto auto 0; display: block !important; width: 100%; background: #fff; color: #29231e; font: 10.5pt/1.45 Arial, sans-serif; }
+      #print-resume h1 { max-width: none; margin: 0 0 3mm; color: #29231e; font: 22pt/1.1 Georgia, serif; letter-spacing: 0; }
+      #print-resume .print-subtitle { margin: 0 0 2mm; color: #6d4b38; font-size: 10pt; font-weight: bold; }
+      #print-resume .print-contact { margin: 0 0 6mm; color: #63584e; font-size: 9pt; overflow-wrap: anywhere; }
+      #print-resume h2 { margin: 5mm 0 2mm; padding-bottom: 1mm; border-bottom: .5pt solid #cbbba9; color: #6d4b38; font: bold 11pt Arial, sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+      #print-resume p { margin: 0 0 2mm; }
+      #print-resume .print-entry { margin: 0 0 2.5mm; }
+      #print-resume .print-entry strong { display: block; }
+      #print-resume .print-muted { color: #62584f; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="page-header">
+    <div class="shell nav-wrap">
+      <a class="brand" href="#top" id="brand-name" aria-label="Your Name home">your name</a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#work">Selected work</a>
+        <a href="#journey">My journey</a>
+        <a href="#skills">Skills & learning</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+    <section class="hero" id="top" aria-labelledby="hero-title" data-reveal>
+      <div>
+        <p class="eyebrow">hello, I'm <span data-profile-name>Your Name</span></p>
+        <h1 id="hero-title">A student turning <em>curiosity into meaningful work.</em></h1>
+        <p class="hero-copy" id="hero-summary">I'm studying [your degree or subject] at [your college or university]. I'm curious about [your interests] and enjoy learning by exploring ideas, making things and working with others.</p>
+        <div class="hero-meta" aria-label="Student details">
+          <span id="profile-degree">[Degree / major]</span>
+          <span id="profile-location">[City, country]</span>
+        </div>
+        <div class="hero-actions">
+          <a class="button" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
+          <button class="button button-light" id="print-resume-button" type="button" aria-describedby="print-help">Save résumé as PDF <span aria-hidden="true">↓</span></button>
+          <a class="text-link" href="#contact">Say hello <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="hero-note" id="print-help">The résumé opens in your print dialog. Choose “Save as PDF” to download it.</p>
+      </div>
+      <div class="portrait-wrap">
+        <div class="portrait-frame" role="img" aria-label="Initials placeholder for your profile photo">
+          <span class="portrait-initials" id="profile-initials" aria-hidden="true">YN</span>
+        </div>
+        <div class="portrait-note" aria-hidden="true">curious<br>by nature</div>
+        <div class="portrait-caption"><span id="portrait-study">Student · [Your field]</span><span id="portrait-place">[Your city]</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title" data-reveal>
+      <div class="about-panel">
+        <div class="about-main">
+          <p class="section-kicker">a little introduction</p>
+          <h2 id="about-title">A little about me</h2>
+          <p class="about-copy" id="about-copy">I'm someone who enjoys asking questions, learning new things and finding ways to put ideas into practice. At college, I'm exploring [subjects or interests]. Outside class, I enjoy [hobbies, communities or creative interests]. I'm still figuring things out, and that's part of the story.</p>
+        </div>
+        <aside class="about-side" aria-label="A note about this portfolio">
+          <h3>A work in progress</h3>
+          <p>Your portfolio can grow with you. Start with a class assignment, a skill you're learning or a club activity. Add internships and bigger milestones when they happen.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-title" data-reveal>
+      <div class="section-heading">
+        <div><p class="section-kicker">small things, big learning</p><h2 id="work-title">Selected work</h2></div>
+        <p>A few useful ways to show what you can do — formal experience is not a requirement.</p>
+      </div>
+      <div class="work-filters" role="group" aria-label="Filter portfolio examples">
+        <button class="filter-button" type="button" data-filter="all" aria-pressed="true">Everything</button>
+        <button class="filter-button" type="button" data-filter="academic" aria-pressed="false">Academic</button>
+        <button class="filter-button" type="button" data-filter="practical" aria-pressed="false">Practical & creative</button>
+        <button class="filter-button" type="button" data-filter="community" aria-pressed="false">Community</button>
+      </div>
+      <div class="work-grid" id="work-grid">
+        <article class="work-card" data-category="academic">
+          <p class="work-type">coursework</p>
+          <h3>A class assignment</h3>
+          <p>A strong essay, case study, lab report, research question or presentation can show how you think and communicate.</p>
+          <span class="starter-label">starter prompt · academic</span>
+          <details>
+            <summary>How to present it</summary>
+            <p><strong>Question:</strong> What were you asked to explore? <strong>Your contribution:</strong> What did you research, analyse or make? <strong>Learning:</strong> What would you do differently next time?</p>
+          </details>
+        </article>
+        <article class="work-card" data-category="practical">
+          <p class="work-type">something you made</p>
+          <h3>A practical or creative piece</h3>
+          <p>A spreadsheet, prototype, design, campaign, code sample, article, experiment or other piece of work.</p>
+          <span class="starter-label">starter prompt · practical</span>
+          <details>
+            <summary>How to present it</summary>
+            <p><strong>Purpose:</strong> What problem or brief did it address? <strong>Tools:</strong> What did you use? <strong>Result:</strong> Link to the work or describe what you learned while making it.</p>
+          </details>
+        </article>
+        <article class="work-card" data-category="community">
+          <p class="work-type">working with others</p>
+          <h3>A team contribution</h3>
+          <p>A club, competition, volunteering activity, student event, sports team or position of responsibility.</p>
+          <span class="starter-label">starter prompt · community</span>
+          <details>
+            <summary>How to present it</summary>
+            <p><strong>Your role:</strong> What were you responsible for? <strong>People:</strong> Who did you work with or support? <strong>Impact:</strong> What changed, or what did the experience teach you?</p>
+          </details>
+        </article>
+      </div>
+      <p class="filter-status" id="filter-status" aria-live="polite"></p>
+      <p class="work-note"><span aria-hidden="true">✳</span><span><strong>Just getting started?</strong> Your first entry can be a class project, workshop, personal experiment or contribution to a campus activity. Replace these starter prompts with real work, and remove any card that doesn't fit you.</span></p>
+    </section>
+
+    <section class="section" id="journey" aria-labelledby="journey-title" data-reveal>
+      <div class="section-heading">
+        <div><p class="section-kicker">where I've been, what I'm learning</p><h2 id="journey-title">My journey so far</h2></div>
+        <p>Keep the entries that tell your story. You do not need to fill every line.</p>
+      </div>
+      <div class="journey-grid">
+        <div class="journey-column">
+          <h3>Education</h3>
+          <div id="education-list">
+            <div class="timeline-item">
+              <h5>[Degree / programme / major]</h5>
+              <p>[College or university] · [Start year – expected graduation]</p>
+              <p>Relevant subjects: [Add a few subjects, modules or areas you enjoy]</p>
+            </div>
+            <div class="timeline-item">
+              <h5>[Previous qualification — optional]</h5>
+              <p>[School or institution] · [Year completed]</p>
+              <p>[Add a detail only if it is relevant to the story you want to tell]</p>
+            </div>
+          </div>
+          <div class="subsection">
+            <h4>Courses & certifications</h4>
+            <div id="course-list">
+              <div class="timeline-item">
+                <h5>[Course or certification name]</h5>
+                <p>[Provider] · [Year]</p>
+              </div>
+            </div>
+            <p class="optional-note"><strong>Optional:</strong> Include relevant courses, workshops or online learning. Don't list a course you haven't completed as a certification.</p>
+          </div>
+        </div>
+
+        <div class="journey-column">
+          <h3>Experience & involvement</h3>
+          <div id="experience-list">
+            <div class="timeline-item">
+              <h5>[Internship, part-time role or volunteering]</h5>
+              <p>[Organisation] · [Dates]</p>
+              <p>[Describe what you contributed, supported or learned.]</p>
+            </div>
+            <div class="timeline-item">
+              <h5>[Club, committee, competition or event]</h5>
+              <p>[Team or organisation] · [Dates]</p>
+              <p>[Add your role, responsibility or contribution.]</p>
+            </div>
+          </div>
+          <div class="subsection">
+            <h4>Achievements & extracurriculars</h4>
+            <div id="achievement-list">
+              <div class="timeline-item">
+                <h5>[Award, competition, publication or milestone]</h5>
+                <p>[Organiser] · [Year]</p>
+              </div>
+              <div class="timeline-item">
+                <h5>[Volunteering, creative or personal activity]</h5>
+                <p>[Your contribution or what it means to you]</p>
+              </div>
+            </div>
+            <p class="optional-note"><strong>No internship yet?</strong> That's okay. Show a class project, student society, campus event, family responsibility or independent learning instead — only include what is true for you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title" data-reveal>
+      <div class="section-heading">
+        <div><p class="section-kicker">the things I bring with me</p><h2 id="skills-title">Skills & learning</h2></div>
+        <p>Choose skills you can explain or demonstrate. A short, honest list is stronger than a long one.</p>
+      </div>
+      <div class="skills-panel">
+        <div>
+          <div class="skill-group">
+            <h3>Skills to showcase</h3>
+            <p>Replace these examples with skills that match your subject and experience.</p>
+            <div class="skill-list" id="skill-list" aria-label="Example skills">
+              <span>[Research / analysis]</span><span>[Writing / communication]</span><span>[Excel / spreadsheets]</span><span>[Coding / technical tools]</span><span>[Design / creative tools]</span><span>[Presentation / teamwork]</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Interests</h3>
+            <p id="interest-copy">[Add the subjects, questions, activities or creative interests you're exploring.]</p>
+          </div>
+        </div>
+        <aside class="learning-card">
+          <h3>Currently learning</h3>
+          <div id="learning-list">
+            <div class="timeline-item">
+              <h5>[A subject, tool or skill]</h5>
+              <p>[What you're doing to learn it]</p>
+            </div>
+            <div class="timeline-item">
+              <h5>[Another area of curiosity]</h5>
+              <p>[A course, book, project or practice routine]</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact" id="contact">
+    <p class="contact-script">I'd love to hear from you</p>
+    <h2>Let's have a chat.</h2>
+    <p class="contact-copy">Have a question, opportunity, idea or project in mind? Send me a note.</p>
+    <a class="contact-email" id="contact-email" href="mailto:your.email@example.com">your.email@example.com</a>
+    <div class="contact-actions">
+      <button type="button" id="copy-email">Copy email address</button>
+      <a class="social-link" data-social="linkedin" href="" target="_blank" rel="noopener noreferrer" hidden>LinkedIn ↗</a>
+      <a class="social-link" data-social="github" href="" target="_blank" rel="noopener noreferrer" hidden>GitHub ↗</a>
+      <a class="social-link" data-social="instagram" href="" target="_blank" rel="noopener noreferrer" hidden>Instagram ↗</a>
+      <a class="social-link" data-social="portfolio" href="" target="_blank" rel="noopener noreferrer" hidden>More work ↗</a>
+    </div>
+    <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+    <a class="back-to-top" href="#top">Back to the top <span aria-hidden="true">↑</span></a>
+    <div class="footer-bottom">© <span id="year"></span> <span data-profile-name>Your Name</span> · Made with care.</div>
+  </footer>
+
+  <section id="print-resume" aria-label="Résumé for printing"></section>
+
+  <script>
+    (() => {
+      'use strict';
+
+      /*
+        PERSONALISE THIS OBJECT FIRST.
+        Keep social profile values blank until you have a real URL. The links
+        remain hidden until a valid HTTPS URL is added.
+      */
+      const PROFILE = {
+        name: 'Your Name',
+        initials: 'YN',
+        photo: '', // Optional: add a relative image path, e.g. 'images/profile.jpg'.
+        degree: '[Degree / major]',
+        location: '[City, country]',
+        email: 'your.email@example.com',
+        links: {
+          linkedin: '',
+          github: '',
+          instagram: '',
+          portfolio: ''
+        }
+      };
+
+      const $ = (selector, root = document) => root.querySelector(selector);
+      const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+      const menuButton = $('.menu-toggle');
+      const navigation = $('#primary-navigation');
+      const header = $('#page-header');
+      const navLinks = $$('a', navigation);
+
+      // Profile details are centralised so they can be changed once.
+      $$('[data-profile-name]').forEach((node) => { node.textContent = PROFILE.name; });
+      $('#brand-name').textContent = PROFILE.name.toLowerCase();
+      $('#brand-name').setAttribute('aria-label', `${PROFILE.name} home`);
+      $('#profile-initials').textContent = PROFILE.initials;
+      if (typeof PROFILE.photo === 'string' && PROFILE.photo.trim()) {
+        const photo = document.createElement('img');
+        const initials = $('#profile-initials');
+        photo.className = 'portrait-photo';
+        photo.alt = `${PROFILE.name} portrait`;
+        photo.loading = 'lazy';
+        photo.decoding = 'async';
+        photo.addEventListener('load', () => {
+          initials.hidden = true;
+          $('.portrait-frame').setAttribute('aria-label', `${PROFILE.name} profile photo`);
+        }, { once: true });
+        photo.addEventListener('error', () => {
+          photo.remove();
+          initials.hidden = false;
+          $('.portrait-frame').setAttribute('aria-label', `Initials placeholder for ${PROFILE.name}`);
+        }, { once: true });
+        photo.src = PROFILE.photo.trim();
+        $('.portrait-frame').appendChild(photo);
+      }
+      $('#profile-degree').textContent = PROFILE.degree;
+      $('#profile-location').textContent = PROFILE.location;
+      $('#portrait-study').textContent = `Student · ${PROFILE.degree}`;
+      $('#portrait-place').textContent = PROFILE.location;
+      $('#contact-email').textContent = PROFILE.email;
+      $('#contact-email').href = `mailto:${PROFILE.email}`;
+      $('#year').textContent = new Date().getFullYear();
+
+      $$('[data-social]').forEach((link) => {
+        const url = PROFILE.links[link.dataset.social];
+        if (typeof url === 'string' && /^https:\/\//i.test(url.trim())) {
+          link.href = url.trim();
+          link.hidden = false;
+        }
+      });
+
+      // Mobile menu: closes on navigation, outside click, Escape and desktop resize.
+      const setMenuOpen = (open, returnFocus = false) => {
+        menuButton.setAttribute('aria-expanded', String(open));
+        menuButton.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+        navigation.classList.toggle('is-open', open);
+        if (returnFocus) menuButton.focus();
+      };
+      menuButton.addEventListener('click', () => {
+        setMenuOpen(menuButton.getAttribute('aria-expanded') !== 'true');
+      });
+      navLinks.forEach((link) => link.addEventListener('click', () => setMenuOpen(false)));
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') setMenuOpen(false, true);
+      });
+      document.addEventListener('click', (event) => {
+        if (menuButton.getAttribute('aria-expanded') === 'true' && !navigation.contains(event.target) && !menuButton.contains(event.target)) setMenuOpen(false);
+      });
+      window.addEventListener('resize', () => {
+        if (window.innerWidth > 760) setMenuOpen(false);
+      }, { passive: true });
+
+      // Portfolio category filters. All cards remain visible when JavaScript is unavailable.
+      const filterButtons = $$('.filter-button');
+      const workCards = $$('.work-card');
+      const filterStatus = $('#filter-status');
+      const filterNames = { all: 'all examples', academic: 'academic examples', practical: 'practical and creative examples', community: 'community examples' };
+      filterButtons.forEach((button) => {
+        button.addEventListener('click', () => {
+          const filter = button.dataset.filter;
+          let visible = 0;
+          filterButtons.forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
+          workCards.forEach((card) => {
+            const show = filter === 'all' || card.dataset.category === filter;
+            card.hidden = !show;
+            if (show) visible += 1;
+          });
+          filterStatus.textContent = `Showing ${visible} ${filterNames[filter]}.`;
+        });
+      });
+
+      // Copy contact email with a fallback for browsers without Clipboard API access.
+      const copyButton = $('#copy-email');
+      const copyStatus = $('#copy-status');
+      copyButton.addEventListener('click', async () => {
+        const email = PROFILE.email.trim();
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(email);
+          } else {
+            const temporary = document.createElement('textarea');
+            temporary.value = email;
+            temporary.setAttribute('readonly', '');
+            temporary.setAttribute('aria-hidden', 'true');
+            temporary.style.position = 'fixed';
+            temporary.style.opacity = '0';
+            document.body.appendChild(temporary);
+            temporary.select();
+            const copied = document.execCommand('copy');
+            temporary.remove();
+            if (!copied) throw new Error('Clipboard unavailable');
+          }
+          copyStatus.textContent = 'Email address copied.';
+          copyButton.textContent = 'Copied ✓';
+          copyButton.setAttribute('aria-label', 'Email address copied');
+        } catch (error) {
+          copyStatus.textContent = 'Copy is unavailable here. Select the email address above instead.';
+          copyButton.textContent = 'Copy email address';
+          copyButton.removeAttribute('aria-label');
+        }
+      });
+
+      // Header depth and current-section navigation state.
+      const updateHeader = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
+      updateHeader();
+      window.addEventListener('scroll', updateHeader, { passive: true });
+      if ('IntersectionObserver' in window) {
+        const sectionObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const activeId = entry.target.id;
+            navLinks.forEach((link) => {
+              if (link.getAttribute('href') === `#${activeId}`) link.setAttribute('aria-current', 'location');
+              else link.removeAttribute('aria-current');
+            });
+          });
+        }, { rootMargin: '-28% 0px -62% 0px' });
+        ['about', 'work', 'journey', 'skills', 'contact'].forEach((id) => {
+          const section = document.getElementById(id);
+          if (section) sectionObserver.observe(section);
+        });
+        window.addEventListener('hashchange', () => {
+          const activeId = location.hash.slice(1);
+          navLinks.forEach((link) => {
+            if (link.getAttribute('href') === `#${activeId}`) link.setAttribute('aria-current', 'location');
+            else link.removeAttribute('aria-current');
+          });
+        });
+
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+        document.body.classList.add('js-motion');
+        $$('[data-reveal]').forEach((section) => revealObserver.observe(section));
+      }
+
+      // Build a print-friendly résumé from the content currently shown on the page.
+      const printRoot = $('#print-resume');
+      const makeText = (tag, text, className = '') => {
+        const node = document.createElement(tag);
+        if (className) node.className = className;
+        node.textContent = text;
+        return node;
+      };
+      const plainText = (node) => node ? node.innerText.replace(/\s+/g, ' ').trim() : '';
+      const addResumeSection = (title, entries) => {
+        const content = entries.map((entry) => typeof entry === 'string' ? entry : plainText(entry)).filter(Boolean);
+        if (!content.length) return;
+        printRoot.appendChild(makeText('h2', title));
+        content.forEach((text) => printRoot.appendChild(makeText('p', text, 'print-entry')));
+      };
+      const buildResume = () => {
+        printRoot.replaceChildren();
+        printRoot.appendChild(makeText('h1', PROFILE.name));
+        printRoot.appendChild(makeText('p', `${PROFILE.degree} · ${PROFILE.location}`, 'print-subtitle'));
+        printRoot.appendChild(makeText('p', PROFILE.email, 'print-contact'));
+        addResumeSection('Profile', [plainText($('#hero-summary')), plainText($('#about-copy'))]);
+        addResumeSection('Education', $$('#education-list .timeline-item'));
+        addResumeSection('Experience & involvement', $$('#experience-list .timeline-item'));
+        addResumeSection('Achievements & extracurriculars', $$('#achievement-list .timeline-item'));
+        addResumeSection('Selected work', $$('.work-card').map((card) => `${plainText($('h3', card))}. ${plainText($('.work-card > p:not(.work-type)', card))}`));
+        addResumeSection('Courses & certifications', $$('#course-list .timeline-item'));
+        addResumeSection('Skills', $$('#skill-list span').map((item) => plainText(item)));
+        addResumeSection('Currently learning', $$('#learning-list .timeline-item'));
+      };
+      $('#print-resume-button').addEventListener('click', () => {
+        buildResume();
+        window.print();
+      });
+
+      // Mark JS enhancement only after the functional controls are initialised.
+      document.documentElement.classList.add('js-ready');
+    })();
+  </script>
+</body>
+</html>

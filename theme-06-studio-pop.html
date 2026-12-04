@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#ffdf18" />
+<meta name="description" content="Studio Pop — a playful fictional creative studio website sample." />
+<title>Studio Pop — Designing Brands That Shine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=DM+Serif+Display:ital@0;1&family=Oswald:wght@500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+:root{--yellow:#ffdf18;--pink:#ed55b5;--pink-dark:#ce3c98;--blue:#78baf0;--blue-deep:#498bc9;--ink:#25232b;--paper:#fffdf4;--cream:#fff9e9;--lav:#f8d3ec;--green:#b9e767;--orange:#ff985c;--muted:#696373;--shadow:0 18px 45px #24212a18;--radius:8px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:26px}body{margin:0;background:var(--yellow);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;overflow-x:hidden}body.modal-open{overflow:hidden}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--blue-deep);outline-offset:3px}.outer-shell{padding:27px 28px 0;background:var(--yellow)}
+/* HERO */
+.hero{position:relative;min-height:680px;height:min(850px,calc(100svh - 55px));max-height:850px;overflow:hidden;border-radius:5px;background:radial-gradient(ellipse at 13% 16%,#ffffff42,transparent 35%),radial-gradient(ellipse at 76% 72%,#ffffff38,transparent 30%),linear-gradient(145deg,#76baf0 0%,#7cbaf0 48%,#7db6e7 100%);isolation:isolate}
+.hero:before,.hero:after{content:"";position:absolute;z-index:-1;pointer-events:none;filter:blur(21px);opacity:.5;border-radius:50%}.hero:before{width:520px;height:140px;background:#ffffff9c;left:29%;top:72%;transform:rotate(-8deg)}.hero:after{width:370px;height:100px;background:#ffffff7a;right:-3%;top:22%;transform:rotate(18deg)}
+.cloud{position:absolute;z-index:-1;opacity:.28;filter:blur(12px);height:65px;width:260px;border-radius:50%;background:#fff;pointer-events:none}.cloud:before,.cloud:after{content:"";position:absolute;background:inherit;border-radius:50%}.cloud:before{width:110px;height:90px;left:35px;top:-35px}.cloud:after{width:135px;height:95px;right:25px;top:-28px}.cloud.one{left:18%;top:43%;transform:scale(.85)}.cloud.two{right:8%;bottom:9%;transform:scale(1.2)}.cloud.three{left:44%;top:8%;transform:scale(.58);opacity:.19}
+.nav{height:84px;padding:0 24px;display:flex;align-items:center;gap:10px;position:relative;z-index:30}.brand-mark{font-size:27px;line-height:1;transform:rotate(-12deg);margin-right:27px;filter:drop-shadow(1px 2px 0 #0002)}.nav-links{display:flex;align-items:center;gap:6px}.nav-link,.nav-note{border:1px solid #ffffffad;background:#ffffff16;color:#fff;border-radius:30px;padding:8px 13px;font-size:10px;white-space:nowrap;transition:.25s ease;backdrop-filter:blur(4px)}.nav-link:hover,.nav-link.active,.nav-note:hover{background:#fff;color:#3e75a8;transform:translateY(-2px)}.nav-spacer{flex:1}.nav-note{font-size:10px;padding:8px 14px}.nav-cta{border:0;border-radius:30px;padding:10px 16px;background:var(--yellow);color:var(--ink);font-weight:900;font-size:10px;box-shadow:0 4px 0 #00000014;transition:.2s}.nav-cta:hover{transform:translateY(-3px) rotate(-2deg);box-shadow:0 7px 0 #00000014}.menu-toggle{display:none;border:1px solid #ffffffcc;border-radius:50%;width:42px;height:42px;background:#ffffff22;color:#fff;font-size:20px}
+.hero-copy{position:absolute;z-index:8;left:50%;top:48%;width:min(650px,66%);transform:translate(-50%,-50%);text-align:center;pointer-events:none}.paper{position:relative;background:var(--paper);padding:24px 28px 25px;display:inline-block;min-width:min(620px,100%);clip-path:polygon(2% 15%,12% 10%,29% 13%,38% 1%,56% 0%,62% 8%,80% 12%,91% 5%,96% 22%,94% 37%,100% 51%,95% 66%,98% 84%,82% 91%,65% 87%,52% 99%,34% 94%,19% 98%,10% 88%,0 83%,4% 65%,0 47%);filter:drop-shadow(0 12px 2px #24212a1f)}.headline{margin:4px 0 0;font-family:'Oswald',Impact,sans-serif;font-weight:700;text-transform:uppercase;line-height:.91;letter-spacing:-1.5px;color:var(--pink);font-size:clamp(42px,5.2vw,66px);text-shadow:2px 2px 0 var(--ink),3px 3px 0 #fff}.headline .line-two{display:block;margin-top:17px}.script-word{position:absolute;font-family:'Pacifico',cursive;color:var(--yellow);font-size:clamp(46px,5.1vw,64px);font-weight:400;line-height:1;left:67%;top:9%;transform:rotate(-9deg);-webkit-text-stroke:1.1px #29252a;text-shadow:2px 4px 0 #29252a,4px 6px #0002;white-space:nowrap}.pixel-word{display:inline-block;color:var(--pink);font-family:'Oswald',sans-serif;letter-spacing:-2px;text-shadow:2px 0 var(--ink),-2px 0 var(--ink),0 2px var(--ink),0 -2px var(--ink),3px 3px 0 #fff}.sparkle{position:absolute;color:var(--yellow);font-size:31px;text-shadow:1px 2px 0 var(--ink);left:59%;top:61%;transform:rotate(9deg)}.tagline{display:flex;justify-content:center;gap:7px;flex-wrap:wrap;margin:20px auto 0;max-width:465px;position:relative;z-index:8}.tag{background:#fff7ff;color:#c44b9e;font-size:14px;padding:5px 8px;box-shadow:0 3px 0 #32253f14;transform:rotate(-1.5deg)}.tag:nth-child(2n){transform:rotate(1.4deg)}.tag.dark{background:var(--pink-dark);color:#fff}
+.product{position:absolute;z-index:12;display:block;border:0;padding:0;background:transparent;filter:drop-shadow(0 14px 8px #23303e30);transition:transform .45s cubic-bezier(.2,.8,.2,1),filter .3s;cursor:pointer;transform-style:preserve-3d}.product:hover{filter:drop-shadow(0 22px 11px #23303e36)}.product:focus-visible{outline:3px dashed #fff;outline-offset:7px;border-radius:15px}.product svg{display:block;width:100%;height:100%;overflow:visible;pointer-events:none}.pouch{width:235px;height:245px;left:4%;top:40%;transform:rotate(10deg)}.jar{width:172px;height:205px;left:36%;bottom:-1.5%;transform:rotate(12deg)}.cup{width:175px;height:235px;right:14%;bottom:-1%;transform:rotate(-12deg)}.sticky{position:absolute;z-index:10;width:108px;min-height:91px;padding:16px 9px 10px;text-align:center;box-shadow:0 9px 15px #1e334c1f;font-family:'DM Serif Display',serif;font-size:14px;line-height:1.1;pointer-events:none}.sticky small{display:block;font-family:'DM Sans',sans-serif;font-size:8px;text-transform:uppercase;letter-spacing:1px;margin-top:6px}.sticky.pink{right:7%;top:54%;background:#f58ac7;color:#4b2440;transform:rotate(9deg)}.sticky.green{left:6%;bottom:0;background:var(--green);color:#28572d;transform:rotate(-8deg)}.tape{position:absolute;width:45px;height:13px;background:#ffe21b;top:-5px;left:33px;transform:rotate(-19deg);box-shadow:0 1px 2px #0001}.doodle{position:absolute;color:#fff;font-size:35px;font-family:'DM Serif Display',serif;z-index:10;opacity:.95;pointer-events:none}.doodle.a{left:7%;top:73%;transform:rotate(-24deg)}.doodle.b{right:3%;top:49%;transform:rotate(22deg)}.doodle.c{right:38%;bottom:8%;transform:rotate(17deg)}.cursor-hand{position:absolute;left:6.4%;top:45%;z-index:13;font-size:24px;filter:drop-shadow(1px 1px 0 #333);animation:point 2.4s ease-in-out infinite;pointer-events:none}@keyframes point{0%,100%{transform:translateY(0) rotate(-12deg)}50%{transform:translateY(-7px) rotate(-12deg)}}.bottom-hint{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#ffffffc2;white-space:nowrap;z-index:15}
+/* SHARED SECTIONS */
+.section-shell{padding:0 28px 28px;background:var(--yellow)}.section{border-radius:5px;padding:92px 8%;position:relative;overflow:hidden}.section-kicker{font-size:11px;font-weight:900;letter-spacing:2px;text-transform:uppercase;color:#a6468b}.section-title{font-family:'Oswald',Impact,sans-serif;text-transform:uppercase;font-size:clamp(40px,6vw,72px);line-height:.98;margin:14px 0 20px;letter-spacing:-1px}.section-title em{font-family:'Pacifico',cursive;text-transform:none;color:var(--pink);font-size:.95em;font-weight:400}.section-intro{max-width:530px;font-size:15px;line-height:1.8;color:#514b59}.eyebrow-pill{display:inline-flex;gap:7px;align-items:center;padding:8px 13px;background:#fff;border-radius:30px;font-size:11px;font-weight:800;box-shadow:0 4px 0 #0000000a}.primary-btn,.secondary-btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;border:0;border-radius:30px;padding:14px 20px;font-size:12px;font-weight:900;transition:.2s;box-shadow:0 5px 0 #00000012}.primary-btn{background:var(--yellow);color:var(--ink)}.secondary-btn{background:var(--ink);color:#fff}.primary-btn:hover,.secondary-btn:hover{transform:translateY(-3px) rotate(-1deg);box-shadow:0 8px 0 #00000012}.text-link{border:0;background:transparent;padding:0;color:#a13d80;font-weight:900;text-decoration:underline;text-underline-offset:4px}.about{background:var(--cream);display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}.about-art{min-height:300px;display:grid;place-items:center;position:relative}.about-sticker{width:270px;height:260px;background:var(--yellow);clip-path:polygon(4% 8%,91% 0,100% 89%,12% 100%);display:grid;place-items:center;transform:rotate(5deg);filter:drop-shadow(0 15px 0 #0000000a)}.about-sticker span{font-family:'Pacifico',cursive;font-size:65px;color:var(--pink);transform:rotate(-13deg);text-shadow:2px 3px var(--ink)}.about-star{position:absolute;font-size:52px;right:8%;top:9%;color:var(--pink);transform:rotate(12deg)}.about-note{position:absolute;right:4%;bottom:3%;background:#f8d3ec;padding:14px 18px;font-family:'DM Serif Display',serif;transform:rotate(-7deg);box-shadow:0 8px 15px #00000014}
+.clients{background:#78baf0;padding-top:50px;padding-bottom:54px;text-align:center;color:#fff}.clients .section-kicker{color:#fff}.client-row{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:clamp(20px,5vw,65px);margin-top:35px}.client-word{font-family:'Oswald',sans-serif;font-size:clamp(22px,3vw,35px);font-weight:700;letter-spacing:-1px;text-shadow:2px 3px #2b5c8b55;opacity:.96}.client-word:nth-child(2){font-family:'DM Serif Display',serif;font-style:italic}.client-word:nth-child(3){font-family:'Pacifico',cursive;font-size:28px}.client-word:nth-child(4){letter-spacing:4px;font-size:27px}
+.portfolio{background:#f8d3ec}.portfolio-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:28px}.filter-row{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 28px}.filter-btn{border:1px solid #b95f9b70;background:#ffffff72;color:#623653;padding:9px 15px;border-radius:30px;font-size:11px;font-weight:900;transition:.2s}.filter-btn:hover,.filter-btn.active{background:var(--ink);color:#fff;border-color:var(--ink);transform:translateY(-2px)}.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.work-card{min-height:310px;border:0;border-radius:4px;padding:18px;position:relative;overflow:hidden;text-align:left;transition:transform .3s,box-shadow .3s;box-shadow:0 7px 0 #271f2a14;cursor:pointer}.work-card:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 14px 0 #271f2a12}.work-card[hidden]{display:none}.work-card:nth-child(1){background:#d5f39b}.work-card:nth-child(2){background:#ffd26a}.work-card:nth-child(3){background:#b8d9ff}.work-card:nth-child(4){background:#f8a8d5}.work-top{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;font-weight:900;position:relative;z-index:2}.work-name{font-family:'Oswald',sans-serif;font-size:37px;line-height:.95;text-transform:uppercase;position:absolute;left:20px;bottom:27px;z-index:2;max-width:180px}.work-label{font-size:9px;font-weight:900;letter-spacing:1.7px;position:absolute;left:20px;bottom:14px;z-index:2}.work-shape{position:absolute;width:170px;height:190px;right:15px;top:48px;border-radius:48% 52% 40% 60%;background:#f3a2ca;transform:rotate(18deg);box-shadow:inset -12px -15px #0000000b}.work-card:nth-child(2) .work-shape{background:#f58d4e;border-radius:22px;transform:rotate(-11deg);width:145px;height:175px}.work-card:nth-child(3) .work-shape{background:#fff6d3;border-radius:50% 50% 12% 12%;transform:rotate(8deg);height:195px}.work-card:nth-child(4) .work-shape{background:#8cd1bd;border-radius:50% 14% 50% 20%;transform:rotate(24deg)}.work-symbol{position:absolute;right:45px;top:85px;z-index:1;font-size:74px;filter:drop-shadow(2px 5px #00000019);transform:rotate(-10deg)}.work-card:nth-child(2) .work-symbol{right:52px;top:92px}.work-card:nth-child(3) .work-symbol{right:52px;top:88px}.work-card:nth-child(4) .work-symbol{right:50px;top:94px}.portfolio-foot{display:flex;justify-content:space-between;gap:15px;align-items:center;margin-top:25px;font-size:12px;color:#62465a}
+.testimonials{background:#fff9e9;display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}.quote-panel{background:#d6efff;padding:34px 38px;min-height:255px;position:relative;box-shadow:8px 8px 0 #0000000b;transform:rotate(1deg)}.quote-mark{font-family:Georgia,serif;font-size:80px;line-height:.7;color:var(--pink)}.quote-text{font-family:'DM Serif Display',serif;font-size:clamp(21px,2.4vw,30px);line-height:1.25;margin:10px 0 22px}.quote-by{font-size:11px;font-weight:900;letter-spacing:1px;text-transform:uppercase}.quote-controls{display:flex;align-items:center;gap:12px;margin-top:25px}.round-btn{width:38px;height:38px;border:1px solid #25232b4a;border-radius:50%;background:transparent;font-size:16px;transition:.2s}.round-btn:hover{background:var(--ink);color:#fff}.quote-dots{display:flex;gap:5px}.quote-dot{width:7px;height:7px;border-radius:50%;background:#d4c9d3;border:0;padding:0}.quote-dot.active{background:var(--pink);transform:scale(1.35)}
+.pricing{background:#b8d9ff}.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px;align-items:stretch}.price-card{background:#fffdf4;border-radius:5px;padding:25px 22px 22px;min-height:250px;position:relative;display:flex;flex-direction:column;box-shadow:0 7px 0 #2b547b18;transition:.25s}.price-card:hover,.price-card.selected{transform:translateY(-7px);box-shadow:0 14px 0 #2b547b18}.price-card.featured{background:#ffebf8;border:2px solid var(--pink);transform:translateY(-8px)}.price-card.featured:hover,.price-card.featured.selected{transform:translateY(-13px)}.price-card small{font-size:10px;letter-spacing:1.4px;text-transform:uppercase;color:#a6468b;font-weight:900}.price-card h3{font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:29px;margin:14px 0 8px}.price-card p{font-size:12px;line-height:1.7;color:#625d69;margin:0 0 20px}.price-card strong{font-family:'Oswald',sans-serif;font-size:30px;margin-top:auto}.choose-plan{margin-top:14px;border:0;border-radius:25px;background:var(--yellow);padding:11px 15px;font-size:11px;font-weight:900;transition:.2s}.choose-plan:hover{background:var(--ink);color:#fff}
+.faq{background:#f8d3ec}.faq-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px}.faq-list{display:grid;gap:10px}.faq-item{background:#fffdf4;padding:0 19px;border-radius:4px;box-shadow:0 4px 0 #0000000b}.faq-item summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:19px 0;cursor:pointer;font-size:13px;font-weight:900}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary:after{content:'+';font-size:22px;color:var(--pink);transition:transform .2s}.faq-item[open] summary:after{content:'−';transform:rotate(180deg)}.faq-item p{font-size:12px;line-height:1.75;color:#625d69;margin:0;padding:0 0 20px;max-width:550px}
+.contact{background:#fff9e9;display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}.contact-form{background:#fff;padding:28px;border-radius:5px;box-shadow:0 10px 0 #0000000c;display:grid;gap:16px}.field{display:grid;gap:7px}.field label{font-size:10px;letter-spacing:1.2px;text-transform:uppercase;font-weight:900}.field input,.field textarea,.field select{width:100%;border:1px solid #ddd3df;border-radius:3px;background:#fffdfb;padding:13px 14px;font-size:13px;color:var(--ink);transition:border .2s,box-shadow .2s}.field input:focus,.field textarea:focus,.field select:focus{outline:0;border-color:var(--pink);box-shadow:0 0 0 3px #ed55b51c}.field textarea{min-height:105px;resize:vertical}.form-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.submit-btn{border:0;border-radius:30px;padding:14px 20px;background:var(--yellow);font-size:12px;font-weight:900;transition:.2s}.submit-btn:hover{transform:translateY(-3px);box-shadow:0 6px 0 #00000013}.form-note,.form-status{font-size:11px;color:#756e7c;line-height:1.6}.form-status{min-height:18px;color:#367747;font-weight:800}.copy-btn{border:1px solid #ded4df;border-radius:30px;background:white;padding:12px 15px;font-size:11px;font-weight:900}.copy-btn:hover{border-color:var(--pink);color:#a13d80}.form-footnote{font-size:10px;color:#807989;line-height:1.6;margin:0}
+footer{margin:0 28px;padding:26px 32px 36px;background:var(--yellow);display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:11px;color:#514b39}.footer-logo{font-family:'Pacifico',cursive;font-size:23px;color:var(--pink);text-shadow:1px 2px var(--ink)}.back-top{font-weight:900;text-decoration:underline;text-underline-offset:4px}
+/* MODAL + PROGRESS + REVEALS */
+.scroll-progress{position:fixed;left:0;top:0;height:4px;width:0;background:var(--pink);z-index:100;transition:width .08s linear}.reveal{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}.modal-backdrop{position:fixed;inset:0;background:#171521b8;z-index:200;display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(7px)}.modal-backdrop.open{display:flex;animation:fadeIn .2s ease}.modal{width:min(590px,100%);max-height:min(82vh,760px);overflow:auto;background:var(--cream);border-radius:8px;box-shadow:0 25px 80px #0005;position:relative;padding:34px}.modal-close{position:absolute;right:16px;top:14px;border:0;border-radius:50%;width:36px;height:36px;background:var(--yellow);font-size:20px;line-height:1}.modal-kicker{font-size:10px;font-weight:900;letter-spacing:2px;text-transform:uppercase;color:#a6468b}.modal h2{font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:clamp(34px,6vw,52px);line-height:.98;margin:12px 35px 13px 0}.modal p{font-size:13px;line-height:1.8;color:#5c5664}.modal-tags{display:flex;gap:7px;flex-wrap:wrap;margin:17px 0 23px}.modal-tags span{background:#f8d3ec;padding:7px 10px;border-radius:30px;font-size:10px;font-weight:900}.modal-actions{display:flex;gap:10px;flex-wrap:wrap}.modal-list{display:grid;gap:8px;padding:0;list-style:none;margin:20px 0}.modal-list li{font-size:12px;color:#4f4a55}.modal-list li:before{content:'✦';color:var(--pink);margin-right:9px}.toast{position:fixed;right:20px;bottom:20px;z-index:300;background:var(--ink);color:#fff;padding:13px 18px;border-radius:30px;font-size:12px;box-shadow:0 9px 25px #0003;opacity:0;transform:translateY(15px);pointer-events:none;transition:.25s}.toast.show{opacity:1;transform:translateY(0)}@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@media(max-width:1050px){.nav-note{display:none}.brand-mark{margin-right:12px}.pouch{width:205px;height:220px;left:2%}.cup{right:8%;width:155px;height:215px}.jar{left:35%;width:150px}.hero-copy{width:70%}.work-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.outer-shell{padding:10px 10px 0}.hero{min-height:760px;height:calc(100svh - 20px);max-height:900px}.nav{height:66px;padding:0 13px}.brand-mark{font-size:24px;margin-right:auto}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:60px;left:12px;right:12px;background:#fffdf4;padding:14px;border-radius:8px;box-shadow:0 12px 25px #24405b30;flex-direction:column;align-items:stretch}.nav-links.open{display:flex}.nav-link{color:#34303b;border-color:#e5dce8;text-align:center;font-size:12px;padding:11px}.nav-spacer{display:none}.nav-cta{padding:11px 14px}.hero-copy{width:91%;top:36%}.paper{padding:28px 10px;min-width:100%}.headline{font-size:clamp(37px,10.5vw,53px);letter-spacing:-1px}.headline .line-two{margin-top:13px}.script-word{font-size:clamp(38px,10vw,52px);left:54%;top:3%;-webkit-text-stroke:.8px #29252a}.sparkle{font-size:24px;top:61%;left:63%}.tagline{max-width:330px;margin-top:14px;gap:5px}.tag{font-size:11px;padding:5px 7px}.pouch{width:150px;height:165px;left:-1%;top:59%}.jar{width:120px;height:145px;left:33%;bottom:-1%}.cup{width:120px;height:165px;right:1%;bottom:0}.sticky{width:82px;min-height:75px;padding:14px 6px 7px;font-size:11px}.sticky small{font-size:6px}.sticky.pink{right:1%;top:49%}.sticky.green{left:1%;bottom:1%}.tape{width:35px;left:24px}.cursor-hand{left:3%;top:62%;font-size:18px}.doodle.a{left:7%;top:77%;font-size:25px}.doodle.b{top:47%;right:2%;font-size:25px}.doodle.c{right:37%;bottom:17%;font-size:25px}.bottom-hint{bottom:10px;font-size:8px}.section-shell{padding:0 10px 10px}.section{padding:58px 7%}.section-title{font-size:43px}.section-intro{font-size:13px}.about,.contact,.testimonials,.faq-layout{grid-template-columns:1fr;gap:28px}.about-art{min-height:230px}.about-sticker{width:220px;height:210px}.about-sticker span{font-size:52px}.about-note{right:2%}.portfolio-head{display:block}.portfolio-head .section-intro{margin-top:0}.work-grid{grid-template-columns:1fr}.work-card{min-height:265px}.price-grid{grid-template-columns:1fr}.price-card.featured{transform:none}.price-card.featured:hover,.price-card.featured.selected{transform:translateY(-7px)}.quote-panel{padding:27px}.clients{padding-top:45px;padding-bottom:45px}.client-row{gap:24px}.client-word{font-size:25px}.portfolio-foot{display:block}.portfolio-foot .text-link{margin-top:10px}.contact-form{padding:20px}.section-title{font-size:42px}footer{margin:0 10px;padding:22px 14px 28px;align-items:flex-start;flex-direction:column}.modal{padding:27px 22px}.modal-backdrop{padding:12px}}
+@media(max-width:390px){.hero{min-height:720px}.hero-copy{top:34%}.pouch{width:130px;left:-5%;top:62%}.cup{width:105px;right:-2%}.jar{width:105px;left:34%}.sticky.pink{top:52%}.sticky.green{bottom:0}.tag{font-size:10px}.headline{font-size:37px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<div class="outer-shell">
+<main class="hero" id="home">
+  <div class="cloud one"></div><div class="cloud two"></div><div class="cloud three"></div>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand-mark" href="#home" aria-label="Studio Pop home">✌️</a>
+    <div class="nav-links" id="navLinks">
+      <a class="nav-link" href="#about">About the team 👩🏻‍🎨</a><a class="nav-link" href="#portfolio">Our Portfolio 🔥</a><a class="nav-link" href="#clients">Clients 💛</a><a class="nav-link" href="#pricing">Pricing 💰</a><a class="nav-link" href="#contact">Get in Touch 📞</a>
+    </div>
+    <div class="nav-spacer"></div><a class="nav-note" href="#portfolio">Design That Shapes Brand Presence 😍</a><a class="nav-cta" href="#contact">Let's Create ✌️</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">☰</button>
+  </nav>
+  <div class="hero-copy">
+    <div class="paper"><h1 class="headline">Designing<span class="line-two">That <span class="pixel-word">Shine</span></span></h1><span class="script-word">Brands</span><span class="sparkle">✦</span></div>
+    <div class="tagline" aria-label="Our design promise"><span class="tag">design</span><span class="tag">that</span><span class="tag">feels</span><span class="tag">personal</span><span class="tag">emotional</span><span class="tag">and</span><span class="tag dark">unforgettable</span></div>
+  </div>
+  <button class="product pouch" data-product="greenzy" aria-label="View Green-zy superfood pouch concept">
+    <svg viewBox="0 0 250 260" xmlns="http://www.w3.org/2000/svg"><path d="M29 17 Q31 8 43 10 L220 28 Q230 30 229 43 L213 229 Q211 244 197 242 L22 220 Q10 218 13 205Z" fill="#fffdf0" stroke="#fff" stroke-width="7"/><path d="M39 29 L216 47 L201 222 L27 203Z" fill="#f5d600" stroke="#d7b800" stroke-width="2"/><path d="M38 31 L216 49 L213 63 L36 45Z" fill="#fff2a1"/><text x="48" y="48" font-size="7" fill="#5d631c" font-family="Arial">NATURAL • DAILY NUTRITION</text><text x="48" y="88" font-size="12" fill="#596a1c" font-family="Arial" font-weight="bold">Daily dose of</text><text x="48" y="103" font-size="12" fill="#596a1c" font-family="Arial" font-weight="bold">superfood</text><text x="48" y="119" font-size="7" fill="#6b6a32" font-family="Arial">A little goodness, every day.</text><text x="44" y="172" font-size="29" fill="#4c7c31" font-family="Arial" font-weight="900" letter-spacing="-2">Green-zy</text><circle cx="184" cy="156" r="16" fill="#fff6bd" stroke="#63833a" stroke-width="1.5"/><text x="184" y="159" text-anchor="middle" font-size="6" fill="#63833a">100%</text><path d="M29 203 L202 221" stroke="#fff9c9" stroke-width="5" opacity=".7"/></svg>
+  </button>
+  <span class="cursor-hand">☝🏻</span><div class="sticky green"><span class="tape"></span>GREEN-ZY<small>Natural gummies<br>& vitamins</small></div>
+  <button class="product jar" data-product="tomato" aria-label="View The Little Tomato Club jar concept">
+    <svg viewBox="0 0 180 220" xmlns="http://www.w3.org/2000/svg"><ellipse cx="90" cy="203" rx="66" ry="9" fill="#315678" opacity=".15"/><path d="M43 36 Q43 26 56 25 L126 25 Q138 26 138 38 L149 61 L141 190 Q139 205 124 207 L48 202 Q35 200 35 187 L37 60Z" fill="#e96f3c" stroke="#fff8e9" stroke-width="5"/><path d="M39 53 Q90 68 145 53 L141 185 Q90 199 38 184Z" fill="#ee814b"/><rect x="31" y="18" width="121" height="32" rx="9" fill="#28272b" transform="rotate(4 91 34)"/><ellipse cx="91" cy="23" rx="58" ry="10" fill="#444148"/><ellipse cx="91" cy="23" rx="48" ry="6" fill="#e9e4d5"/><path d="M63 87 Q88 72 115 87" fill="none" stroke="#fff7dc" stroke-width="2"/><rect x="47" y="89" width="87" height="77" rx="3" fill="#fff2d7" transform="rotate(-2 90 127)"/><text x="90" y="111" text-anchor="middle" font-size="8" fill="#625a48" font-family="Georgia">THE LITTLE</text><text x="90" y="126" text-anchor="middle" font-size="16" fill="#c94b37" font-family="Georgia" font-weight="bold">Tomato</text><text x="90" y="140" text-anchor="middle" font-size="14" fill="#c94b37" font-family="Georgia" font-style="italic">Club</text><path d="M78 151 Q90 140 102 151 Q90 169 78 151Z" fill="#df5943"/><path d="M90 148 Q88 140 95 138" stroke="#478647" stroke-width="3" fill="none"/></svg>
+  </button>
+  <button class="product cup" data-product="zen" aria-label="View Zen Kitchen iced drink cup concept">
+    <svg viewBox="0 0 180 240" xmlns="http://www.w3.org/2000/svg"><ellipse cx="88" cy="224" rx="57" ry="8" fill="#315678" opacity=".16"/><path d="M34 69 L147 69 L132 217 Q130 226 119 226 L55 220 Q46 219 45 209Z" fill="#f7c928" stroke="#fff" stroke-width="5"/><path d="M44 81 L137 81 L124 210 L55 205Z" fill="#ffe37a"/><path d="M34 68 Q33 56 45 53 L139 53 Q152 56 149 69 L146 78 L32 77Z" fill="#ffffffd1" stroke="#e8edf1" stroke-width="3"/><path d="M46 50 Q47 15 90 12 Q135 15 139 50Z" fill="#ffffff8f" stroke="#fff" stroke-width="4"/><path d="M56 43 Q88 21 127 42" fill="none" stroke="#dbe5ed" stroke-width="2"/><path d="M91 14 L101 0 L108 3 L99 18" fill="#f4d21e" stroke="#fff" stroke-width="2"/><circle cx="91" cy="144" r="26" fill="#f9e9a8" stroke="#4b8a5a" stroke-width="3"/><circle cx="91" cy="144" r="19" fill="none" stroke="#4b8a5a" stroke-width="1" stroke-dasharray="2 2"/><text x="91" y="141" text-anchor="middle" font-size="7" fill="#39744a" font-family="Arial" font-weight="bold">ZEN</text><text x="91" y="150" text-anchor="middle" font-size="6" fill="#39744a">FRESH DAILY</text><path d="M63 98 Q73 93 75 111 M107 91 Q119 104 113 119" stroke="#fff9d6" stroke-width="4" fill="none" opacity=".65"/></svg>
+  </button>
+  <div class="sticky pink"><span class="tape"></span>ZEN KITCHEN<small>Healthy food<br>and drinks</small></div><span class="doodle a">↘</span><span class="doodle b">〰</span><span class="doodle c">↘</span><div class="bottom-hint">Scroll to explore · made with a little extra pop ↓</div>
+</main>
+</div>
+
+<div class="section-shell" id="about"><section class="section about reveal"><div><div class="section-kicker">A little about us ✦</div><h2 class="section-title">Small studio.<br><em>Big ideas.</em></h2><p class="section-intro">We’re Studio Pop — a fictional creative team that turns good ideas into brands people remember. From the first sketch to the final launch, we make every detail feel full of personality.</p><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:25px"><a class="primary-btn" href="#portfolio">Explore our work <span>↗</span></a><span class="eyebrow-pill">✳ Strategy meets imagination</span></div></div><div class="about-art"><div class="about-sticker"><span>hello!</span></div><span class="about-star">✳</span><div class="about-note">good ideas<br>live here ✦</div></div></section></div>
+
+<div class="section-shell" id="clients"><section class="section clients reveal"><div class="section-kicker">Little names. Big energy. ✦</div><h2 class="section-title" style="margin-bottom:0">A few happy <em>collabs.</em></h2><div class="client-row" aria-label="Fictional client brands"><span class="client-word">green-zy</span><span class="client-word">the tomato club</span><span class="client-word">zen kitchen</span><span class="client-word">GOODDAY®</span></div><p style="font-size:10px;opacity:.8;margin-top:27px">Fictional brands created for this student website sample.</p></section></div>
+
+<div class="section-shell" id="portfolio"><section class="section portfolio reveal"><div class="portfolio-head"><div><div class="section-kicker">A few things we made ✦</div><h2 class="section-title">Made to <em>stand out.</em></h2></div><p class="section-intro">Four imaginary brands. Four different personalities. Tap a project to peek behind the design.</p></div>
+<div class="filter-row" role="group" aria-label="Filter portfolio projects"><button class="filter-btn active" data-filter="all" aria-pressed="true">All projects</button><button class="filter-btn" data-filter="identity" aria-pressed="false">Brand identity</button><button class="filter-btn" data-filter="packaging" aria-pressed="false">Packaging</button><button class="filter-btn" data-filter="campaign" aria-pressed="false">Campaigns</button></div>
+<div class="work-grid">
+<button class="work-card" data-project="greenzy" data-category="identity" aria-label="Open Green-zy brand identity case study"><div class="work-top">01 / Wellness</div><div class="work-shape"></div><div class="work-symbol">🌱</div><div class="work-name">Green-zy<br>Goodness</div><div class="work-label">BRAND IDENTITY</div></button>
+<button class="work-card" data-project="zen" data-category="packaging" aria-label="Open Zen Kitchen packaging case study"><div class="work-top">02 / Food & drink</div><div class="work-shape"></div><div class="work-symbol">🥤</div><div class="work-name">Zen<br>Kitchen</div><div class="work-label">PACKAGING</div></button>
+<button class="work-card" data-project="tomato" data-category="campaign" aria-label="Open The Little Tomato Club campaign case study"><div class="work-top">03 / Lifestyle</div><div class="work-shape"></div><div class="work-symbol">🍅</div><div class="work-name">The<br>Good Club</div><div class="work-label">CAMPAIGN</div></button>
+<button class="work-card" data-project="goodday" data-category="identity" aria-label="Open Goodday identity case study"><div class="work-top">04 / Everyday essentials</div><div class="work-shape"></div><div class="work-symbol">☀️</div><div class="work-name">Goodday<br>Studio</div><div class="work-label">VISUAL IDENTITY</div></button>
+</div><div class="portfolio-foot"><span id="filterCount" aria-live="polite">Showing 4 playful projects</span><button class="text-link" id="resetFilters">Show all projects ↗</button></div></section></div>
+
+<div class="section-shell"><section class="section testimonials reveal"><div><div class="section-kicker">Nice words from nice people ✦</div><h2 class="section-title">The <em>good</em><br>word.</h2><p class="section-intro">A little pretend love from our fictional collaborators. This carousel is interactive — try the arrows.</p></div><div><div class="quote-panel" aria-live="polite"><div class="quote-mark">“</div><p class="quote-text" id="quoteText">Studio Pop took our messy idea and made it feel like a real brand with a real point of view.</p><div class="quote-by" id="quoteBy">Mira · Green-zy</div></div><div class="quote-controls"><button class="round-btn" id="quotePrev" aria-label="Previous testimonial">←</button><div class="quote-dots" id="quoteDots"><button class="quote-dot active" aria-label="Show testimonial 1"></button><button class="quote-dot" aria-label="Show testimonial 2"></button><button class="quote-dot" aria-label="Show testimonial 3"></button></div><button class="round-btn" id="quoteNext" aria-label="Next testimonial">→</button></div></div></section></div>
+
+<div class="section-shell" id="pricing"><section class="section pricing reveal"><div class="section-kicker">Simple starting points ✦</div><h2 class="section-title">Good design.<br><em>Clear plans.</em></h2><p class="section-intro">Sample packages for this demo website. Choose one and it will be added to your enquiry automatically.</p><div class="price-grid">
+<article class="price-card" data-plan="The Starter"><small>For a fresh start</small><h3>The Starter</h3><p>Logo direction, colour palette and a mini brand guide.</p><strong>₹8,000</strong><button class="choose-plan" type="button">Choose Starter ↗</button></article>
+<article class="price-card featured" data-plan="The Full Pop"><small>✦ Most loved</small><h3>The Full Pop</h3><p>Complete identity, packaging concept and social templates.</p><strong>₹18,000</strong><button class="choose-plan" type="button">Choose Full Pop ↗</button></article>
+<article class="price-card" data-plan="The All-In"><small>For the big launch</small><h3>The All-In</h3><p>Brand strategy, identity system and launch campaign assets.</p><strong>₹32,000</strong><button class="choose-plan" type="button">Choose All-In ↗</button></article>
+</div></section></div>
+
+<div class="section-shell"><section class="section faq reveal"><div class="faq-layout"><div><div class="section-kicker">A few quick answers ✦</div><h2 class="section-title">Curious?<br><em>Good.</em></h2><p class="section-intro">Open any question to see the answer. These are sample FAQs for the fictional studio.</p></div><div class="faq-list">
+<details class="faq-item"><summary>What happens after I choose a package?</summary><p>In a real project, we would start with a discovery call, understand your goals, agree on a timeline and then share a clear project proposal. This sample form only creates a local enquiry draft.</p></details>
+<details class="faq-item"><summary>Can I request a custom package?</summary><p>Absolutely. Choose the closest package or leave the package field as “Not sure yet” and describe what you need in the enquiry form.</p></details>
+<details class="faq-item"><summary>How long does a branding project take?</summary><p>It depends on the scope. A small identity project might take a few weeks; a complete brand and launch system can take longer. The timeline would be confirmed before work begins.</p></details>
+<details class="faq-item"><summary>Are these real client projects and prices?</summary><p>No. Studio Pop, the client names, testimonials, projects and prices are fictional examples made for a student website demonstration.</p></details>
+</div></div></section></div>
+
+<div class="section-shell" id="contact"><section class="section contact reveal"><div><div class="section-kicker">Your idea starts here ✦</div><h2 class="section-title">Let's make<br>some <em>noise.</em></h2><p class="section-intro">Have a project, a half-formed idea, or just want to say hello? Fill out the form and create a neat enquiry brief.</p><div class="eyebrow-pill" style="margin-top:18px">✉️ Local demo form · no server needed</div></div>
+<form class="contact-form" id="contactForm" novalidate>
+<div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="What should we call you?" required></div>
+<div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="hello@example.com" required></div>
+<div class="field"><label for="package">Interested in</label><select id="package" name="package"><option value="Not sure yet">Not sure yet</option><option>The Starter — ₹8,000</option><option>The Full Pop — ₹18,000</option><option>The All-In — ₹32,000</option></select></div>
+<div class="field"><label for="message">Tell us a little about your idea</label><textarea id="message" name="message" placeholder="I have a brand idea..." required></textarea></div>
+<div class="form-actions"><button class="submit-btn" type="submit">Create my enquiry ✦</button><button class="copy-btn" type="button" id="copyBrief" disabled>Copy enquiry</button></div>
+<div class="form-status" id="formStatus" aria-live="polite"></div><p class="form-footnote">This is a front-end sample. It validates your details and prepares a copyable enquiry, but it does not send or store personal information.</p>
+</form></section></div>
+<footer><div class="footer-logo">Studio Pop ✳</div><div>Fictional student website sample · 2026</div><a class="back-top" href="#home">Back to the top ↑</a></footer>
+
+<!-- One reusable, accessible modal powers product and portfolio interactions. -->
+<div class="modal-backdrop" id="modalBackdrop" role="presentation"><section class="modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDescription"><button class="modal-close" id="modalClose" aria-label="Close details">×</button><div class="modal-kicker" id="modalKicker">A closer look ✦</div><h2 id="modalTitle">Project details</h2><p id="modalDescription"></p><div class="modal-tags" id="modalTags"></div><ul class="modal-list" id="modalList"></ul><div class="modal-actions"><button class="primary-btn" id="modalCta" type="button">Start a similar project ↗</button><button class="secondary-btn" id="modalDone" type="button">Back to exploring</button></div></section></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  'use strict';
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+
+  // Mobile navigation
+  const menuToggle = $('#menuToggle');
+  const navLinks = $('#navLinks');
+  function closeMenu(){navLinks.classList.remove('open');menuToggle.setAttribute('aria-expanded','false');menuToggle.setAttribute('aria-label','Open navigation');menuToggle.textContent='☰';}
+  menuToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+    menuToggle.textContent = isOpen ? '×' : '☰';
+  });
+  $$('.nav-links a').forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('click', event => { if (!navLinks.contains(event.target) && !menuToggle.contains(event.target)) closeMenu(); });
+
+  // Portfolio filters
+  const filterButtons = $$('.filter-btn');
+  const projectCards = $$('.work-card');
+  const filterCount = $('#filterCount');
+  function applyFilter(filter){
+    let visible = 0;
+    projectCards.forEach(card => {
+      const show = filter === 'all' || card.dataset.category === filter;
+      card.hidden = !show;
+      if(show) visible++;
+    });
+    filterButtons.forEach(button => {
+      const active = button.dataset.filter === filter;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+    filterCount.textContent = `Showing ${visible} ${visible === 1 ? 'playful project' : 'playful projects'}`;
+  }
+  filterButtons.forEach(button => button.addEventListener('click', () => applyFilter(button.dataset.filter)));
+  $('#resetFilters').addEventListener('click', () => applyFilter('all'));
+
+  // Content for clickable hero product mockups and portfolio case studies.
+  const details = {
+    greenzy:{type:'product',kicker:'PRODUCT CONCEPT · WELLNESS',title:'Green-zy Goodness',description:'A bright, feel-good wellness identity built around everyday nutrition. The visual direction uses sunshine yellow, leafy green and a bold wordmark to make healthy habits feel friendly.',tags:['Brand identity','Wellness','Packaging'],list:['Bright, high-energy colour palette','Flexible logo and label direction','Pouch and mini-packaging concept'],cta:'Plan a wellness brand'},
+    tomato:{type:'product',kicker:'PRODUCT CONCEPT · FOOD',title:'The Little Tomato Club',description:'A playful pantry brand with a warm, homemade personality. The concept pairs tomato-red accents with a simple cream label and a chunky jar silhouette.',tags:['Food branding','Label design','Packaging'],list:['Jar label and typography direction','Warm, friendly brand voice','Product range extension concept'],cta:'Plan a food brand'},
+    zen:{type:'product',kicker:'PRODUCT CONCEPT · FOOD & DRINK',title:'Zen Kitchen',description:'A fresh drinks identity for a modern food stop. The design leans into sunny yellow, soft transparency and a clean green seal for an easy-going, refreshing feel.',tags:['Packaging','Food & drink','Visual system'],list:['Iced drink cup concept','Brand seal and label treatment','Colour and graphic direction'],cta:'Plan a packaging project'},
+    goodday:{type:'project',kicker:'CASE STUDY · VISUAL IDENTITY',title:'Goodday Studio',description:'An optimistic identity concept for an everyday essentials brand. The creative system uses a bold sun mark, mint shapes and bright typography to make daily routines feel lighter.',tags:['Brand identity','Lifestyle','Art direction'],list:['Primary and secondary identity direction','Campaign graphic language','Social launch visual concept'],cta:'Start a similar identity'},
+    projectGreen:{type:'project',kicker:'CASE STUDY · WELLNESS',title:'Green-zy Goodness',description:'A packaging-first identity for a fictional superfood and vitamins brand. The challenge: make a daily wellness product feel energetic, approachable and easy to spot.',tags:['Identity','Packaging','Wellness'],list:['Wordmark and colour palette','Pouch label and information hierarchy','Campaign-ready graphic elements'],cta:'Start a similar project'},
+    projectZen:{type:'project',kicker:'CASE STUDY · FOOD & DRINK',title:'Zen Kitchen',description:'A cheerful drinks packaging direction designed to feel fresh, recognisable and social-media friendly, without losing clarity on the cup itself.',tags:['Packaging','Retail','Food & drink'],list:['Cup and lid visual concept','Brand seal and supporting typography','A repeatable product colour system'],cta:'Start a similar project'},
+    projectTomato:{type:'project',kicker:'CASE STUDY · CAMPAIGN',title:'The Good Club',description:'A playful campaign world for a fictional lifestyle and pantry label. Friendly illustration cues and punchy copy make the brand feel like an easy-going club.',tags:['Campaign','Creative direction','Lifestyle'],list:['Campaign headline and visual direction','Launch poster concept','Social-first creative system'],cta:'Start a similar project'}
+  };
+  const modalBackdrop = $('#modalBackdrop');
+  const modal = $('#detailModal');
+  const modalTitle = $('#modalTitle');
+  const modalDescription = $('#modalDescription');
+  const modalKicker = $('#modalKicker');
+  const modalTags = $('#modalTags');
+  const modalList = $('#modalList');
+  const modalCta = $('#modalCta');
+  let lastFocused = null;
+  let currentDetail = null;
+  function openModal(id){
+    const data = details[id]; if(!data) return;
+    currentDetail = data; lastFocused = document.activeElement;
+    modalKicker.textContent = data.kicker; modalTitle.textContent = data.title; modalDescription.textContent = data.description;
+    modalTags.replaceChildren(...data.tags.map(tag => {const span=document.createElement('span');span.textContent=tag;return span;}));
+    modalList.replaceChildren(...data.list.map(item => {const li=document.createElement('li');li.textContent=item;return li;}));
+    modalCta.textContent = data.cta + ' ↗';
+    modalBackdrop.classList.add('open'); document.body.classList.add('modal-open');
+    $('#modalClose').focus();
+  }
+  function closeModal(){modalBackdrop.classList.remove('open');document.body.classList.remove('modal-open');if(lastFocused && typeof lastFocused.focus==='function') lastFocused.focus();}
+  $$('.product[data-product]').forEach(button => button.addEventListener('click', () => openModal(button.dataset.product)));
+  projectCards.forEach(card => card.addEventListener('click', () => openModal(({greenzy:'projectGreen',zen:'projectZen',tomato:'projectTomato',goodday:'goodday'})[card.dataset.project])));
+  $('#modalClose').addEventListener('click', closeModal); $('#modalDone').addEventListener('click', closeModal);
+  modalBackdrop.addEventListener('click', event => {if(event.target === modalBackdrop) closeModal();});
+  document.addEventListener('keydown', event => {
+    if(event.key === 'Escape' && modalBackdrop.classList.contains('open')) closeModal();
+    if(event.key === 'Tab' && modalBackdrop.classList.contains('open')){
+      const focusable = $$('button:not([disabled]),a[href],input,textarea,select,[tabindex]:not([tabindex="-1"])', modal);
+      const first=focusable[0], last=focusable[focusable.length-1];
+      if(event.shiftKey && document.activeElement===first){event.preventDefault();last.focus();}
+      else if(!event.shiftKey && document.activeElement===last){event.preventDefault();first.focus();}
+    }
+  });
+  modalCta.addEventListener('click', () => {
+    const label = currentDetail ? currentDetail.title : 'A similar project';
+    closeModal();
+    $('#message').value = `I'd like to discuss a project similar to ${label}.`;
+    $('#package').value = 'Not sure yet';
+    $('#contact').scrollIntoView({behavior:'smooth'});
+    setTimeout(() => $('#name').focus({preventScroll:true}), 650);
+  });
+
+  // Pricing cards preselect the package in the contact form.
+  const packageSelect = $('#package');
+  $$('.choose-plan').forEach(button => button.addEventListener('click', () => {
+    const card = button.closest('.price-card');
+    $$('.price-card').forEach(item => item.classList.toggle('selected', item === card));
+    const plan = card.dataset.plan;
+    packageSelect.value = plan === 'The Starter' ? 'The Starter — ₹8,000' : plan === 'The Full Pop' ? 'The Full Pop — ₹18,000' : 'The All-In — ₹32,000';
+    $('#message').value = `I'm interested in the ${plan} package. `;
+    $('#contact').scrollIntoView({behavior:'smooth'});
+    setTimeout(() => $('#name').focus({preventScroll:true}), 650);
+    showToast(`${plan} added to your enquiry`);
+  }));
+
+  // Testimonial carousel. These statements are fictional demo copy.
+  const quotes = [
+    {text:'Studio Pop took our messy idea and made it feel like a real brand with a real point of view.',by:'Mira · Green-zy'},
+    {text:'The packaging feels bright, confident and instantly recognisable. It gave our concept a personality.',by:'Rohan · Zen Kitchen'},
+    {text:'The team made every little detail feel intentional — from the colours to the campaign language.',by:'Aisha · The Good Club'}
+  ];
+  let quoteIndex = 0;
+  const dots = $$('.quote-dot');
+  function renderQuote(){const quote=quotes[quoteIndex];$('#quoteText').textContent=quote.text;$('#quoteBy').textContent=quote.by;dots.forEach((dot,index)=>dot.classList.toggle('active',index===quoteIndex));}
+  function stepQuote(direction){quoteIndex=(quoteIndex+direction+quotes.length)%quotes.length;renderQuote();}
+  $('#quotePrev').addEventListener('click',()=>stepQuote(-1));$('#quoteNext').addEventListener('click',()=>stepQuote(1));
+  dots.forEach((dot,index)=>dot.addEventListener('click',()=>{quoteIndex=index;renderQuote();}));
+
+  // Contact form: front-end validation and a copyable brief. Nothing is transmitted.
+  let currentBrief = '';
+  const form = $('#contactForm');
+  const status = $('#formStatus');
+  const copyButton = $('#copyBrief');
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const name=$('#name').value.trim(), email=$('#email').value.trim(), message=$('#message').value.trim(), pkg=packageSelect.value;
+    const emailValid=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!name || !email || !message){status.textContent='Please complete your name, email and project idea.';status.style.color='#b33c72';return;}
+    if(!emailValid){status.textContent='Please enter a valid email address.';status.style.color='#b33c72';$('#email').focus();return;}
+    currentBrief=`STUDIO POP — SAMPLE ENQUIRY\n\nName: ${name}\nEmail: ${email}\nInterested in: ${pkg}\n\nProject idea:\n${message}\n\nNote: This brief was created using the Studio Pop student website demo.`;
+    copyButton.disabled=false;status.style.color='#367747';status.textContent='Your enquiry brief is ready. Copy it to use it outside this demo.';
+    showToast('Enquiry brief created');
+  });
+  copyButton.addEventListener('click', async () => {
+    if(!currentBrief) return;
+    try{await navigator.clipboard.writeText(currentBrief);status.textContent='Copied! Your enquiry brief is on the clipboard.';showToast('Enquiry copied to clipboard');}
+    catch(error){
+      const temp=document.createElement('textarea');temp.value=currentBrief;temp.style.position='fixed';temp.style.opacity='0';document.body.appendChild(temp);temp.select();
+      const copied=document.execCommand('copy');temp.remove();
+      status.textContent=copied?'Copied! Your enquiry brief is on the clipboard.':'Clipboard access was blocked. Please select and copy your enquiry manually.';
+    }
+  });
+
+  // Scroll progress and active navigation state.
+  const progress=$('#scrollProgress');
+  function updateProgress(){const max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=(max>0?(window.scrollY/max)*100:0)+'%';}
+  window.addEventListener('scroll',updateProgress,{passive:true});updateProgress();
+  const navTargets=['about','portfolio','clients','pricing','contact'].map(id=>document.getElementById(id)).filter(Boolean);
+  if('IntersectionObserver' in window){
+    const navObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){$$('.nav-link').forEach(link=>link.classList.toggle('active',link.getAttribute('href')==='#'+entry.target.id));}}),{rootMargin:'-30% 0px -60% 0px'});
+    navTargets.forEach(target=>navObserver.observe(target));
+    const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target);}}),{threshold:.12});
+    $$('.reveal').forEach(item=>revealObserver.observe(item));
+  }else{$$('.reveal').forEach(item=>item.classList.add('visible'));}
+
+  // Subtle pointer parallax on large screens; touch devices stay still.
+  const hero=$('.hero');
+  if(window.matchMedia('(pointer:fine)').matches){
+    hero.addEventListener('pointermove',event=>{
+      const rect=hero.getBoundingClientRect(),x=(event.clientX-rect.left)/rect.width-.5,y=(event.clientY-rect.top)/rect.height-.5;
+      $$('.product',hero).forEach((item,index)=>{const base=[10,12,-12][index]||0;item.style.transform=`translate(${x*(index===0?11:7)}px,${y*(index===1?9:7)}px) rotate(${base+x*2}deg)`;});
+    });
+    hero.addEventListener('pointerleave',()=>$$('.product',hero).forEach((item,index)=>{item.style.transform=['rotate(10deg)','rotate(12deg)','rotate(-12deg)'][index]||'';}));
+  }
+
+  // Small accessible toast for quick actions.
+  let toastTimer;
+  function showToast(message){const toast=$('#toast');toast.textContent=message;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),2400);}
+})();
+</script>
+</body>
+</html>
