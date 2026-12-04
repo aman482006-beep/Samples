@@ -1,22 +1,20 @@
 # The Website Collection
 
-Seven editable standalone website themes. Open `index.html` for the live preview gallery.
+Seven standalone portfolio and creative website concepts. Open `index.html` for the live-preview gallery.
 
-## New enhancements in all seven themes
-- Theme-matched profile identity and four social tiles.
-- Browser-native share action and downloadable vCard contact card.
-- Scroll-driven sticky experience / creative-process timeline with a travelling progress dot.
-- A “Why bring me onto your team?” section (Studio Pop uses “Why collaborate with us?”).
-- Original theme styles, project galleries, resume/print controls, contact tools and interactions are preserved.
+## Premium refinements
+- Theme-specific serif/sans typography and distinct social hub treatments across all seven designs.
+- Four profile/contact tiles with contrast-aware colours, safe link handling, native sharing and downloadable vCards.
+- Scroll-pinned experience / creative-process timelines; active step, marker and progress line stay aligned.
+- Theme-specific “Why work with me?” / “Why collaborate?” sections.
+- Responsive layouts, reduced-motion support, focus styling and overflow fixes for sticky scrolling.
+- Existing project galleries, resume/print controls, contact tools and theme-specific interactions are retained.
 
-## Shared enhancement assets
-- `sitefx.css` contains the shared component styling.
-- `sitefx.js` contains the timeline, sharing, contact-card and print integrations.
+## Shared assets
+- `sitefx.css` — shared component styling and the seven theme treatments.
+- `sitefx.js` — profile links, portrait reuse, timeline progress, share, vCard and print actions.
 
-## Before client handover
-1. Update each page's `data-sitefx-name` and the profile/social tile destinations.
-2. Replace the four timeline entries with verified education, experience, projects and milestones.
-3. Personalise the “Why” section with truthful examples.
-4. Add the student's real contact information and resume.
+## Before handing a site to a customer
+Replace the demonstration name, contact information, profile URLs, resume, project evidence, education, dates, skills and timeline content with details supplied and verified by that customer. Concept projects are examples, not claims of commissioned client work.
 
-The share and vCard tools run client-side. Data-storing forms, logins and private dashboards require a backend or external service.
+The share and vCard tools run in the browser. Contact forms that send email, retain submissions, provide accounts or store private data require an external service or backend.
