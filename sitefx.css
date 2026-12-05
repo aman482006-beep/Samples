@@ -99,5 +99,5 @@ html:not(.sitefx-enhanced) .sitefx-story-track{display:grid;gap:24px}
  html.sitefx-enhanced .sitefx-story-track{position:relative;top:auto;left:auto;height:auto;transform:none!important;display:grid;gap:24px}
  html.sitefx-enhanced .sitefx-step{position:relative;top:auto;left:auto;right:auto;height:auto;min-height:140px;opacity:1!important;transform:none!important}
  html.sitefx-enhanced .sitefx-rail{display:none}
-}}
+}
 @media print{.sitefx-story-sticky{position:static!important;height:auto!important}.sitefx-story{min-height:0!important}.sitefx-story-grid{height:auto!important;min-height:0!important}.sitefx-step{opacity:1!important;display:grid!important;min-height:90px}.sitefx-social-actions{display:none!important}}
