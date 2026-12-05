@@ -61,14 +61,14 @@
    grid.style.setProperty('--sitefx-progress',String(progress));
    steps.forEach((step,index)=>{
     const distance=Math.abs(index-position);
-    const opacity=Math.max(.08,1-distance*.72);
+    const opacity=Math.pow(Math.max(0,1-distance/1.35),1.15);
     const offset=(index-position)*gap;
     step.style.setProperty('--sitefx-step-index',String(index));
     step.style.setProperty('--sitefx-step-offset',offset.toFixed(2)+'px');
     step.style.setProperty('--sitefx-step-opacity',opacity.toFixed(3));
     step.style.setProperty('--sitefx-step-scale',(0.97+opacity*.03).toFixed(3));
     step.style.setProperty('--sitefx-step-saturation',(0.56+opacity*.44).toFixed(3));
-    step.style.zIndex=String(steps.length-Math.round(distance*100)/100);
+    step.style.zIndex=String(Math.max(1,steps.length-Math.round(distance)));
     const selected=index===active;
     step.classList.toggle('is-active',selected);
     if(selected)step.setAttribute('aria-current','step');else step.removeAttribute('aria-current');
