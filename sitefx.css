@@ -35,7 +35,7 @@ html,body{overflow-x:clip!important}.page{overflow-x:clip!important;overflow-y:v
 .sitefx-story-head>div{max-width:780px}
 .sitefx-story-head h2{font-size:clamp(33px,4.5vw,56px)}
 .sitefx-story-head>div>p:last-child{max-width:620px;margin-top:12px}
-.sitefx-step-count{flex:none;color:var(--sitefx-accent);font-size:10px;letter-spacing:.1em};white-space:nowrap;font-variant-numeric:tabular-nums;min-width:max-content
+.sitefx-step-count{flex:none;color:var(--sitefx-accent);font-size:10px;letter-spacing:.1em;white-space:nowrap;font-variant-numeric:tabular-nums;min-width:max-content}
 .sitefx-story-grid{position:relative;height:auto;min-height:0;overflow:visible;isolation:isolate}
 .sitefx-rail{position:absolute;z-index:0;inset:0 auto 0 50%;width:2px;transform:translateX(-50%);pointer-events:none}
 .sitefx-rail-line{position:absolute;inset:0;background:repeating-linear-gradient(to bottom,color-mix(in srgb,var(--sitefx-ink) 62%,transparent) 0 4px,transparent 4px 8px);opacity:.55}
@@ -92,14 +92,14 @@ html.sitefx-enhanced .sitefx-story-grid{height:min(59vh,548px);min-height:390px;
 html:not(.sitefx-enhanced) .sitefx-story-grid{height:auto;min-height:0;overflow:visible}
 html:not(.sitefx-enhanced) .sitefx-rail{display:none}
 html:not(.sitefx-enhanced) .sitefx-story-track{display:grid;gap:24px}
-/* Reduced-motion preference: show the complete sequence without scroll-driven movement. */
+/* Reduced-motion users still get the scroll-linked timeline; only ornamental easing is removed.
+   Do not reset sticky positioning or the per-step transform here. */
 @media(prefers-reduced-motion:reduce){
- .sitefx-step,.sitefx-tile,.sitefx-social-actions button{transition:none!important}
- html.sitefx-enhanced .sitefx-story{min-height:0}
- html.sitefx-enhanced .sitefx-story-sticky{position:relative;top:auto;height:auto;min-height:0}
- html.sitefx-enhanced .sitefx-story-grid{height:auto;min-height:0;overflow:visible}
- html.sitefx-enhanced .sitefx-story-track{position:relative;top:auto;left:auto;height:auto;transform:none!important;display:grid;gap:24px}
- html.sitefx-enhanced .sitefx-step{position:relative;top:auto;left:auto;right:auto;height:auto;min-height:140px;opacity:1!important;transform:none!important}
- html.sitefx-enhanced .sitefx-rail{display:none}
+ .sitefx-step,.sitefx-tile,.sitefx-social-actions button,.sitefx-node,.sitefx-node span{transition:none!important}
+ html.sitefx-enhanced .sitefx-story{min-height:calc(100svh * 4.25)}
+ html.sitefx-enhanced .sitefx-story-sticky{position:sticky;top:var(--sitefx-sticky-top);height:calc(100svh - var(--sitefx-sticky-top));min-height:610px}
+ html.sitefx-enhanced .sitefx-story-grid{height:min(59vh,548px);min-height:390px;overflow:hidden}
+ html.sitefx-enhanced .sitefx-story-track{position:absolute;inset:0;display:block}
+ html.sitefx-enhanced .sitefx-step{position:absolute;top:50%;left:0;right:0;height:auto;min-height:154px;transform:translate3d(0,calc(var(--sitefx-step-offset,0px) - 50%),0)!important}
 }
 @media print{.sitefx-story-sticky{position:static!important;height:auto!important}.sitefx-story{min-height:0!important}.sitefx-story-grid{height:auto!important;min-height:0!important}.sitefx-step{opacity:1!important;display:grid!important;min-height:90px}.sitefx-social-actions{display:none!important}}
