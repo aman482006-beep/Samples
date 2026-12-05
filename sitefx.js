@@ -40,7 +40,7 @@
  };
  syncPortrait();
  if(portrait&&window.MutationObserver)new MutationObserver(syncPortrait).observe(portrait,{attributes:true,attributeFilter:['src']});
- // Scroll the full milestone track upward through one fixed centre rail.
+ // Move every milestone relative to the centre marker, so the text and dot travel together.
  const story=document.querySelector('[data-sitefx-story]');
  if(story){
   const sticky=story.querySelector('.sitefx-story-sticky');
@@ -51,18 +51,24 @@
   let queued=false;
   const update=()=>{
    const rect=story.getBoundingClientRect();
-   const top=parseFloat(getComputedStyle(sticky).top)||0;
+   const stickyTop=parseFloat(getComputedStyle(sticky).top)||0;
    const travel=Math.max(1,story.offsetHeight-sticky.offsetHeight);
-   const progress=Math.max(0,Math.min(1,(top-rect.top)/travel));
+   const progress=Math.max(0,Math.min(1,(stickyTop-rect.top)/travel));
    const position=progress*(steps.length-1);
    const active=Math.min(steps.length-1,Math.round(position));
+   const compact=window.innerWidth<=760;
+   const gap=Math.max(compact?170:154,Math.min(grid.clientHeight*(compact?.40:.37),compact?210:205));
    grid.style.setProperty('--sitefx-progress',String(progress));
    steps.forEach((step,index)=>{
     const distance=Math.abs(index-position);
-    const opacity=Math.max(.14,1-distance*.68);
+    const opacity=Math.max(.08,1-distance*.72);
+    const offset=(index-position)*gap;
     step.style.setProperty('--sitefx-step-index',String(index));
+    step.style.setProperty('--sitefx-step-offset',offset.toFixed(2)+'px');
     step.style.setProperty('--sitefx-step-opacity',opacity.toFixed(3));
-    step.style.setProperty('--sitefx-step-scale',(0.982+opacity*.018).toFixed(3));
+    step.style.setProperty('--sitefx-step-scale',(0.97+opacity*.03).toFixed(3));
+    step.style.setProperty('--sitefx-step-saturation',(0.56+opacity*.44).toFixed(3));
+    step.style.zIndex=String(steps.length-Math.round(distance*100)/100);
     const selected=index===active;
     step.classList.toggle('is-active',selected);
     if(selected)step.setAttribute('aria-current','step');else step.removeAttribute('aria-current');
