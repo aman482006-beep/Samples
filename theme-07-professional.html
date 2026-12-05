@@ -540,5 +540,105 @@
     document.getElementById('modalContact').addEventListener('click', closeModal);
   </script>
 <script src="sitefx.js" defer></script>
+<script id="single-page-section-navigation">
+(() => {
+  const nav = [...document.querySelectorAll('nav')].find(n =>
+    n.querySelector('a[href^="#"]') && !n.closest('footer')
+  );
+  if (!nav) return;
+
+  const pageRoots = new Set();
+  const navItems = [];
+  const rootFor = (el) => {
+    let node = el;
+    while (node.parentElement && !['MAIN','BODY'].includes(node.parentElement.tagName)) {
+      const parent = node.parentElement.closest('section,header,main');
+      if (!parent) break;
+      node = parent;
+    }
+    return node;
+  };
+
+  for (const link of [...nav.querySelectorAll('a[href^="#"]')]) {
+    const id = decodeURIComponent(link.getAttribute('href').slice(1));
+    const target = document.getElementById(id);
+    if (!target) continue;
+    const root = rootFor(target);
+    pageRoots.add(root);
+    navItems.push({link,id,root});
+  }
+
+  const homeTarget = document.getElementById('home') || document.getElementById('top');
+  if (homeTarget) pageRoots.add(rootFor(homeTarget));
+  if (!pageRoots.size) return;
+
+  const main = document.querySelector('main');
+  const candidates = [...document.querySelectorAll('main > section,main > header,body > section')]
+    .filter(el => !el.matches('.modal,[role="dialog"],[aria-modal="true"]') && !/resume(sheet)?|print-resume/i.test(el.id || ''));
+  const orderedPages = [...pageRoots].sort((a,b) =>
+    a === b ? 0 : (a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1)
+  );
+
+  const groups = new Map(orderedPages.map(root => [root,[]]));
+  for (const candidate of candidates) {
+    let owner = orderedPages[0];
+    for (const root of orderedPages) {
+      if (root === candidate || (root.compareDocumentPosition(candidate) & Node.DOCUMENT_POSITION_FOLLOWING)) owner = root;
+      else if (root.compareDocumentPosition(candidate) & Node.DOCUMENT_POSITION_PRECEDING) break;
+    }
+    if (!groups.has(owner)) groups.set(owner,[]);
+    groups.get(owner).push(candidate);
+  }
+
+  const allCandidates = new Set(candidates);
+  orderedPages.forEach(root => {
+    allCandidates.add(root);
+    if (root.contains(nav)) document.body.insertBefore(nav, root);
+  });
+
+  const style = document.createElement('style');
+  style.textContent = '[data-single-page-view][hidden]{display:none!important} nav[data-section-nav-fixed]{position:sticky;top:0;z-index:100}';
+  document.head.appendChild(style);
+  nav.setAttribute('data-section-nav-fixed','');
+  allCandidates.forEach(el => el.setAttribute('data-single-page-view',''));
+
+  const homeRoot = homeTarget ? rootFor(homeTarget) : orderedPages[0];
+  function show(root, updateHash=true) {
+    if (!groups.has(root) && !orderedPages.includes(root)) return;
+    allCandidates.forEach(el => { el.hidden = true; });
+    (groups.get(root) || []).forEach(el => { el.hidden = false; });
+    root.hidden = false;
+    root.setAttribute('aria-hidden','false');
+    navItems.forEach(({link,root:linkRoot}) => {
+      const active = linkRoot === root;
+      link.classList.toggle('active',active);
+      if (active) link.setAttribute('aria-current','page');
+      else link.removeAttribute('aria-current');
+    });
+    if (updateHash && root.id) {
+      try { history.replaceState(null,'','#'+encodeURIComponent(root.id)); } catch(e) {}
+    }
+    window.scrollTo(0,0);
+  }
+
+  const hashId = location.hash ? decodeURIComponent(location.hash.slice(1)) : '';
+  const hashTarget = hashId ? document.getElementById(hashId) : null;
+  const initial = hashTarget ? rootFor(hashTarget) : homeRoot;
+  show(orderedPages.includes(initial) ? initial : homeRoot,false);
+
+  document.addEventListener('click',event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link) return;
+    const id = decodeURIComponent(link.getAttribute('href').slice(1));
+    const target = document.getElementById(id);
+    if (!target) return;
+    let root = orderedPages.find(item => item === target || item.contains(target));
+    if (!root) root = navItems.find(item => item.id === id)?.root;
+    if (!root) return;
+    event.preventDefault();
+    show(root,true);
+  });
+})();
+</script>
 </body>
 </html>
