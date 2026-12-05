@@ -40,29 +40,45 @@
  };
  syncPortrait();
  if(portrait&&window.MutationObserver)new MutationObserver(syncPortrait).observe(portrait,{attributes:true,attributeFilter:['src']});
- // Keep the pinned story, active entry and travelling dot in sync with scroll.
+ // Scroll the full milestone track upward through one fixed centre rail.
  const story=document.querySelector('[data-sitefx-story]');
  if(story){
-  const steps=[...story.querySelectorAll('[data-sitefx-step]')],sticky=story.querySelector('.sitefx-story-sticky');
-  const current=story.querySelector('.sitefx-current'),count=story.querySelector('.sitefx-step-count');
+  const sticky=story.querySelector('.sitefx-story-sticky');
+  const grid=story.querySelector('.sitefx-story-grid');
+  const steps=[...story.querySelectorAll('[data-sitefx-step]')];
+  const current=story.querySelector('.sitefx-current');
+  const count=story.querySelector('.sitefx-step-count');
   let queued=false;
   const update=()=>{
-   const rect=story.getBoundingClientRect(),top=parseFloat(getComputedStyle(sticky).top)||0;
+   const rect=story.getBoundingClientRect();
+   const top=parseFloat(getComputedStyle(sticky).top)||0;
    const travel=Math.max(1,story.offsetHeight-sticky.offsetHeight);
    const progress=Math.max(0,Math.min(1,(top-rect.top)/travel));
-   const active=Math.min(steps.length-1,Math.round(progress*(steps.length-1)));
-   sticky.style.setProperty('--sitefx-progress',String(progress));
+   const position=progress*(steps.length-1);
+   const active=Math.min(steps.length-1,Math.round(position));
+   grid.style.setProperty('--sitefx-progress',String(progress));
    steps.forEach((step,index)=>{
-    const selected=index===active;step.classList.toggle('is-active',selected);
+    const distance=Math.abs(index-position);
+    const opacity=Math.max(.14,1-distance*.68);
+    step.style.setProperty('--sitefx-step-index',String(index));
+    step.style.setProperty('--sitefx-step-opacity',opacity.toFixed(3));
+    step.style.setProperty('--sitefx-step-scale',(0.982+opacity*.018).toFixed(3));
+    const selected=index===active;
+    step.classList.toggle('is-active',selected);
     if(selected)step.setAttribute('aria-current','step');else step.removeAttribute('aria-current');
    });
-   const total=String(steps.length).padStart(2,'0'),position=String(active+1).padStart(2,'0');
-   if(current)current.textContent=position+' / '+total;if(count)count.textContent=position+' — '+total;
+   const total=String(steps.length).padStart(2,'0');
+   const number=String(active+1).padStart(2,'0');
+   if(current)current.textContent=number+' / '+total;
+   if(count)count.textContent=number+' — '+total;
    queued=false;
   };
   const schedule=()=>{if(!queued){queued=true;requestAnimationFrame(update);}};
   document.documentElement.classList.add('sitefx-enhanced');
-  window.addEventListener('scroll',schedule,{passive:true});window.addEventListener('resize',schedule,{passive:true});update();
+  window.addEventListener('scroll',schedule,{passive:true});
+  window.addEventListener('resize',schedule,{passive:true});
+  window.addEventListener('load',schedule,{once:true});
+  update();
  }
  const toast=message=>{
   let el=document.querySelector('.sitefx-toast');
