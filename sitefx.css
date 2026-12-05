@@ -35,7 +35,7 @@ html,body{overflow-x:clip!important}.page{overflow-x:clip!important;overflow-y:v
 .sitefx-story-head>div{max-width:780px}
 .sitefx-story-head h2{font-size:clamp(33px,4.5vw,56px)}
 .sitefx-story-head>div>p:last-child{max-width:620px;margin-top:12px}
-.sitefx-step-count{flex:none;color:var(--sitefx-accent);font-size:10px;letter-spacing:.1em}
+.sitefx-step-count{flex:none;color:var(--sitefx-accent);font-size:10px;letter-spacing:.1em};white-space:nowrap;font-variant-numeric:tabular-nums;min-width:max-content
 .sitefx-story-grid{position:relative;height:auto;min-height:0;overflow:visible;isolation:isolate}
 .sitefx-rail{position:absolute;z-index:0;inset:0 auto 0 50%;width:2px;transform:translateX(-50%);pointer-events:none}
 .sitefx-rail-line{position:absolute;inset:0;background:repeating-linear-gradient(to bottom,color-mix(in srgb,var(--sitefx-ink) 62%,transparent) 0 4px,transparent 4px 8px);opacity:.55}
