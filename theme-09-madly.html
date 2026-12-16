@@ -3,101 +3,206 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f4f0e7">
-<meta name="description" content="Madly Community — a home for people who make things, ask questions and find their people.">
-<title>madly. — messy. ambitious. delusional.</title>
+<meta name="theme-color" content="#fffef9">
+<meta name="description" content="Madly — a community for curious people who would rather make things than talk about making things.">
+<title>MADLY — Messy. Ambitious. Delusional.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bowlby+One+SC&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#f4f0e7;--ink:#1d211c;--muted:#77796f;--line:#d8d5cb;--accent:#e65e3b;--acid:#d9ef7c;--green:#213c31;--sans:"DM Sans",Arial,sans-serif;--display:"Space Grotesk",Arial,sans-serif;--mono:"DM Mono",monospace}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button,a,input,textarea{outline-offset:4px}.shell{width:min(1180px,calc(100% - 64px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font:700 22px var(--display);letter-spacing:-1.5px}.brand b{color:var(--accent)}.nav-right{display:flex;align-items:center;gap:22px}.nav-note{font:10px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}.nav-cta{font-size:11px;font-weight:800;border-bottom:1px solid var(--ink);padding:7px 0}
-.hero{padding:clamp(72px,10vw,140px) 0 78px;min-height:650px;display:flex;flex-direction:column;justify-content:center;position:relative}.eyebrow{font:10px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 27px}.hero h1{font:600 clamp(72px,12.4vw,160px)/.82 var(--display);letter-spacing:-.105em;margin:0;max-width:1050px}.hero h1 span{display:inline-block;color:var(--accent);font-weight:500;letter-spacing:-.11em}.hero-bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:34px;margin-top:46px}.hero-desc{max-width:490px;font-size:15px;line-height:1.8;color:#5c6057;margin:0}.hero-side{max-width:230px;font:10px/1.8 var(--mono);text-align:right;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}.hero-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:26px}.button{display:inline-flex;align-items:center;gap:14px;padding:15px 18px;background:var(--ink);color:var(--paper);font-size:11px;font-weight:800;border:1px solid var(--ink);transition:transform .2s,background .2s,color .2s}.button:hover{transform:translateY(-3px);background:var(--accent);border-color:var(--accent)}.button.secondary{background:transparent;color:var(--ink)}.button.secondary:hover{background:var(--acid);color:var(--ink);border-color:var(--ink)}.button .arrow{font-size:16px;line-height:1}
-.manifesto{display:grid;grid-template-columns:1fr 1.5fr;gap:44px;padding:38px 0 58px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}.section-label{font:10px var(--mono);letter-spacing:.14em;color:var(--accent);text-transform:uppercase}.manifesto h2{font:500 clamp(34px,5vw,62px)/1 var(--display);letter-spacing:-.07em;margin:12px 0 0}.manifesto-copy{font-size:clamp(18px,2vw,24px);line-height:1.55;letter-spacing:-.035em;max-width:700px;margin:0}.manifesto-copy em{font-style:normal;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:6px}
-.details{padding:85px 0}.details-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:32px}.details-head h2{font:500 clamp(44px,7vw,84px)/.9 var(--display);letter-spacing:-.09em;margin:12px 0 0}.details-head p{max-width:300px;color:var(--muted);font-size:12px;line-height:1.7;margin:0}.detail-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.detail{padding:25px 24px 28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:200px}.detail-no{font:10px var(--mono);color:var(--accent)}.detail h3{font:600 22px var(--display);letter-spacing:-.05em;margin:28px 0 10px}.detail p{font-size:12px;line-height:1.8;color:#686b62;margin:0;max-width:290px}
-.not-for{padding:54px 0 70px;background:var(--acid)}.not-for-inner{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.not-for h2{font:500 clamp(40px,6vw,70px)/.9 var(--display);letter-spacing:-.08em;margin:13px 0}.not-for ul{list-style:none;margin:0;padding:0;border-top:1px solid rgba(29,33,28,.25)}.not-for li{padding:13px 0;border-bottom:1px solid rgba(29,33,28,.25);font-size:15px;font-weight:600}.not-for li span{color:var(--accent);margin-right:12px}
-.join{padding:88px 0 100px}.join-intro{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:end;margin-bottom:40px}.join h2{font:500 clamp(55px,9vw,108px)/.84 var(--display);letter-spacing:-.1em;margin:12px 0 0}.join-intro p{font-size:13px;line-height:1.8;color:var(--muted);max-width:380px;margin:0}.form-wrap{display:grid;grid-template-columns:1fr 260px;gap:50px;border-top:1px solid var(--ink);padding-top:30px}.form{display:grid;grid-template-columns:1fr 1fr;column-gap:25px;row-gap:24px}.field{min-width:0}.field.full{grid-column:1/-1}.field label,.group-label{display:block;margin-bottom:10px;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#666a60}.field label b{color:var(--accent);font-weight:400}.field input,.field textarea{width:100%;border:0;border-bottom:1px solid #a9aa9f;border-radius:0;padding:12px 0;background:transparent;color:var(--ink);font-size:14px}.field input:focus,.field textarea:focus{outline:none;border-color:var(--accent);border-bottom-width:2px}.field textarea{min-height:110px;resize:vertical;line-height:1.6}.field input::placeholder,.field textarea::placeholder{color:#a1a298}.choices{display:flex;flex-wrap:wrap;gap:8px}.choice{position:relative}.choice input{position:absolute;opacity:0;pointer-events:none}.choice span{display:inline-block;border:1px solid var(--line);padding:9px 12px;font-size:10px;color:#696d62;cursor:pointer;transition:.18s}.choice input:checked+span,.choice span:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}.form-side{border-left:1px solid var(--line);padding-left:24px}.form-side h3{font:500 28px/.98 var(--display);letter-spacing:-.06em;margin:0 0 13px}.form-side p{font-size:11px;line-height:1.8;color:var(--muted)}.form-submit{margin-top:26px;width:100%;justify-content:space-between;cursor:pointer}.form-note{font:9px/1.7 var(--mono);color:var(--muted);margin-top:16px}.success{display:none;padding:15px;border:1px solid var(--green);color:var(--green);font-size:12px;line-height:1.6;margin-top:15px}.success.show{display:block}.footer{background:var(--green);color:var(--paper);padding:28px 0}.footer-top{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer-brand{font:600 28px var(--display);letter-spacing:-2px}.footer-brand b{color:var(--acid)}.footer-line{font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#c5d0c4}.footer-bottom{display:flex;justify-content:space-between;gap:15px;border-top:1px solid rgba(255,255,255,.2);margin-top:28px;padding-top:16px;color:#c5d0c4;font-size:10px}.socials{display:flex;gap:16px}.socials a:hover{color:var(--acid)}
-@media(max-width:800px){.shell{width:calc(100% - 42px)}.hero{min-height:570px}.hero h1{font-size:clamp(68px,14vw,110px)}.manifesto{grid-template-columns:1fr;gap:23px}.detail-grid{grid-template-columns:repeat(2,1fr)}.not-for-inner{grid-template-columns:1fr;gap:15px}.join-intro{grid-template-columns:1fr;gap:22px}.form-wrap{grid-template-columns:1fr;gap:28px}.form-side{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}.form-side h3{max-width:380px}}
-@media(max-width:540px){.shell{width:calc(100% - 32px)}.nav{height:65px}.brand{font-size:19px}.nav-note{display:none}.nav-right{gap:0}.hero{padding:68px 0 62px;min-height:0}.hero h1{font-size:clamp(65px,17vw,94px)}.hero-bottom{display:block;margin-top:33px}.hero-desc{font-size:13px}.hero-side{text-align:left;margin-top:20px}.manifesto{padding:29px 0 40px}.manifesto-copy{font-size:19px}.details{padding:60px 0}.details-head{display:block}.details-head p{margin-top:16px}.detail-grid{grid-template-columns:1fr}.detail{min-height:0;padding:20px}.detail h3{margin:16px 0 8px}.not-for{padding:48px 0}.not-for li{font-size:13px}.join{padding:62px 0 70px}.join-intro{margin-bottom:28px}.form{grid-template-columns:1fr;row-gap:21px}.field.full{grid-column:auto}.footer-top,.footer-bottom{align-items:flex-start;flex-direction:column}.socials{gap:14px}.footer-line{line-height:1.7}}
+:root{color-scheme:light;--paper:#fffef9;--ink:#101010;--muted:#65645e;--red:#f20b0b;--yellow:#ffe500;--line:#111;--soft:#f2f0e9;--shadow:4px 4px 0 #101010;--display:"Archivo Black",Impact,sans-serif;--logo:"Bowlby One SC",Impact,sans-serif;--body:"DM Sans",Arial,sans-serif;--mono:"DM Mono",monospace}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#171717;--ink:#f9f8f2;--muted:#bbb9b1;--red:#ff3939;--yellow:#f3dc00;--line:#f9f8f2;--soft:#242424;--shadow:4px 4px 0 #f9f8f2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button,a,input,textarea{outline-offset:3px}button{color:inherit}.page{width:min(760px,calc(100% - 36px));margin:auto}.topbar{display:flex;align-items:center;justify-content:flex-end;padding:15px 0 12px;border-bottom:1px solid var(--line)}.theme-switch{display:flex;align-items:center;border:1.5px solid var(--line);padding:2px;gap:2px;background:var(--paper)}.theme-switch button{border:0;background:transparent;padding:5px 8px;font:9px var(--mono);text-transform:uppercase;cursor:pointer}.theme-switch button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.brand-row{position:relative;margin:25px 0 14px}.brand-logo{display:inline-block;position:relative;color:var(--red);font:400 clamp(56px,12vw,92px)/.82 var(--logo);letter-spacing:-.055em;-webkit-text-stroke:1.5px var(--ink);text-shadow:3px 3px 0 var(--ink),5px 5px 0 var(--ink);padding:0 5px 8px 0;transform:scaleX(1.02);transform-origin:left center}.brand-spark{position:absolute;right:0;top:-7px;width:37px;height:37px;background:var(--yellow);border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);display:grid;place-items:center;font-size:21px;transform:rotate(8deg)}.brand-sub{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 0}.stamp{display:inline-block;padding:5px 9px 4px;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);font:10px var(--display);text-transform:uppercase;letter-spacing:-.02em;transform:rotate(-2deg)}.stamp:nth-child(2){background:var(--red);color:white;transform:rotate(1deg)}.stamp:nth-child(3){background:var(--paper);transform:rotate(-1deg)}
+.hero-copy{max-width:530px;margin:15px 0 17px;font-size:14px;line-height:1.35;font-weight:600;letter-spacing:-.025em}.hero-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.join-button{display:inline-flex;align-items:center;gap:13px;background:var(--red);color:white;border:2px solid var(--ink);box-shadow:var(--shadow);padding:12px 15px;font:13px var(--display);letter-spacing:.01em;transition:transform .15s,box-shadow .15s}.join-button:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}.discord-mark{display:grid;place-items:center;width:25px;height:22px;background:#5865f2;color:white;font:800 13px var(--body);border:1px solid var(--ink)}.join-arrow{font-size:18px;line-height:1}.help-link{font:9px var(--mono);letter-spacing:.09em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding:5px 0}.helper-note{max-width:440px;margin:12px 0 0;color:var(--muted);font-size:10px;line-height:1.5}
+.mission{padding:35px 0 22px}.mission h1{max-width:670px;margin:0;font:400 clamp(32px,7.1vw,57px)/.91 var(--display);letter-spacing:-.075em;text-transform:uppercase}.highlight{display:inline;background:var(--yellow);color:#050505;padding:0 .08em .03em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.section-kicker{display:inline-block;margin:0 0 12px;background:var(--red);color:white;padding:4px 7px 3px;font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.info-stack{display:grid;gap:12px;padding:0 0 23px}.info-card{position:relative;border:2px solid var(--line);box-shadow:var(--shadow);padding:14px 14px 15px;background:var(--paper)}.info-card .section-kicker{margin-bottom:9px}.info-card p{margin:0;max-width:610px;font-size:12px;line-height:1.55;font-weight:500}.info-card.is-not{background:var(--yellow);color:#080808}.info-card.is-not p{font:700 12px/1.65 var(--display);text-transform:uppercase;letter-spacing:-.025em}.strike{color:var(--red);text-decoration:line-through;text-decoration-thickness:2px}
+.volunteer-intro{padding:8px 0 14px}.tiny-label{margin:0 0 9px;display:inline-block;background:var(--red);color:white;padding:4px 7px;font:8px var(--mono);letter-spacing:.08em;text-transform:uppercase}.volunteer-intro h2{margin:0;font:400 clamp(37px,8vw,66px)/.87 var(--display);letter-spacing:-.08em;text-transform:uppercase}.volunteer-intro>p{max-width:620px;margin:12px 0 0;color:var(--muted);font-size:12px;line-height:1.6}
+.form-area{padding:5px 0 30px}.field{margin:0 0 15px}.field-head{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:7px}.field-number{display:inline-grid;place-items:center;min-width:19px;height:19px;background:var(--ink);color:var(--paper);font:9px var(--mono)}.field-title{font:700 10px var(--mono);letter-spacing:.04em;text-transform:uppercase}.required{background:var(--red);color:white;padding:3px 5px 2px;font:8px var(--mono);text-transform:uppercase}.field input[type="text"],.field input[type="email"],.field input[type="url"],.field textarea{display:block;width:100%;min-height:42px;padding:10px 11px;border:2px solid var(--line);border-radius:0;background:var(--paper);color:var(--ink);box-shadow:2px 2px 0 var(--line);font-size:12px}.field textarea{min-height:112px;resize:vertical;line-height:1.45}.field input::placeholder,.field textarea::placeholder{color:#929189;opacity:1}.field input:focus,.field textarea:focus{outline:2px solid var(--red);outline-offset:2px}
+.choice-grid{display:flex;flex-wrap:wrap;gap:6px}.choice{position:relative;display:inline-flex;cursor:pointer}.choice input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.choice span{display:inline-block;padding:7px 9px;border:1.5px solid var(--line);background:var(--paper);font-size:10px;line-height:1.1;font-weight:600;transition:background .12s,color .12s,transform .12s}.choice input:checked+span{background:var(--red);border-color:var(--line);color:white;box-shadow:2px 2px 0 var(--line)}.choice input:focus-visible+span{outline:2px solid var(--red);outline-offset:2px}.field-hint{margin:7px 0 0;color:var(--muted);font-size:9px;line-height:1.45}.form-notice{margin:13px 0 16px;padding:10px 12px;border:1.5px dashed var(--red);font-size:10px;line-height:1.5}.form-notice strong{display:inline-block;margin-right:5px;background:var(--red);color:white;padding:3px 5px;font:8px var(--mono)}
+.pledge{display:flex;align-items:center;gap:10px;border:2px solid var(--line);box-shadow:var(--shadow);padding:11px 12px;margin:20px 0 17px;font-size:11px;line-height:1.45;font-weight:600}.pledge input{width:18px;height:18px;accent-color:var(--red);flex:0 0 auto}.submit{width:100%;display:flex;align-items:center;justify-content:center;gap:12px;padding:13px 14px;background:var(--red);color:white;border:2px solid var(--line);box-shadow:var(--shadow);font:14px var(--display);text-transform:uppercase;letter-spacing:.02em;cursor:pointer;transition:transform .15s,box-shadow .15s}.submit:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--line)}.submit span{font-size:20px;line-height:1}.form-status{display:none;margin-top:12px;border:1.5px solid var(--line);padding:10px;font-size:10px;line-height:1.5}.form-status.show{display:block}.privacy{max-width:560px;margin:10px auto 0;text-align:center;color:var(--muted);font-size:9px;line-height:1.5}
+.community-links{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:23px 0;border-top:1px solid var(--line)}.social-button{display:flex;align-items:center;gap:8px;border:2px solid var(--line);box-shadow:2px 2px 0 var(--line);padding:10px 9px;background:var(--paper);font:9px var(--mono);text-transform:uppercase}.social-icon{display:grid;place-items:center;width:19px;height:19px;color:white;background:#5865f2;font:800 10px var(--body)}.social-button:nth-child(2) .social-icon{background:#f00}.social-button:nth-child(3) .social-icon{background:#c13584}
+.quote-card{position:relative;margin:1px 0 23px;padding:18px 16px 16px;background:var(--yellow);border:2px solid var(--line);box-shadow:var(--shadow);transform:rotate(-.5deg)}.quote-label{display:inline-block;background:var(--red);color:white;padding:4px 6px;font:8px var(--mono);letter-spacing:.08em;text-transform:uppercase}.quote-card blockquote{margin:12px 0 8px;font:400 clamp(21px,4.6vw,34px)/.96 var(--display);letter-spacing:-.06em;text-transform:uppercase;color:#080808}.quote-card cite{font:9px var(--mono);font-style:normal;text-transform:uppercase;color:#282821}
+.footer{padding:0 0 30px}.footer-title{margin:0;font:400 clamp(32px,6vw,48px)/.86 var(--display);letter-spacing:-.075em;text-transform:uppercase}.footer-title span{color:var(--red)}.footer-meta{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:17px;padding-top:12px;color:var(--muted);font:8px/1.5 var(--mono);letter-spacing:.05em;text-transform:uppercase}
+@media(min-width:700px){.page{width:min(820px,calc(100% - 64px))}.brand-row{margin-top:32px}.brand-spark{right:12px}.hero-copy{font-size:16px}.info-stack{gap:14px}.info-card{padding:17px 18px}.info-card p{font-size:13px}.field{margin-bottom:18px}.choice span{font-size:11px;padding:8px 11px}.form-area{padding-top:9px}.community-links{gap:13px}.social-button{justify-content:center;font-size:10px;padding:12px}}
+@media(max-width:420px){.page{width:calc(100% - 28px)}.topbar{padding-top:10px}.brand-row{margin-top:22px}.brand-logo{font-size:60px}.brand-spark{width:31px;height:31px;font-size:17px}.mission{padding-top:30px}.mission h1{font-size:clamp(30px,8.1vw,39px)}.info-card{padding:12px}.info-card p{font-size:11px}.volunteer-intro h2{font-size:40px}.community-links{gap:7px}.social-button{padding:8px 6px;font-size:8px;gap:5px}.social-icon{width:17px;height:17px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="shell">
-<header class="nav"><a class="brand" href="#top">madly<b>.</b></a><div class="nav-right"><span class="nav-note">made in madurai · open to everyone</span><a class="nav-cta" href="#join">get involved ↓</a></div></header>
-<main id="top">
-<section class="hero">
-<p class="eyebrow">A community for people who make things</p>
-<h1>messy.<br>ambitious.<br><span>delusional.</span></h1>
-<div class="hero-bottom"><div><p class="hero-desc">A place for the curious, the builders, the beginners, and the people who are tired of waiting for permission. Less talking about making things. More actually making them — together.</p><div class="hero-actions"><a class="button" href="https://discord.gg/" target="_blank" rel="noopener">Join the community <span class="arrow">↗</span></a><a class="button secondary" href="#join">Help run it <span class="arrow">↓</span></a></div></div><div class="hero-side">Free · open to everyone<br>Onboarding happens inside Discord<br>Online first, meet in real life</div></div>
-</section>
-<section class="manifesto"><div><span class="section-label">A small reminder</span><h2>Your world<br>is not the limit.</h2></div><p class="manifesto-copy">Where you grow up quietly decides what you think is possible. <em>We’re here to make that world feel a little bigger.</em> Meet people who are trying things, share what you’re learning, and find the teammates you didn’t know you needed.</p></section>
-<section class="details"><div class="details-head"><div><span class="section-label">01 / What this is</span><h2>Room to figure<br>things out.</h2></div><p>No gatekeeping. No prerequisites. You don’t need a polished portfolio or a five-year plan. Show up as you are.</p></div>
-<div class="detail-grid">
-<article class="detail"><span class="detail-no">01 — WHO IT'S FOR</span><h3>Beginners included.</h3><p>School students, college students, fresh grads, founders, designers, researchers, AI/ML nerds, and people who haven’t found their thing yet.</p></article>
-<article class="detail"><span class="detail-no">02 — WHAT YOU DO</span><h3>Make things happen.</h3><p>Talk about what you’re into, attend events and talks, meet people building things, and find future hackathon teammates.</p></article>
-<article class="detail"><span class="detail-no">03 — ONLINE FIRST</span><h3>Come from anywhere.</h3><p>Most of the community lives online, so you’re part of it even if you can’t make a local meetup. Geography isn’t a blocker.</p></article>
-<article class="detail"><span class="detail-no">04 — IRL MEETUPS</span><h3>Starting in Madurai.</h3><p>Small in-person meetups begin where the founders are. More cities can grow as members step up to host.</p></article>
-<article class="detail"><span class="detail-no">05 — RUN BY EVERYONE</span><h3>No gatekeepers.</h3><p>Anyone can start a discussion, host an event, give a talk, organise a meetup or help the community get better.</p></article>
-<article class="detail"><span class="detail-no">06 — THE POINT</span><h3>Find your people.</h3><p>Spend time around curious people who are learning, building and sharing. The best side effect is finding friends who get it.</p></article>
-</div></section>
-<section class="not-for"><div class="shell not-for-inner"><div><span class="section-label">A useful distinction</span><h2>This is not<br>another checkbox.</h2></div><ul><li><span>✕</span> A coding club</li><li><span>✕</span> Placement preparation</li><li><span>✕</span> A certificate factory</li><li><span>✕</span> Motivational quotes with no action</li></ul></div></section>
-<section class="join" id="join"><div class="join-intro"><div><span class="section-label">02 / Help build the community</span><h2>Run madly.<br>With us.</h2></div><p>Madly is run by its members. Want to moderate the Discord, host events, organise meetups or give talks? Tell us what you’d like to take ownership of. Just want to hang out? That’s welcome too — join the Discord instead.</p></div>
-<div class="form-wrap">
-<form class="form" id="volunteer-form">
-<div class="field"><label for="name">01 — Your name <b>required</b></label><input id="name" name="name" placeholder="What should we call you?" required></div>
-<div class="field"><label for="email">02 — Email <b>required</b></label><input id="email" name="email" type="email" placeholder="you@email.com" required></div>
-<div class="field full"><label for="discord">03 — Discord username <b>required</b></label><input id="discord" name="discord" placeholder="We'll reach you here" required></div>
-<div class="field full"><span class="group-label">04 — What would you like to help run? <b style="color:var(--accent);font-weight:400">choose any</b></span><div class="choices">
-<label class="choice"><input type="checkbox" name="help" value="Discord moderation"><span>Discord moderation</span></label>
-<label class="choice"><input type="checkbox" name="help" value="Hosting events"><span>Hosting events</span></label>
-<label class="choice"><input type="checkbox" name="help" value="IRL meetups"><span>IRL meetups</span></label>
-<label class="choice"><input type="checkbox" name="help" value="Talks and workshops"><span>Talks & workshops</span></label>
-<label class="choice"><input type="checkbox" name="help" value="Content and socials"><span>Content & socials</span></label>
-<label class="choice"><input type="checkbox" name="help" value="Something else"><span>Something else</span></label>
-</div></div>
-<div class="field full"><span class="group-label">05 — Where could you show up? <b style="color:var(--accent);font-weight:400">choose any</b></span><div class="choices">
-<label class="choice"><input type="checkbox" name="city" value="Madurai"><span>Madurai</span></label><label class="choice"><input type="checkbox" name="city" value="Chennai"><span>Chennai</span></label><label class="choice"><input type="checkbox" name="city" value="Coimbatore"><span>Coimbatore</span></label><label class="choice"><input type="checkbox" name="city" value="Tiruchirappalli"><span>Tiruchirappalli</span></label><label class="choice"><input type="checkbox" name="city" value="Bengaluru"><span>Bengaluru</span></label><label class="choice"><input type="checkbox" name="city" value="Hyderabad"><span>Hyderabad</span></label><label class="choice"><input type="checkbox" name="city" value="Mumbai"><span>Mumbai</span></label><label class="choice"><input type="checkbox" name="city" value="Delhi NCR"><span>Delhi NCR</span></label><label class="choice"><input type="checkbox" name="city" value="Pune"><span>Pune</span></label><label class="choice"><input type="checkbox" name="city" value="Kolkata"><span>Kolkata</span></label><label class="choice"><input type="checkbox" name="city" value="Ahmedabad"><span>Ahmedabad</span></label><label class="choice"><input type="checkbox" name="city" value="Kochi"><span>Kochi</span></label><label class="choice"><input type="checkbox" name="city" value="Online only"><span>Online only</span></label></div></div>
-<div class="field full"><label for="othercity">Somewhere else?</label><input id="othercity" name="othercity" placeholder="Your city"></div>
-<div class="field"><label for="stage">06 — Where you're at <b>required</b></label><input id="stage" name="stage" placeholder="School / college / graduated / working" required></div>
-<div class="field"><label for="time">07 — Time you can give</label><input id="time" name="time" placeholder="A few hours a month / 1–3 hrs a week"></div>
-<div class="field full"><label for="why">08 — Why you, and what would you do? <b>required</b></label><textarea id="why" name="why" maxlength="1000" placeholder="A few honest lines are enough." required></textarea></div>
-<div class="field full"><label for="made">09 — Something you've made or run</label><input id="made" name="made" type="url" placeholder="GitHub, event page, post, video…"></div>
-<div class="field full"><label class="choice" style="display:inline-flex;align-items:center;gap:9px"><input type="checkbox" name="promise" required><span>I’ll help keep madly open, kind and a little unreasonable — for everyone.</span></label></div>
-<div class="field full"><button class="button form-submit" type="submit">Prepare my application <span class="arrow">↗</span></button><div class="success" id="success" role="status">Your application details are ready to send. This sample has no connected submission backend, so connect a form service before collecting real applications.</div><p class="form-note">We only use details to get in touch about helping run the community. Never sold, never shared.</p></div>
-</form>
-<aside class="form-side"><h3>Not looking to organise?</h3><p>No pressure. You don’t need to volunteer to belong here. Join the Discord, introduce yourself, ask questions and find your people.</p><a class="button secondary" href="https://discord.gg/" target="_blank" rel="noopener">Just join Discord <span class="arrow">↗</span></a><p style="margin-top:25px">Meetups start in Madurai. Online participation is open wherever you are.</p></aside>
-</div></section>
-</main>
+<div class="page">
+<header class="topbar">
+<div class="theme-switch" role="group" aria-label="Colour theme">
+<button type="button" data-theme-choice="auto" aria-pressed="true">Auto</button>
+<button type="button" data-theme-choice="light" aria-pressed="false">Light</button>
+<button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button>
 </div>
-<footer class="footer"><div class="shell"><div class="footer-top"><a class="footer-brand" href="#top">stay madly<b>.</b></a><span class="footer-line">curious people · making things together</span></div><div class="footer-bottom"><span>madly belongs to everyone in it · made in madurai, for everyone</span><div class="socials"><a href="https://discord.gg/" target="_blank" rel="noopener">Discord ↗</a><a href="#top">Back to top ↑</a></div></div></div></footer>
+</header>
+<main>
+<section class="brand-row" aria-label="Madly">
+<div class="brand-logo">MADLY.</div><div class="brand-spark" aria-hidden="true">✳</div>
+<div class="brand-sub"><span class="stamp">MESSY.</span><span class="stamp">AMBITIOUS.</span><span class="stamp">DELUSIONAL.</span></div>
+<p class="hero-copy">A community for those who'd rather make things than talk about making things.</p>
+<div class="hero-actions">
+<a class="join-button" href="#community-links"><span>JOIN THE</span><span class="discord-mark" aria-hidden="true">◕</span><span class="join-arrow">↗</span></a>
+<a class="help-link" href="#volunteer">OR HELP RUN IT ↓</a>
+</div>
+<p class="helper-note">A place to meet curious people, share what you're learning, and make things happen together.</p>
+</section>
+
+<section class="mission">
+<h1>WHERE YOU GROW UP QUIETLY DECIDES <span class="highlight">WHAT YOU THINK IS POSSIBLE.</span></h1>
+</section>
+
+<section class="info-stack" aria-label="About the community">
+<article class="info-card"><span class="section-kicker">01 — WHO IT'S FOR</span><p>Everyone. School students, college students from first to final year, fresh grads, builders, founders, designers, researchers, AI/ML nerds, and people who haven't found their thing yet. Everyone is welcome.</p></article>
+<article class="info-card"><span class="section-kicker">02 — WHAT YOU DO</span><p>Talk about what you're into, go to events and talks, meet people you're excited to build things with, and find your future hackathon teammates.</p></article>
+<article class="info-card"><span class="section-kicker">03 — BUILT FIRST</span><p>Most of Madly lives on Discord, so you'll be in it even if you can't make it to meetups. Wherever you are.</p></article>
+<article class="info-card"><span class="section-kicker">04 — IRL MEETUPS</span><p>Starting in Madurai, where the founders are. More cities soon.</p></article>
+<article class="info-card"><span class="section-kicker">05 — RUN BY EVERYONE</span><p>No gatekeepers. Anyone can start a discussion, host an event or give a talk. That's how it grows.</p></article>
+<article class="info-card is-not"><span class="section-kicker">06 — THIS IS NOT</span><p><span class="strike">A coding club</span> · <span class="strike">placement prep</span> · <span class="strike">a certificate factory</span> · <span class="strike">motivational quotes</span></p></article>
+</section>
+
+<section class="volunteer-intro" id="volunteer">
+<span class="tiny-label">OPTIONAL — FOR THE ONES WHO WANT TO HELP OUT</span>
+<h2>RUN madly.<br>WITH US.</h2>
+<p>Madly is run by its members, and anyone can step up. If you'd like to moderate the Discord, host events, organise meetups, give talks, or help build the community, tell us what you'd like to take ownership of. Skip this and join Discord instead.</p>
+</section>
+
+<section class="form-area" aria-label="Volunteer application">
+<form id="madly-form">
+<div class="field">
+<div class="field-head"><span class="field-number">01</span><label class="field-title" for="full-name">YOUR NAME</label><span class="required">Required</span></div>
+<input id="full-name" name="name" type="text" placeholder="what should we call you?" required>
+</div>
+<div class="field">
+<div class="field-head"><span class="field-number">02</span><label class="field-title" for="email">EMAIL</label><span class="required">Required</span></div>
+<input id="email" name="email" type="email" placeholder="you@email.com" required>
+</div>
+<div class="field">
+<div class="field-head"><span class="field-number">03</span><label class="field-title" for="discord">DISCORD USERNAME</label><span class="required">Required</span></div>
+<input id="discord" name="discord" type="text" placeholder="we'll reach you here" required>
+</div>
+<div class="field">
+<div class="field-head"><span class="field-number">04</span><span class="field-title">WHAT WOULD YOU LIKE TO HELP RUN?</span><span class="required">Required</span></div>
+<div class="choice-grid">
+<label class="choice"><input type="checkbox" name="help" value="Discord moderation"><span>discord moderation</span></label>
+<label class="choice"><input type="checkbox" name="help" value="Hosting events"><span>hosting events</span></label>
+<label class="choice"><input type="checkbox" name="help" value="IRL meetups"><span>IRL meetups</span></label>
+<label class="choice"><input type="checkbox" name="help" value="Talks and workshops"><span>giving talks / workshops</span></label>
+<label class="choice"><input type="checkbox" name="help" value="Content and social media"><span>content &amp; socials</span></label>
+<label class="choice"><input type="checkbox" name="help" value="Something else"><span>something else</span></label>
+</div>
+</div>
+<div class="field">
+<div class="field-head"><span class="field-number">05</span><span class="field-title">WHERE COULD YOU SHOW UP FOR IRL MEETUPS?</span><span class="required">Required</span></div>
+<div class="choice-grid">
+<label class="choice"><input type="checkbox" name="city" value="Madurai"><span>Madurai</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Chennai"><span>Chennai</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Coimbatore"><span>Coimbatore</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Tiruchirappalli"><span>Tiruchirappalli</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Bengaluru"><span>Bengaluru</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Hyderabad"><span>Hyderabad</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Mumbai"><span>Mumbai</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Delhi NCR"><span>Delhi NCR</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Pune"><span>Pune</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Ahmedabad"><span>Ahmedabad</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Kochi"><span>Kochi</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Thiruvananthapuram"><span>Thiruvananthapuram</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Visakhapatnam"><span>Visakhapatnam</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Jaipur"><span>Jaipur</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Chandigarh"><span>Chandigarh</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Lucknow"><span>Lucknow</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Bhubaneswar"><span>Bhubaneswar</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Indore"><span>Indore</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Nagpur"><span>Nagpur</span></label>
+<label class="choice"><input type="checkbox" name="city" value="Online only"><span>online only</span></label>
+</div>
+<div class="field-hint">Can't see your city? Add it below.</div>
+<input style="margin-top:8px" id="other-city" name="otherCity" type="text" placeholder="your city">
+</div>
+<div class="field">
+<div class="field-head"><span class="field-number">06</span><span class="field-title">WHERE ARE YOU IN LIFE?</span><span class="required">Required</span></div>
+<div class="choice-grid">
+<label class="choice"><input type="radio" name="stage" value="School" required><span>school</span></label>
+<label class="choice"><input type="radio" name="stage" value="1st year"><span>1st year</span></label>
+<label class="choice"><input type="radio" name="stage" value="2nd year"><span>2nd year</span></label>
+<label class="choice"><input type="radio" name="stage" value="3rd year"><span>3rd year</span></label>
+<label class="choice"><input type="radio" name="stage" value="Final year"><span>final year</span></label>
+<label class="choice"><input type="radio" name="stage" value="Graduated / working"><span>graduated / working</span></label>
+<label class="choice"><input type="radio" name="stage" value="Other"><span>other</span></label>
+</div>
+</div>
+<div class="field">
+<div class="field-head"><span class="field-number">07</span><span class="field-title">TIME YOU CAN GIVE</span><span class="required">Required</span></div>
+<div class="choice-grid">
+<label class="choice"><input type="radio" name="time" value="A few hours a month" required><span>a few hours a month</span></label>
+<label class="choice"><input type="radio" name="time" value="1–3 hrs a week"><span>1–3 hrs a week</span></label>
+<label class="choice"><input type="radio" name="time" value="3–6 hrs a week"><span>3–6 hrs a week</span></label>
+<label class="choice"><input type="radio" name="time" value="6+ hrs a week"><span>6+ hrs a week</span></label>
+</div>
+</div>
+<div class="form-notice"><strong>YOUR EFFORT COUNTS</strong> Tell us what you can take ownership of. No need to promise more than you can actually commit to.</div>
+<div class="field">
+<div class="field-head"><span class="field-number">08</span><label class="field-title" for="why">WHY YOU, AND WHAT WOULD YOU DO?</label><span class="required">Required</span></div>
+<textarea id="why" name="why" placeholder="tell us about yourself, why you'd love to be part of madly, and how you'd contribute. No pressure to write an essay." required></textarea>
+</div>
+<div class="field">
+<div class="field-head"><span class="field-number">09</span><label class="field-title" for="work">SOMETHING YOU'VE BUILT OR RUN</label></div>
+<input id="work" name="work" type="url" placeholder="github, event page, post, video...">
+</div>
+<label class="pledge"><input type="checkbox" name="pledge" required><span>I'll keep madly open, kind and a little unreasonable, for everyone.</span><span class="required">Required</span></label>
+<button class="submit" type="submit">APPLY <span>→</span></button>
+<div class="form-status" id="form-status" role="status">This is a theme preview. The form is ready for a submission service, but no application has been sent or stored.</div>
+<p class="privacy">We only use this to get in touch about helping run Madly. We won't spam you or sell your info. Never.</p>
+</form>
+</section>
+
+<section class="community-links" id="community-links" aria-label="Community social links">
+<a class="social-button" href="https://discord.com/" target="_blank" rel="noopener"><span class="social-icon">◕</span>DISCORD ↗</a>
+<a class="social-button" href="https://www.youtube.com/" target="_blank" rel="noopener"><span class="social-icon">▶</span>YOUTUBE ↗</a>
+<a class="social-button" href="https://www.instagram.com/" target="_blank" rel="noopener"><span class="social-icon">◎</span>INSTAGRAM ↗</a>
+</section>
+
+<aside class="quote-card">
+<span class="quote-label">MADE IN THE INTERNET AGE</span>
+<blockquote>“YOU HAVE NO IDEA HOW CRACKED PEOPLE ARE OUT THERE.”</blockquote>
+<cite>AND YOU'RE ABOUT TO MEET THEM.</cite>
+</aside>
+</main>
+
+<footer class="footer">
+<h2 class="footer-title">STAY <span>madly.</span><br>CURIOUS.</h2>
+<div class="footer-meta"><span>Made in Madurai. Open to everyone.</span><span>Messy. Ambitious. Delusional.</span></div>
+</footer>
+</div>
 <script>
 (() => {
- const form=document.getElementById("volunteer-form");
- const success=document.getElementById("success");
+ const root=document.documentElement;
+ const themeButtons=[...document.querySelectorAll("[data-theme-choice]")];
+ const media=window.matchMedia("(prefers-color-scheme: dark)");
+ function applyTheme(choice){
+   const resolved=choice==="auto"?(media.matches?"dark":"light"):choice;
+   if(resolved==="dark")root.dataset.theme="dark";else delete root.dataset.theme;
+   themeButtons.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.themeChoice===choice)));
+   root.style.colorScheme=resolved;
+ }
+ let selected="auto";
+ themeButtons.forEach(button=>button.addEventListener("click",()=>{selected=button.dataset.themeChoice;applyTheme(selected);}));
+ media.addEventListener?.("change",()=>{if(selected==="auto")applyTheme("auto");});
+ applyTheme(selected);
+ const form=document.getElementById("madly-form");
+ const status=document.getElementById("form-status");
  form.addEventListener("submit",event=>{
    event.preventDefault();
-   if(!form.reportValidity()) return;
-   const data=new FormData(form);
-   const lines=[
-     "Madly community volunteer application",
-     "Name: "+data.get("name"),
-     "Email: "+data.get("email"),
-     "Discord: "+data.get("discord"),
-     "Help with: "+data.getAll("help").join(", "),
-     "Cities: "+data.getAll("city").join(", ")+(data.get("othercity") ? ", "+data.get("othercity") : ""),
-     "Current stage: "+data.get("stage"),
-     "Time: "+(data.get("time")||"Not specified"),
-     "Why: "+data.get("why"),
-     "Work sample: "+(data.get("made")||"Not provided")
-   ];
-   const blob=new Blob([lines.join("\n")],{type:"text/plain"});
-   const link=document.createElement("a");
-   link.href=URL.createObjectURL(blob);
-   link.download="madly-community-application.txt";
-   link.click();
-   URL.revokeObjectURL(link.href);
-   success.classList.add("show");
+   if(!form.reportValidity())return;
+   const help=[...form.querySelectorAll('input[name="help"]:checked')];
+   const cities=[...form.querySelectorAll('input[name="city"]:checked')];
+   if(!help.length){alert("Choose at least one way you'd like to help.");return;}
+   if(!cities.length&&!document.getElementById("other-city").value.trim()){alert("Choose a meetup location or add your city.");return;}
+   status.classList.add("show");
+   status.scrollIntoView({behavior:"smooth",block:"nearest"});
  });
 })();
 </script>
