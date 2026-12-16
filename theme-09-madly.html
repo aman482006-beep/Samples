@@ -28,6 +28,55 @@
 @media(min-width:700px){.page{width:min(820px,calc(100% - 64px))}.brand-row{margin-top:32px}.brand-spark{right:12px}.hero-copy{font-size:16px}.info-stack{gap:14px}.info-card{padding:17px 18px}.info-card p{font-size:13px}.field{margin-bottom:18px}.choice span{font-size:11px;padding:8px 11px}.form-area{padding-top:9px}.community-links{gap:13px}.social-button{justify-content:center;font-size:10px;padding:12px}}
 @media(max-width:420px){.page{width:calc(100% - 28px)}.topbar{padding-top:10px}.brand-row{margin-top:22px}.brand-logo{font-size:60px}.brand-spark{width:31px;height:31px;font-size:17px}.mission{padding-top:30px}.mission h1{font-size:clamp(30px,8.1vw,39px)}.info-card{padding:12px}.info-card p{font-size:11px}.volunteer-intro h2{font-size:40px}.community-links{gap:7px}.social-button{padding:8px 6px;font-size:8px;gap:5px}.social-icon{width:17px;height:17px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Responsive fit pass: prevent any component from widening the mobile viewport. */
+html,body{width:100%;max-width:100%;overflow-x:clip}
+.page{width:min(820px,calc(100% - 32px));max-width:100%;min-width:0}
+.brand-row,.mission,.info-stack,.volunteer-intro,.form-area,.community-links,.quote-card,.footer{min-width:0;max-width:100%}
+.brand-logo{max-width:100%;font-size:clamp(46px,12vw,92px);white-space:nowrap}
+.hero-copy,.mission h1,.volunteer-intro h2,.info-card p,.field-title,.privacy,.footer-meta{overflow-wrap:anywhere}
+.field,.field-head,.choice-grid,.choice,.pledge,.form-status{min-width:0;max-width:100%}
+.field input[type="text"],.field input[type="email"],.field input[type="url"],.field textarea{width:100%;max-width:100%;min-width:0}
+.choice-grid{gap:6px}
+.choice{max-width:100%}
+.choice span{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.community-links{grid-template-columns:repeat(3,minmax(0,1fr));min-width:0}
+.social-button{min-width:0;max-width:100%;justify-content:center;gap:6px;padding-left:6px;padding-right:6px;white-space:nowrap}
+.social-button .social-icon{flex:0 0 19px}
+.pledge span{min-width:0;overflow-wrap:anywhere}
+@media(max-width:600px){
+ .page{width:calc(100% - 28px)}
+ .brand-logo{font-size:clamp(44px,15vw,72px)}
+ .brand-spark{right:0}
+ .hero-copy{font-size:13px}
+ .mission h1{font-size:clamp(29px,8.2vw,42px);line-height:.94}
+ .volunteer-intro h2{font-size:clamp(36px,10vw,52px)}
+ .info-card{padding:12px}
+ .info-card p{font-size:11px}
+ .field-title{font-size:9px}
+ .choice span{font-size:9px;padding:7px 8px}
+ .community-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .social-button{font-size:8px}
+ .social-button:nth-child(3){grid-column:1}
+ .quote-card{margin-left:2px;margin-right:2px}
+}
+@media(max-width:360px){
+ .page{width:calc(100% - 22px)}
+ .topbar{padding-top:8px}
+ .brand-logo{font-size:clamp(40px,14vw,50px);-webkit-text-stroke:1px var(--ink);text-shadow:2px 2px 0 var(--ink),3px 3px 0 var(--ink)}
+ .brand-sub{gap:5px}
+ .stamp{font-size:8px;padding:4px 6px}
+ .mission h1{font-size:clamp(27px,8vw,30px)}
+ .volunteer-intro h2{font-size:35px}
+ .info-card{padding:10px}
+ .field input[type="text"],.field input[type="email"],.field input[type="url"],.field textarea{font-size:11px;padding:9px}
+ .choice span{font-size:8px;padding:6px}
+ .social-button{font-size:7px;gap:4px}
+ .social-icon{width:16px;height:16px}
+ .pledge{gap:7px;padding:9px;font-size:10px}
+ .required{font-size:7px}
+}
+
 </style>
 </head>
 <body>
