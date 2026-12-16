@@ -4,226 +4,128 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#fffef9">
-<meta name="description" content="Madly — a community for curious people who would rather make things than talk about making things.">
-<title>MADLY — Messy. Ambitious. Delusional.</title>
+<meta name="description" content="Aman Malu — finance, technology and building practical things. Portfolio, experience, projects and contact.">
+<title>Aman Malu — Madly Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bowlby+One+SC&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--paper:#fffef9;--ink:#101010;--muted:#65645e;--red:#f20b0b;--yellow:#ffe500;--line:#111;--soft:#f2f0e9;--shadow:4px 4px 0 #101010;--display:"Archivo Black",Impact,sans-serif;--logo:"Bowlby One SC",Impact,sans-serif;--body:"DM Sans",Arial,sans-serif;--mono:"DM Mono",monospace}
 :root[data-theme="dark"]{color-scheme:dark;--paper:#171717;--ink:#f9f8f2;--muted:#bbb9b1;--red:#ff3939;--yellow:#f3dc00;--line:#f9f8f2;--soft:#242424;--shadow:4px 4px 0 #f9f8f2}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button,a,input,textarea{outline-offset:3px}button{color:inherit}.page{width:min(760px,calc(100% - 36px));margin:auto}.topbar{display:flex;align-items:center;justify-content:flex-end;padding:15px 0 12px;border-bottom:1px solid var(--line)}.theme-switch{display:flex;align-items:center;border:1.5px solid var(--line);padding:2px;gap:2px;background:var(--paper)}.theme-switch button{border:0;background:transparent;padding:5px 8px;font:9px var(--mono);text-transform:uppercase;cursor:pointer}.theme-switch button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-.brand-row{position:relative;margin:25px 0 14px}.brand-logo{display:inline-block;position:relative;color:var(--red);font:400 clamp(56px,12vw,92px)/.82 var(--logo);letter-spacing:-.055em;-webkit-text-stroke:1.5px var(--ink);text-shadow:3px 3px 0 var(--ink),5px 5px 0 var(--ink);padding:0 5px 8px 0;transform:scaleX(1.02);transform-origin:left center}.brand-spark{position:absolute;right:0;top:-7px;width:37px;height:37px;background:var(--yellow);border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);display:grid;place-items:center;font-size:21px;transform:rotate(8deg)}.brand-sub{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 0}.stamp{display:inline-block;padding:5px 9px 4px;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);font:10px var(--display);text-transform:uppercase;letter-spacing:-.02em;transform:rotate(-2deg)}.stamp:nth-child(2){background:var(--red);color:white;transform:rotate(1deg)}.stamp:nth-child(3){background:var(--paper);transform:rotate(-1deg)}
-.hero-copy{max-width:530px;margin:15px 0 17px;font-size:14px;line-height:1.35;font-weight:600;letter-spacing:-.025em}.hero-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.join-button{display:inline-flex;align-items:center;gap:13px;background:var(--red);color:white;border:2px solid var(--ink);box-shadow:var(--shadow);padding:12px 15px;font:13px var(--display);letter-spacing:.01em;transition:transform .15s,box-shadow .15s}.join-button:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}.discord-mark{display:grid;place-items:center;width:25px;height:22px;background:#5865f2;color:white;font:800 13px var(--body);border:1px solid var(--ink)}.join-arrow{font-size:18px;line-height:1}.help-link{font:9px var(--mono);letter-spacing:.09em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding:5px 0}.helper-note{max-width:440px;margin:12px 0 0;color:var(--muted);font-size:10px;line-height:1.5}
-.mission{padding:35px 0 22px}.mission h1{max-width:670px;margin:0;font:400 clamp(32px,7.1vw,57px)/.91 var(--display);letter-spacing:-.075em;text-transform:uppercase}.highlight{display:inline;background:var(--yellow);color:#050505;padding:0 .08em .03em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.section-kicker{display:inline-block;margin:0 0 12px;background:var(--red);color:white;padding:4px 7px 3px;font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase}
-.info-stack{display:grid;gap:12px;padding:0 0 23px}.info-card{position:relative;border:2px solid var(--line);box-shadow:var(--shadow);padding:14px 14px 15px;background:var(--paper)}.info-card .section-kicker{margin-bottom:9px}.info-card p{margin:0;max-width:610px;font-size:12px;line-height:1.55;font-weight:500}.info-card.is-not{background:var(--yellow);color:#080808}.info-card.is-not p{font:700 12px/1.65 var(--display);text-transform:uppercase;letter-spacing:-.025em}.strike{color:var(--red);text-decoration:line-through;text-decoration-thickness:2px}
-.volunteer-intro{padding:8px 0 14px}.tiny-label{margin:0 0 9px;display:inline-block;background:var(--red);color:white;padding:4px 7px;font:8px var(--mono);letter-spacing:.08em;text-transform:uppercase}.volunteer-intro h2{margin:0;font:400 clamp(37px,8vw,66px)/.87 var(--display);letter-spacing:-.08em;text-transform:uppercase}.volunteer-intro>p{max-width:620px;margin:12px 0 0;color:var(--muted);font-size:12px;line-height:1.6}
-.form-area{padding:5px 0 30px}.field{margin:0 0 15px}.field-head{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:7px}.field-number{display:inline-grid;place-items:center;min-width:19px;height:19px;background:var(--ink);color:var(--paper);font:9px var(--mono)}.field-title{font:700 10px var(--mono);letter-spacing:.04em;text-transform:uppercase}.required{background:var(--red);color:white;padding:3px 5px 2px;font:8px var(--mono);text-transform:uppercase}.field input[type="text"],.field input[type="email"],.field input[type="url"],.field textarea{display:block;width:100%;min-height:42px;padding:10px 11px;border:2px solid var(--line);border-radius:0;background:var(--paper);color:var(--ink);box-shadow:2px 2px 0 var(--line);font-size:12px}.field textarea{min-height:112px;resize:vertical;line-height:1.45}.field input::placeholder,.field textarea::placeholder{color:#929189;opacity:1}.field input:focus,.field textarea:focus{outline:2px solid var(--red);outline-offset:2px}
-.choice-grid{display:flex;flex-wrap:wrap;gap:6px}.choice{position:relative;display:inline-flex;cursor:pointer}.choice input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.choice span{display:inline-block;padding:7px 9px;border:1.5px solid var(--line);background:var(--paper);font-size:10px;line-height:1.1;font-weight:600;transition:background .12s,color .12s,transform .12s}.choice input:checked+span{background:var(--red);border-color:var(--line);color:white;box-shadow:2px 2px 0 var(--line)}.choice input:focus-visible+span{outline:2px solid var(--red);outline-offset:2px}.field-hint{margin:7px 0 0;color:var(--muted);font-size:9px;line-height:1.45}.form-notice{margin:13px 0 16px;padding:10px 12px;border:1.5px dashed var(--red);font-size:10px;line-height:1.5}.form-notice strong{display:inline-block;margin-right:5px;background:var(--red);color:white;padding:3px 5px;font:8px var(--mono)}
-.pledge{display:flex;align-items:center;gap:10px;border:2px solid var(--line);box-shadow:var(--shadow);padding:11px 12px;margin:20px 0 17px;font-size:11px;line-height:1.45;font-weight:600}.pledge input{width:18px;height:18px;accent-color:var(--red);flex:0 0 auto}.submit{width:100%;display:flex;align-items:center;justify-content:center;gap:12px;padding:13px 14px;background:var(--red);color:white;border:2px solid var(--line);box-shadow:var(--shadow);font:14px var(--display);text-transform:uppercase;letter-spacing:.02em;cursor:pointer;transition:transform .15s,box-shadow .15s}.submit:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--line)}.submit span{font-size:20px;line-height:1}.form-status{display:none;margin-top:12px;border:1.5px solid var(--line);padding:10px;font-size:10px;line-height:1.5}.form-status.show{display:block}.privacy{max-width:560px;margin:10px auto 0;text-align:center;color:var(--muted);font-size:9px;line-height:1.5}
-.community-links{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:23px 0;border-top:1px solid var(--line)}.social-button{display:flex;align-items:center;gap:8px;border:2px solid var(--line);box-shadow:2px 2px 0 var(--line);padding:10px 9px;background:var(--paper);font:9px var(--mono);text-transform:uppercase}.social-icon{display:grid;place-items:center;width:19px;height:19px;color:white;background:#5865f2;font:800 10px var(--body)}.social-button:nth-child(2) .social-icon{background:#f00}.social-button:nth-child(3) .social-icon{background:#c13584}
-.quote-card{position:relative;margin:1px 0 23px;padding:18px 16px 16px;background:var(--yellow);border:2px solid var(--line);box-shadow:var(--shadow);transform:rotate(-.5deg)}.quote-label{display:inline-block;background:var(--red);color:white;padding:4px 6px;font:8px var(--mono);letter-spacing:.08em;text-transform:uppercase}.quote-card blockquote{margin:12px 0 8px;font:400 clamp(21px,4.6vw,34px)/.96 var(--display);letter-spacing:-.06em;text-transform:uppercase;color:#080808}.quote-card cite{font:9px var(--mono);font-style:normal;text-transform:uppercase;color:#282821}
-.footer{padding:0 0 30px}.footer-title{margin:0;font:400 clamp(32px,6vw,48px)/.86 var(--display);letter-spacing:-.075em;text-transform:uppercase}.footer-title span{color:var(--red)}.footer-meta{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:17px;padding-top:12px;color:var(--muted);font:8px/1.5 var(--mono);letter-spacing:.05em;text-transform:uppercase}
-@media(min-width:700px){.page{width:min(820px,calc(100% - 64px))}.brand-row{margin-top:32px}.brand-spark{right:12px}.hero-copy{font-size:16px}.info-stack{gap:14px}.info-card{padding:17px 18px}.info-card p{font-size:13px}.field{margin-bottom:18px}.choice span{font-size:11px;padding:8px 11px}.form-area{padding-top:9px}.community-links{gap:13px}.social-button{justify-content:center;font-size:10px;padding:12px}}
-@media(max-width:420px){.page{width:calc(100% - 28px)}.topbar{padding-top:10px}.brand-row{margin-top:22px}.brand-logo{font-size:60px}.brand-spark{width:31px;height:31px;font-size:17px}.mission{padding-top:30px}.mission h1{font-size:clamp(30px,8.1vw,39px)}.info-card{padding:12px}.info-card p{font-size:11px}.volunteer-intro h2{font-size:40px}.community-links{gap:7px}.social-button{padding:8px 6px;font-size:8px;gap:5px}.social-icon{width:17px;height:17px}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;width:100%;overflow-x:clip}body{margin:0;width:100%;max-width:100%;overflow-x:clip;background:var(--paper);color:var(--ink);font-family:var(--body);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}a,button{outline-offset:3px}.page{width:min(900px,calc(100% - 40px));max-width:100%;min-width:0;margin:auto}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0 12px;border-bottom:1px solid var(--line)}.brand{display:inline-block;color:var(--red);font:400 30px/.9 var(--logo);letter-spacing:-.05em;-webkit-text-stroke:.6px var(--ink);text-shadow:1.5px 1.5px 0 var(--ink)}.brand span{color:var(--ink)}.theme-switch{display:flex;align-items:center;border:1.5px solid var(--line);padding:2px;gap:2px;background:var(--paper);flex:0 0 auto}.theme-switch button{border:0;background:transparent;padding:5px 8px;font:9px var(--mono);text-transform:uppercase;cursor:pointer}.theme-switch button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.nav{display:flex;gap:5px;overflow-x:auto;padding:11px 1px 12px;scrollbar-width:none;border-bottom:1px solid var(--line)}.nav::-webkit-scrollbar{display:none}.nav a{flex:0 0 auto;border:1.5px solid transparent;padding:6px 9px;font:9px var(--mono);text-transform:uppercase;white-space:nowrap}.nav a:hover,.nav a.active{border-color:var(--ink);background:var(--yellow);color:#080808;box-shadow:2px 2px 0 var(--ink)}
+.hero{padding:clamp(38px,7vw,70px) 0 28px}.eyebrow{margin:0 0 13px;color:var(--red);font:9px var(--mono);letter-spacing:.13em;text-transform:uppercase}.hero h1{max-width:800px;margin:0;font:400 clamp(43px,9.2vw,90px)/.88 var(--display);letter-spacing:-.085em;text-transform:uppercase}.highlight{display:inline;background:var(--yellow);color:#080808;padding:0 .08em .03em;box-decoration-break:clone;-webkit-box-decoration-break:clone}.hero-copy{max-width:650px;margin:18px 0 0;font-size:14px;line-height:1.65;font-weight:600;letter-spacing:-.02em}.hero-copy strong{color:var(--red)}.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:19px}.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:11px 14px;background:var(--red);color:white;border:2px solid var(--line);box-shadow:var(--shadow);font:11px var(--display);text-transform:uppercase;transition:transform .14s,box-shadow .14s}.button:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--line)}.button.secondary{background:var(--paper);color:var(--ink)}.button .arrow{font:18px var(--body);line-height:.8}.hero-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:17px}.hero-tag{padding:5px 8px;border:1.5px solid var(--line);font:8px var(--mono);text-transform:uppercase;background:var(--paper)}.hero-tag.red{background:var(--red);color:white}.hero-tag.yellow{background:var(--yellow);color:#080808}
+.quick-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:22px 0 32px}.quick{min-width:0;border:2px solid var(--line);box-shadow:3px 3px 0 var(--line);padding:11px;background:var(--paper)}.quick:nth-child(1){background:var(--yellow);color:#080808}.quick:nth-child(2){background:var(--red);color:white}.quick:nth-child(3){background:var(--soft)}.quick:nth-child(4){background:var(--paper)}.quick .q-icon{display:block;font-size:17px;margin-bottom:8px}.quick b{display:block;font:18px var(--display);letter-spacing:-.05em}.quick small{display:block;margin-top:4px;font-size:9px;line-height:1.35;font-weight:700}
+.section{padding:29px 0 34px;border-top:1.5px solid var(--line);scroll-margin-top:12px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:17px}.section-no{display:inline-block;margin:0 0 7px;background:var(--red);color:white;padding:4px 6px;font:8px var(--mono);letter-spacing:.08em;text-transform:uppercase}.section h2{margin:0;font:400 clamp(30px,6.5vw,55px)/.9 var(--display);letter-spacing:-.075em;text-transform:uppercase}.section-intro{max-width:330px;margin:0;color:var(--muted);font-size:11px;line-height:1.6}
+.about-lead{border:2px solid var(--line);box-shadow:var(--shadow);padding:16px;background:var(--yellow);color:#080808;font:400 clamp(20px,4vw,31px)/1.15 var(--display);letter-spacing:-.05em}.about-lead span{color:var(--red)}.about-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:13px}.info-card{min-width:0;border:2px solid var(--line);box-shadow:3px 3px 0 var(--line);padding:13px;background:var(--paper)}.info-card:nth-child(2){background:var(--soft)}.info-card:nth-child(3){background:var(--red);color:#fff}.card-kicker{display:block;margin-bottom:9px;font:8px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--red)}.info-card:nth-child(3) .card-kicker{color:#fff}.info-card h3{margin:0 0 6px;font:17px/1 var(--display);letter-spacing:-.04em;text-transform:uppercase}.info-card p{margin:0;font-size:10px;line-height:1.55;color:var(--muted)}.info-card:nth-child(3) p{color:#fff}
+.timeline{display:grid;gap:10px}.role{display:grid;grid-template-columns:108px minmax(0,1fr);gap:14px;border:2px solid var(--line);box-shadow:var(--shadow);padding:13px;background:var(--paper);min-width:0}.role-date{font:8px/1.5 var(--mono);text-transform:uppercase;color:var(--red)}.role-mark{display:grid;place-items:center;width:39px;height:39px;margin-top:7px;border:2px solid var(--line);background:var(--yellow);color:#080808;font:18px var(--display);box-shadow:2px 2px 0 var(--line)}.role:nth-child(2) .role-mark{background:var(--red);color:#fff}.role:nth-child(3) .role-mark{background:var(--soft)}.role h3{margin:0;font:20px/1.05 var(--display);letter-spacing:-.05em;text-transform:uppercase}.role strong{display:block;margin-top:5px;font-size:10px}.role p{margin:7px 0 0;color:var(--muted);font-size:10px;line-height:1.55}.location{display:inline-block;margin-top:8px;padding:4px 6px;border:1px solid var(--line);font:8px var(--mono);text-transform:uppercase}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.project{position:relative;display:flex;flex-direction:column;min-width:0;min-height:200px;border:2px solid var(--line);box-shadow:var(--shadow);padding:14px;background:var(--paper)}.project:nth-child(1){background:var(--yellow);color:#080808}.project:nth-child(2){background:var(--red);color:#fff}.project:nth-child(3){background:var(--soft)}.project:nth-child(4){background:var(--paper)}.project-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.project-code{font:9px var(--mono)}.project-status{padding:4px 6px;border:1px solid currentColor;font:7px var(--mono);text-transform:uppercase}.project h3{margin:25px 0 7px;font:23px/.95 var(--display);letter-spacing:-.06em;text-transform:uppercase}.project p{margin:0;font-size:10px;line-height:1.55;color:var(--muted)}.project:nth-child(1) p,.project:nth-child(2) p{color:inherit;opacity:.85}.project .project-foot{margin-top:auto;padding-top:14px;font:8px var(--mono);text-transform:uppercase}
+.edu-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:10px}.edu-card{min-width:0;border:2px solid var(--line);box-shadow:var(--shadow);padding:15px;background:var(--yellow);color:#080808}.edu-card:nth-child(2){background:var(--red);color:white}.edu-card:nth-child(3){background:var(--paper);color:var(--ink)}.edu-card:nth-child(4){background:var(--soft);color:var(--ink)}.edu-label{font:8px var(--mono);text-transform:uppercase;letter-spacing:.08em}.edu-card h3{margin:13px 0 7px;font:22px/.98 var(--display);letter-spacing:-.05em;text-transform:uppercase}.edu-card p{margin:0;font-size:10px;line-height:1.55}.edu-card .big{display:block;margin:7px 0 4px;font:44px/.9 var(--display);letter-spacing:-.08em}
+.skill-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.skill-card{min-width:0;border:2px solid var(--line);box-shadow:3px 3px 0 var(--line);padding:13px}.skill-card:nth-child(1){background:var(--yellow);color:#080808}.skill-card:nth-child(2){background:var(--red);color:#fff}.skill-card:nth-child(3){background:var(--soft)}.skill-card:nth-child(4){background:var(--paper)}.skill-card h3{margin:0 0 11px;font:16px var(--display);text-transform:uppercase;letter-spacing:-.04em}.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{display:inline-block;padding:6px 8px;border:1.3px solid currentColor;font-size:9px;line-height:1.2;font-weight:700}
+.creator-panel{border:2px solid var(--line);box-shadow:var(--shadow);padding:16px;background:var(--yellow);color:#080808}.creator-panel h3{margin:0;font:400 clamp(25px,5vw,42px)/.95 var(--display);letter-spacing:-.06em;text-transform:uppercase}.creator-panel p{max-width:650px;margin:10px 0 0;font-size:11px;line-height:1.6}.creator-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:13px}.creator-tags span{padding:5px 7px;background:var(--paper);border:1.4px solid var(--line);font:8px var(--mono);text-transform:uppercase}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.contact-card{min-width:0;border:2px solid var(--line);box-shadow:var(--shadow);padding:15px;background:var(--red);color:#fff}.contact-card:nth-child(2){background:var(--yellow);color:#080808}.contact-card h3{margin:12px 0 8px;font:24px/.95 var(--display);letter-spacing:-.05em;text-transform:uppercase}.contact-card p{margin:0;font-size:10px;line-height:1.5}.contact-links{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.contact-links a{display:inline-flex;align-items:center;gap:7px;padding:8px 9px;background:var(--paper);color:#080808;border:1.5px solid var(--line);box-shadow:2px 2px 0 var(--line);font:9px var(--mono);text-transform:uppercase}.contact-links a:hover{transform:translate(1px,1px);box-shadow:1px 1px 0 var(--line)}.link-icon{display:grid;place-items:center;width:17px;height:17px;background:var(--ink);color:white;font:9px var(--body)}
+.footer{padding:20px 0 30px;border-top:1.5px solid var(--line)}.footer-title{margin:0;font:400 clamp(30px,6vw,48px)/.88 var(--display);letter-spacing:-.075em;text-transform:uppercase}.footer-title span{color:var(--red)}.footer-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:13px;padding-top:10px;border-top:1px solid var(--line);color:var(--muted);font:8px/1.5 var(--mono);letter-spacing:.05em;text-transform:uppercase}
+@media(min-width:760px){.page{width:min(900px,calc(100% - 64px))}.hero{padding-top:70px}.hero-copy{font-size:16px}.quick{padding:14px}.quick b{font-size:23px}.info-card{padding:16px}.info-card h3{font-size:19px}.info-card p,.role p,.project p,.edu-card p{font-size:11px}.section{padding:36px 0 40px}}
+@media(max-width:640px){.page{width:calc(100% - 28px)}.topbar{padding:11px 0}.brand{font-size:26px}.nav{gap:3px;padding:9px 0}.nav a{font-size:8px;padding:6px 7px}.hero{padding:36px 0 22px}.hero h1{font-size:clamp(40px,11vw,67px)}.hero-copy{font-size:12px}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:17px 0 25px}.quick{padding:10px}.quick b{font-size:20px}.section-head{display:block}.section-intro{margin-top:10px}.about-grid{grid-template-columns:1fr}.info-card{padding:12px}.project-grid,.skill-grid,.contact-grid{grid-template-columns:1fr}.project{min-height:170px}.edu-grid{grid-template-columns:1fr}.role{grid-template-columns:76px minmax(0,1fr);gap:10px;padding:11px}.role h3{font-size:17px}.role-date{font-size:7px}.role-mark{width:32px;height:32px;font-size:15px}.section h2{font-size:clamp(29px,8vw,43px)}.footer-meta{flex-direction:column}}
+@media(max-width:360px){.page{width:calc(100% - 22px)}.theme-switch button{padding:5px 6px;font-size:8px}.brand{font-size:23px}.hero h1{font-size:clamp(35px,10.5vw,48px)}.hero-copy{font-size:11px}.hero-actions{gap:8px}.button{font-size:9px;padding:10px}.quick{padding:8px}.quick b{font-size:18px}.quick small{font-size:8px}.section{padding:25px 0 28px}.section h2{font-size:29px}.role{grid-template-columns:65px minmax(0,1fr);gap:8px}.role h3{font-size:15px}.role p{font-size:9px}.contact-links a{font-size:8px;padding:7px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
-
-/* Responsive fit pass: prevent any component from widening the mobile viewport. */
-html,body{width:100%;max-width:100%;overflow-x:clip}
-.page{width:min(820px,calc(100% - 32px));max-width:100%;min-width:0}
-.brand-row,.mission,.info-stack,.volunteer-intro,.form-area,.community-links,.quote-card,.footer{min-width:0;max-width:100%}
-.brand-logo{max-width:100%;font-size:clamp(46px,12vw,92px);white-space:nowrap}
-.hero-copy,.mission h1,.volunteer-intro h2,.info-card p,.field-title,.privacy,.footer-meta{overflow-wrap:anywhere}
-.field,.field-head,.choice-grid,.choice,.pledge,.form-status{min-width:0;max-width:100%}
-.field input[type="text"],.field input[type="email"],.field input[type="url"],.field textarea{width:100%;max-width:100%;min-width:0}
-.choice-grid{gap:6px}
-.choice{max-width:100%}
-.choice span{max-width:100%;white-space:normal;overflow-wrap:anywhere}
-.community-links{grid-template-columns:repeat(3,minmax(0,1fr));min-width:0}
-.social-button{min-width:0;max-width:100%;justify-content:center;gap:6px;padding-left:6px;padding-right:6px;white-space:nowrap}
-.social-button .social-icon{flex:0 0 19px}
-.pledge span{min-width:0;overflow-wrap:anywhere}
-@media(max-width:600px){
- .page{width:calc(100% - 28px)}
- .brand-logo{font-size:clamp(44px,15vw,72px)}
- .brand-spark{right:0}
- .hero-copy{font-size:13px}
- .mission h1{font-size:clamp(29px,8.2vw,42px);line-height:.94}
- .volunteer-intro h2{font-size:clamp(36px,10vw,52px)}
- .info-card{padding:12px}
- .info-card p{font-size:11px}
- .field-title{font-size:9px}
- .choice span{font-size:9px;padding:7px 8px}
- .community-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
- .social-button{font-size:8px}
- .social-button:nth-child(3){grid-column:1}
- .quote-card{margin-left:2px;margin-right:2px}
-}
-@media(max-width:360px){
- .page{width:calc(100% - 22px)}
- .topbar{padding-top:8px}
- .brand-logo{font-size:clamp(40px,14vw,50px);-webkit-text-stroke:1px var(--ink);text-shadow:2px 2px 0 var(--ink),3px 3px 0 var(--ink)}
- .brand-sub{gap:5px}
- .stamp{font-size:8px;padding:4px 6px}
- .mission h1{font-size:clamp(27px,8vw,30px)}
- .volunteer-intro h2{font-size:35px}
- .info-card{padding:10px}
- .field input[type="text"],.field input[type="email"],.field input[type="url"],.field textarea{font-size:11px;padding:9px}
- .choice span{font-size:8px;padding:6px}
- .social-button{font-size:7px;gap:4px}
- .social-icon{width:16px;height:16px}
- .pledge{gap:7px;padding:9px;font-size:10px}
- .required{font-size:7px}
-}
-
 </style>
 </head>
 <body>
 <div class="page">
 <header class="topbar">
+<a class="brand" href="#home" aria-label="Aman Malu home">AMAN<span>.</span></a>
 <div class="theme-switch" role="group" aria-label="Colour theme">
 <button type="button" data-theme-choice="auto" aria-pressed="true">Auto</button>
 <button type="button" data-theme-choice="light" aria-pressed="false">Light</button>
 <button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button>
 </div>
 </header>
+<nav class="nav" aria-label="Portfolio navigation">
+<a href="#home" class="active">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#creator">Creator</a><a href="#contact">Contact</a>
+</nav>
 <main>
-<section class="brand-row" aria-label="Madly">
-<div class="brand-logo">MADLY.</div><div class="brand-spark" aria-hidden="true">✳</div>
-<div class="brand-sub"><span class="stamp">MESSY.</span><span class="stamp">AMBITIOUS.</span><span class="stamp">DELUSIONAL.</span></div>
-<p class="hero-copy">A community for those who'd rather make things than talk about making things.</p>
-<div class="hero-actions">
-<a class="join-button" href="#community-links"><span>JOIN THE</span><span class="discord-mark" aria-hidden="true">◕</span><span class="join-arrow">↗</span></a>
-<a class="help-link" href="#volunteer">OR HELP RUN IT ↓</a>
-</div>
-<p class="helper-note">A place to meet curious people, share what you're learning, and make things happen together.</p>
+<section class="hero" id="home">
+<p class="eyebrow">AMAN MALU · FINANCE × TECHNOLOGY × BUILDING</p>
+<h1>FINANCE,<br>WITH A <span class="highlight">BUILDER'S</span><br>MINDSET.</h1>
+<p class="hero-copy">I’m a BBA student focused on Finance &amp; Marketing Analytics, interested in <strong>wealth management, valuation and applied AI.</strong> I learn by breaking down businesses, building practical projects and making finance easier to understand.</p>
+<div class="hero-actions"><a class="button" href="#projects">Explore my work <span class="arrow">↓</span></a><a class="button secondary" href="#contact">Let's connect <span class="arrow">↗</span></a></div>
+<div class="hero-tags"><span class="hero-tag yellow">CHRIST UNIVERSITY · 2024–27</span><span class="hero-tag red">CFA LEVEL I PASSED</span><span class="hero-tag">LEVEL II CANDIDATE</span><span class="hero-tag">BENGALURU, INDIA</span></div>
 </section>
 
-<section class="mission">
-<h1>WHERE YOU GROW UP QUIETLY DECIDES <span class="highlight">WHAT YOU THINK IS POSSIBLE.</span></h1>
+<section class="quick-grid" aria-label="Portfolio at a glance">
+<article class="quick"><span class="q-icon">🎓</span><b>BBA</b><small>Finance &amp; Marketing Analytics</small></article>
+<article class="quick"><span class="q-icon">📈</span><b>CFA L1</b><small>Passed · Level II candidate</small></article>
+<article class="quick"><span class="q-icon">💼</span><b>3 roles</b><small>Finance &amp; data internships</small></article>
+<article class="quick"><span class="q-icon">⚡</span><b>AI × Finance</b><small>Projects, tools &amp; content</small></article>
 </section>
 
-<section class="info-stack" aria-label="About the community">
-<article class="info-card"><span class="section-kicker">01 — WHO IT'S FOR</span><p>Everyone. School students, college students from first to final year, fresh grads, builders, founders, designers, researchers, AI/ML nerds, and people who haven't found their thing yet. Everyone is welcome.</p></article>
-<article class="info-card"><span class="section-kicker">02 — WHAT YOU DO</span><p>Talk about what you're into, go to events and talks, meet people you're excited to build things with, and find your future hackathon teammates.</p></article>
-<article class="info-card"><span class="section-kicker">03 — BUILT FIRST</span><p>Most of Madly lives on Discord, so you'll be in it even if you can't make it to meetups. Wherever you are.</p></article>
-<article class="info-card"><span class="section-kicker">04 — IRL MEETUPS</span><p>Starting in Madurai, where the founders are. More cities soon.</p></article>
-<article class="info-card"><span class="section-kicker">05 — RUN BY EVERYONE</span><p>No gatekeepers. Anyone can start a discussion, host an event or give a talk. That's how it grows.</p></article>
-<article class="info-card is-not"><span class="section-kicker">06 — THIS IS NOT</span><p><span class="strike">A coding club</span> · <span class="strike">placement prep</span> · <span class="strike">a certificate factory</span> · <span class="strike">motivational quotes</span></p></article>
+<section class="section" id="about">
+<div class="section-head"><div><span class="section-no">01 — THE PERSON BEHIND THE WORK</span><h2>A LITTLE<br>ABOUT ME.</h2></div><p class="section-intro">Finance is the foundation. Technology and communication are how I like to experiment with it.</p></div>
+<div class="about-lead">I’m interested in how <span>money, business and technology</span> connect — and in turning that curiosity into useful work.</div>
+<div class="about-grid">
+<article class="info-card"><span class="card-kicker">01 / FINANCE</span><h3>Understand the business.</h3><p>Exploring valuation, financial modelling, investment analysis and wealth management through coursework and practical exercises.</p></article>
+<article class="info-card"><span class="card-kicker">02 / BUILD</span><h3>Learn by making.</h3><p>I enjoy turning questions into small tools, prototypes and workflows that can be tested, reviewed and improved.</p></article>
+<article class="info-card"><span class="card-kicker">03 / EXPLAIN</span><h3>Make it make sense.</h3><p>Creating finance and AI content for students and beginners — with clear examples instead of unnecessary jargon.</p></article>
+</div>
 </section>
 
-<section class="volunteer-intro" id="volunteer">
-<span class="tiny-label">OPTIONAL — FOR THE ONES WHO WANT TO HELP OUT</span>
-<h2>RUN madly.<br>WITH US.</h2>
-<p>Madly is run by its members, and anyone can step up. If you'd like to moderate the Discord, host events, organise meetups, give talks, or help build the community, tell us what you'd like to take ownership of. Skip this and join Discord instead.</p>
+<section class="section" id="experience">
+<div class="section-head"><div><span class="section-no">02 — PROFESSIONAL EXPOSURE</span><h2>LEARNING IN<br>THE REAL WORLD.</h2></div><p class="section-intro">Internship experience across wealth management, finance operations and data analysis.</p></div>
+<div class="timeline">
+<article class="role"><div><div class="role-date">JUL — AUG 2026</div><div class="role-mark" aria-hidden="true">NW</div></div><div><h3>Nuvama Wealth</h3><strong>Finance Intern · Bengaluru</strong><p>Exposure to wealth-management workflows and the way financial products, client needs and market information come together in a professional setting.</p><span class="location">WEALTH MANAGEMENT</span></div></article>
+<article class="role"><div><div class="role-date">APR — JUL 2026</div><div class="role-mark" aria-hidden="true">DG</div></div><div><h3>DAGAS</h3><strong>Finance Intern · Bengaluru</strong><p>Worked in a tyre-business context, gaining practical exposure to finance processes and business operations.</p><span class="location">FINANCE OPERATIONS</span></div></article>
+<article class="role"><div><div class="role-date">REMOTE</div><div class="role-mark" aria-hidden="true">UM</div></div><div><h3>Unified Mentor</h3><strong>Data Analyst Intern</strong><p>Applied analytical thinking to structured data tasks and practised communicating findings clearly.</p><span class="location">DATA ANALYSIS</span></div></article>
+</div>
 </section>
 
-<section class="form-area" aria-label="Volunteer application">
-<form id="madly-form">
-<div class="field">
-<div class="field-head"><span class="field-number">01</span><label class="field-title" for="full-name">YOUR NAME</label><span class="required">Required</span></div>
-<input id="full-name" name="name" type="text" placeholder="what should we call you?" required>
+<section class="section" id="projects">
+<div class="section-head"><div><span class="section-no">03 — SELECTED BUILDS &amp; EXPERIMENTS</span><h2>THINGS I'VE<br>BEEN BUILDING.</h2></div><p class="section-intro">A mix of finance workflows, investor-perspective tools and AI-assisted modelling experiments.</p></div>
+<div class="project-grid">
+<article class="project"><div class="project-top"><span class="project-code">PROJECT / 01</span><span class="project-status">PROJECT</span></div><h3>Finance Roast Room</h3><p>An investor-persona project designed to challenge financial arguments through different investing lenses and structured critique.</p><span class="project-foot">INVESTOR PERSONAS · FINANCE</span></article>
+<article class="project"><div class="project-top"><span class="project-code">EXPERIMENT / 02</span><span class="project-status">EXPLORATION</span></div><h3>Quant Lab</h3><p>A modular finance-workspace concept for exploring valuation, investment analysis, calculations and spreadsheet outputs.</p><span class="project-foot">VALUATION · ANALYSIS</span></article>
+<article class="project"><div class="project-top"><span class="project-code">EXPERIMENT / 03</span><span class="project-status">EXPLORATION</span></div><h3>Financial Modelling Agent</h3><p>An exploration of how AI can support repeatable modelling tasks while keeping assumptions, logic and human review visible.</p><span class="project-foot">AI · FINANCIAL MODELLING</span></article>
+<article class="project"><div class="project-top"><span class="project-code">CONCEPT / 04</span><span class="project-status">CONCEPT</span></div><h3>ModelForge</h3><p>A market-data and modelling interface concept focused on company selection, data loading and finance workflows.</p><span class="project-foot">MARKET DATA · WORKFLOW DESIGN</span></article>
 </div>
-<div class="field">
-<div class="field-head"><span class="field-number">02</span><label class="field-title" for="email">EMAIL</label><span class="required">Required</span></div>
-<input id="email" name="email" type="email" placeholder="you@email.com" required>
-</div>
-<div class="field">
-<div class="field-head"><span class="field-number">03</span><label class="field-title" for="discord">DISCORD USERNAME</label><span class="required">Required</span></div>
-<input id="discord" name="discord" type="text" placeholder="we'll reach you here" required>
-</div>
-<div class="field">
-<div class="field-head"><span class="field-number">04</span><span class="field-title">WHAT WOULD YOU LIKE TO HELP RUN?</span><span class="required">Required</span></div>
-<div class="choice-grid">
-<label class="choice"><input type="checkbox" name="help" value="Discord moderation"><span>discord moderation</span></label>
-<label class="choice"><input type="checkbox" name="help" value="Hosting events"><span>hosting events</span></label>
-<label class="choice"><input type="checkbox" name="help" value="IRL meetups"><span>IRL meetups</span></label>
-<label class="choice"><input type="checkbox" name="help" value="Talks and workshops"><span>giving talks / workshops</span></label>
-<label class="choice"><input type="checkbox" name="help" value="Content and social media"><span>content &amp; socials</span></label>
-<label class="choice"><input type="checkbox" name="help" value="Something else"><span>something else</span></label>
-</div>
-</div>
-<div class="field">
-<div class="field-head"><span class="field-number">05</span><span class="field-title">WHERE COULD YOU SHOW UP FOR IRL MEETUPS?</span><span class="required">Required</span></div>
-<div class="choice-grid">
-<label class="choice"><input type="checkbox" name="city" value="Madurai"><span>Madurai</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Chennai"><span>Chennai</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Coimbatore"><span>Coimbatore</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Tiruchirappalli"><span>Tiruchirappalli</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Bengaluru"><span>Bengaluru</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Hyderabad"><span>Hyderabad</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Mumbai"><span>Mumbai</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Delhi NCR"><span>Delhi NCR</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Pune"><span>Pune</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Ahmedabad"><span>Ahmedabad</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Kochi"><span>Kochi</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Thiruvananthapuram"><span>Thiruvananthapuram</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Visakhapatnam"><span>Visakhapatnam</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Jaipur"><span>Jaipur</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Chandigarh"><span>Chandigarh</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Lucknow"><span>Lucknow</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Bhubaneswar"><span>Bhubaneswar</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Indore"><span>Indore</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Nagpur"><span>Nagpur</span></label>
-<label class="choice"><input type="checkbox" name="city" value="Online only"><span>online only</span></label>
-</div>
-<div class="field-hint">Can't see your city? Add it below.</div>
-<input style="margin-top:8px" id="other-city" name="otherCity" type="text" placeholder="your city">
-</div>
-<div class="field">
-<div class="field-head"><span class="field-number">06</span><span class="field-title">WHERE ARE YOU IN LIFE?</span><span class="required">Required</span></div>
-<div class="choice-grid">
-<label class="choice"><input type="radio" name="stage" value="School" required><span>school</span></label>
-<label class="choice"><input type="radio" name="stage" value="1st year"><span>1st year</span></label>
-<label class="choice"><input type="radio" name="stage" value="2nd year"><span>2nd year</span></label>
-<label class="choice"><input type="radio" name="stage" value="3rd year"><span>3rd year</span></label>
-<label class="choice"><input type="radio" name="stage" value="Final year"><span>final year</span></label>
-<label class="choice"><input type="radio" name="stage" value="Graduated / working"><span>graduated / working</span></label>
-<label class="choice"><input type="radio" name="stage" value="Other"><span>other</span></label>
-</div>
-</div>
-<div class="field">
-<div class="field-head"><span class="field-number">07</span><span class="field-title">TIME YOU CAN GIVE</span><span class="required">Required</span></div>
-<div class="choice-grid">
-<label class="choice"><input type="radio" name="time" value="A few hours a month" required><span>a few hours a month</span></label>
-<label class="choice"><input type="radio" name="time" value="1–3 hrs a week"><span>1–3 hrs a week</span></label>
-<label class="choice"><input type="radio" name="time" value="3–6 hrs a week"><span>3–6 hrs a week</span></label>
-<label class="choice"><input type="radio" name="time" value="6+ hrs a week"><span>6+ hrs a week</span></label>
-</div>
-</div>
-<div class="form-notice"><strong>YOUR EFFORT COUNTS</strong> Tell us what you can take ownership of. No need to promise more than you can actually commit to.</div>
-<div class="field">
-<div class="field-head"><span class="field-number">08</span><label class="field-title" for="why">WHY YOU, AND WHAT WOULD YOU DO?</label><span class="required">Required</span></div>
-<textarea id="why" name="why" placeholder="tell us about yourself, why you'd love to be part of madly, and how you'd contribute. No pressure to write an essay." required></textarea>
-</div>
-<div class="field">
-<div class="field-head"><span class="field-number">09</span><label class="field-title" for="work">SOMETHING YOU'VE BUILT OR RUN</label></div>
-<input id="work" name="work" type="url" placeholder="github, event page, post, video...">
-</div>
-<label class="pledge"><input type="checkbox" name="pledge" required><span>I'll keep madly open, kind and a little unreasonable, for everyone.</span><span class="required">Required</span></label>
-<button class="submit" type="submit">APPLY <span>→</span></button>
-<div class="form-status" id="form-status" role="status">This is a theme preview. The form is ready for a submission service, but no application has been sent or stored.</div>
-<p class="privacy">We only use this to get in touch about helping run Madly. We won't spam you or sell your info. Never.</p>
-</form>
 </section>
 
-<section class="community-links" id="community-links" aria-label="Community social links">
-<a class="social-button" href="https://discord.com/" target="_blank" rel="noopener"><span class="social-icon">◕</span>DISCORD ↗</a>
-<a class="social-button" href="https://www.youtube.com/" target="_blank" rel="noopener"><span class="social-icon">▶</span>YOUTUBE ↗</a>
-<a class="social-button" href="https://www.instagram.com/" target="_blank" rel="noopener"><span class="social-icon">◎</span>INSTAGRAM ↗</a>
+<section class="section" id="education">
+<div class="section-head"><div><span class="section-no">04 — EDUCATION &amp; CREDENTIALS</span><h2>THE LEARNING<br>TRACK.</h2></div><p class="section-intro">Formal study, professional certifications and learning beyond the classroom.</p></div>
+<div class="edu-grid">
+<article class="edu-card"><span class="edu-label">2024 — 2027 · BENGALURU</span><h3>CHRIST (Deemed to be University)</h3><p>BBA · Finance &amp; Marketing Analytics</p></article>
+<article class="edu-card"><span class="edu-label">CFA PROGRAM</span><span class="big">L1 ✓</span><h3>Level I passed</h3><p>Passed February 2026 · CFA Level II candidate</p></article>
+<article class="edu-card"><span class="edu-label">NISM CERTIFICATIONS</span><h3>Market credentials</h3><p>Series VIII · Equity Derivatives<br>Series XV · Research Analyst</p></article>
+<article class="edu-card"><span class="edu-label">ADDITIONAL LEARNING</span><h3>Beyond the syllabus</h3><p>Investment banking simulation, Excel and financial modelling coursework, private equity and venture capital learning, and stock analysis training.</p></article>
+</div>
 </section>
 
-<aside class="quote-card">
-<span class="quote-label">MADE IN THE INTERNET AGE</span>
-<blockquote>“YOU HAVE NO IDEA HOW CRACKED PEOPLE ARE OUT THERE.”</blockquote>
-<cite>AND YOU'RE ABOUT TO MEET THEM.</cite>
-</aside>
+<section class="section" id="skills">
+<div class="section-head"><div><span class="section-no">05 — THE TOOLKIT</span><h2>SKILLS I KEEP<br>SHARPENING.</h2></div><p class="section-intro">A practical mix of finance, analysis, technology and communication.</p></div>
+<div class="skill-grid">
+<article class="skill-card"><h3>Finance &amp; analysis</h3><div class="chips"><span>Financial Modelling</span><span>Valuation</span><span>Wealth Management</span><span>Investment Analysis</span><span>Excel</span></div></article>
+<article class="skill-card"><h3>Technology &amp; data</h3><div class="chips"><span>AI Workflows</span><span>Data Analysis</span><span>GitHub</span><span>Open-source Tools</span></div></article>
+<article class="skill-card"><h3>Communication</h3><div class="chips"><span>Content Strategy</span><span>Storytelling</span><span>Research</span><span>Presentation</span></div></article>
+<article class="skill-card"><h3>Creative production</h3><div class="chips"><span>Canva</span><span>DaVinci Resolve</span><span>Video Editing</span><span>Visual Design</span></div></article>
+</div>
+</section>
+
+<section class="section" id="creator">
+<div class="section-head"><div><span class="section-no">06 — OUTSIDE THE CLASSROOM</span><h2>FINANCE,<br>MADE SHAREABLE.</h2></div><p class="section-intro">Content creation is another way I learn: research a topic, simplify it, publish it and improve the next explanation.</p></div>
+<div class="creator-panel"><h3>FINANCE × AI<br>FOR THE NEXT GENERATION.</h3><p>I create practical content for Indian college students, finance beginners and aspiring analysts. Topics include finance careers, certifications, internships, Excel, AI tools and building projects that demonstrate real skills.</p><div class="creator-tags"><span>FINANCE CAREERS</span><span>AI TOOLS</span><span>CFA &amp; NISM</span><span>STUDENT PROJECTS</span><span>EXCEL</span></div></div>
+</section>
+
+<section class="section" id="contact">
+<div class="section-head"><div><span class="section-no">07 — START A CONVERSATION</span><h2>LET'S MAKE<br>USEFUL THINGS.</h2></div><p class="section-intro">Interested in conversations around wealth management, asset management, valuation, finance technology and useful collaborations.</p></div>
+<div class="contact-grid">
+<article class="contact-card"><span class="edu-label">FOR OPPORTUNITIES &amp; PROJECTS</span><h3>Have something<br>in mind?</h3><p>Reach out for professional opportunities, project discussions or collaborations.</p><div class="contact-links"><a href="mailto:jain.aman3789@gmail.com"><span class="link-icon">@</span>Email Aman ↗</a><a href="https://www.linkedin.com/in/amanmalu/" target="_blank" rel="noopener"><span class="link-icon">in</span>LinkedIn ↗</a></div></article>
+<article class="contact-card"><span class="edu-label">FIND ME AROUND THE WEB</span><h3>Follow the<br>experiments.</h3><p>More projects, finance explainers and things I’m learning in public.</p><div class="contact-links"><a href="https://github.com/aman482006-beep" target="_blank" rel="noopener"><span class="link-icon">GH</span>GitHub ↗</a><a href="https://www.youtube.com/@AmanJain-4" target="_blank" rel="noopener"><span class="link-icon">▶</span>YouTube ↗</a><a href="https://www.instagram.com/aman.ja1n/" target="_blank" rel="noopener"><span class="link-icon">◎</span>Instagram ↗</a></div></article>
+</div>
+</section>
 </main>
-
 <footer class="footer">
-<h2 class="footer-title">STAY <span>madly.</span><br>CURIOUS.</h2>
-<div class="footer-meta"><span>Made in Madurai. Open to everyone.</span><span>Messy. Ambitious. Delusional.</span></div>
+<h2 class="footer-title">STAY <span>CURIOUS.</span><br>KEEP BUILDING.</h2>
+<div class="footer-meta"><span>AMAN MALU · STUDENT PORTFOLIO</span><span>FINANCE × TECHNOLOGY × COMMUNICATION</span></div>
 </footer>
 </div>
 <script>
@@ -231,28 +133,31 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
  const root=document.documentElement;
  const themeButtons=[...document.querySelectorAll("[data-theme-choice]")];
  const media=window.matchMedia("(prefers-color-scheme: dark)");
+ let selected="auto";
  function applyTheme(choice){
    const resolved=choice==="auto"?(media.matches?"dark":"light"):choice;
    if(resolved==="dark")root.dataset.theme="dark";else delete root.dataset.theme;
-   themeButtons.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.themeChoice===choice)));
    root.style.colorScheme=resolved;
+   themeButtons.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.themeChoice===choice)));
  }
- let selected="auto";
  themeButtons.forEach(button=>button.addEventListener("click",()=>{selected=button.dataset.themeChoice;applyTheme(selected);}));
  media.addEventListener?.("change",()=>{if(selected==="auto")applyTheme("auto");});
  applyTheme(selected);
- const form=document.getElementById("madly-form");
- const status=document.getElementById("form-status");
- form.addEventListener("submit",event=>{
-   event.preventDefault();
-   if(!form.reportValidity())return;
-   const help=[...form.querySelectorAll('input[name="help"]:checked')];
-   const cities=[...form.querySelectorAll('input[name="city"]:checked')];
-   if(!help.length){alert("Choose at least one way you'd like to help.");return;}
-   if(!cities.length&&!document.getElementById("other-city").value.trim()){alert("Choose a meetup location or add your city.");return;}
-   status.classList.add("show");
-   status.scrollIntoView({behavior:"smooth",block:"nearest"});
- });
+ const sections=[...document.querySelectorAll("main section[id]")];
+ const navLinks=[...document.querySelectorAll(".nav a")];
+ if("IntersectionObserver" in window){
+   const observer=new IntersectionObserver(entries=>{
+     entries.forEach(entry=>{
+       if(entry.isIntersecting){
+         navLinks.forEach(link=>{
+           const active=link.getAttribute("href")==="#"+entry.target.id;
+           link.classList.toggle("active",active);
+         });
+       }
+     });
+   },{rootMargin:"-20% 0px -65% 0px"});
+   sections.forEach(section=>observer.observe(section));
+ }
 })();
 </script>
 </body>
